@@ -23,7 +23,37 @@ Bu arşiv ARVIKSO tarafından yazılmış bir mod olarak sunulmaz. Kaynak modun 
 
 XOXXOO3 dosyasının özgün yapımcı yayın sayfası bu rehber için bağımsız olarak doğrulanamadı. Verilen bağlantı derleme adayında kullanılan açık kaynaktır; ARVIKSO adına yazarlık veya yeniden dağıtım izni iddiası taşımaz.
 
-## 3. Doğru klasör ve kurulum
+## 3. Diğer Google Drive kaynakları — önceden hazırlamak isteyenler için
+
+Aşağıdaki üç kaynak kimliği **zaten Wabbajack izin listesinde**. Ek kaynak başvurusu gerekmiyor. Otomatik indirmede kota/erişim sorunu yaşarsanız veya dosyaları önceden hazırlamak isterseniz kullanabilirsiniz. Son paket arşiv seçimi tamamlanmadığından üçünün de zorunlu olduğunu ilan etmiyoruz.
+
+### [Dint999] BDOR Hairs SSE 0.23.7z
+
+- **[Google Drive'dan indir](https://drive.google.com/file/d/1B1p7p13mZWTrHCE6dsel4jRGtOsHuu7k/view)**
+- Boyut: **402,207,950 bayt** (383.58 MiB).
+- SHA-256: `0882de9f2f5d40a7f0857929437cf7b7122e5164f7ab1a36553bd5e687c04237`
+
+**Doğru indirilecek sürüm 0.23.** Derleme adayındaki eski yerel arşiv etiketi 0.22 görünse de indirme kaynağı ve doğrulanan içerik 0.23'tür. Wabbajack hedef kurulum içeriğini kendi yamalarıyla oluşturur. Eski 0.22 dosyasını yeniden adlandırarak kullanmayın; yukarıdaki içerik özetiyle eşleşmesi gerekir.
+
+### [Dint999] FacePartMod (SSE)  v0.6b.7z
+
+- **[Google Drive'dan indir](https://drive.google.com/file/d/1RQl8ki73fgLnzBZn6EWjneuW4Dk8TUO_/view)**
+- Boyut: **27,011,750 bayt** (25.76 MiB).
+- SHA-256: `9b5b45e0e4298eb0514ffc8e8ad8a935e5f51ea0b461e80437d46edd82126b5a`
+
+### HDT-SMP Nord Steelheart Armor Patch for CBBE 3BA.rar
+
+- **[Google Drive'dan indir](https://drive.google.com/file/d/1ADieQvqDlyL8wi4zq-Su_mV-dSBrLc7Y/view)**
+- Boyut: **15,568,018 bayt** (14.85 MiB).
+- SHA-256: `ae2f870e96653ca339e2c58b1d8160347bb0179785ebd5364dd79c07d3f5b0ab`
+
+Bu 3BA varyantının son paket tarafından seçilip seçilmeyeceği henüz kesinleşmedi. Wabbajack farklı bir Nord Steelheart dosyası isterse bu arşivi onun yerine kullanmayın.
+
+## 4. Diğer indirme bağlantıları
+
+**[77 Nexus dışı kaynağın bağlantı listesi](EXTERNAL-SOURCES.md)**: 48 Patreon, 21 GitHub, 5 Google Drive ve 3 Wabbajack CDN kaynağı. Listede bulunmak, her dosyanın elle indirilmesinin zorunlu olduğu anlamına gelmez. Son paketin istediği dosyaları esas alın; otomatik indirme sorunu olursa ilgili özgün bağlantıyı kullanın.
+
+## 5. Doğru klasör ve kurulum
 
 ```text
 E:\ARVIKSO-Downloads\
@@ -32,12 +62,12 @@ E:\ARVIKSO-Downloads\
 ```
 
 1. İndirmelerin tamamlanmasını bekleyin.
-2. `.rar` ve `.zip` dosyalarını **açmayın / yeniden sıkıştırmayın**.
+2. `.rar`, `.zip` ve `.7z` dosyalarını **açmayın / yeniden sıkıştırmayın**.
 3. Dosyaları alt alt klasörlere ayırmadan seçtiğiniz arşiv klasörüne koyun.
 4. Wabbajack'te **Download Location** olarak bu klasörü seçin.
 5. Yayımlanmış doğru `.wabbajack` paketiyle kurulumu başlatın.
 
-Önceden bulunan dosyalar içerik özetiyle eşleştirilir. Farklı sürümü yeniden adlandırmak, eşleşen dosya oluşturmaz. İki arşivi MO2'ye elle eklemeyin; sıralama ve kurulum tarifini Wabbajack uygular.
+Önceden bulunan dosyalar içerik özetiyle eşleştirilir. Farklı sürümü yeniden adlandırmak, eşleşen dosya oluşturmaz. Bu arşivleri MO2'ye elle eklemeyin; sıralama ve kurulum tarifini Wabbajack uygular.
 
 ## Dosyaları doğrulama
 
@@ -46,6 +76,7 @@ PowerShell'de kendi arşiv yolunuzu kullanarak çalıştırabilirsiniz. Bu komut
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath 'E:\ARVIKSO-Downloads\HDT-SMP Hedge Mage Armor Patch for CBBE 3BA.rar'
 Get-FileHash -Algorithm SHA256 -LiteralPath 'E:\ARVIKSO-Downloads\tintmasks .zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath 'E:\ARVIKSO-Downloads\[Dint999] BDOR Hairs SSE 0.23.7z'
 ```
 
 Sonuçlar yukarıdaki değerlerle aynı olmalı; harflerin büyük/küçük olması fark etmez. Farklıysa eksik indirme veya farklı sürüm olasılığını kontrol edin.

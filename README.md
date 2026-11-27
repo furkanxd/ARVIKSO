@@ -4,14 +4,15 @@
 
 Türkçe ve İngilizce dil seçenekleri, iki başlangıç profili, üç grafik kalite seviyesi ve ARVIKSO Souls görünüm ön ayarı.
 
-> **Yayın durumu — 27 Kasım 2026:** Bu depo, **0.3.0.0 derleme adayının** kurulum belgelerini içerir. İndirilebilir son `.wabbajack` paketi ve başka bir klasöre yapılmış temiz kurulum doğrulaması henüz yayımlanmadı. Rehberin hazır olması, koleksiyonun yayımlandığı anlamına gelmez. Paket hazır olduğunda [Releases](https://github.com/furkanxd/ARVIKSO/releases) bölümünde duyurulacaktır.
+> **Yayın durumu — 28 Kasım 2026:** Bu depo, **0.3.0.0 derleme adayının** kurulum belgelerini içerir. İndirilebilir son `.wabbajack` paketi ve başka bir klasöre yapılmış temiz kurulum doğrulaması henüz yayımlanmadı. Rehberin hazır olması, koleksiyonun yayımlandığı anlamına gelmez. Paket hazır olduğunda [Releases](https://github.com/furkanxd/ARVIKSO/releases) bölümünde duyurulacaktır.
 
 ## Buradan başlayın
 
 | Belge | İçerik |
 | --- | --- |
 | **[Temiz kurulum rehberi](INSTALLATION.md)** | Oyun hazırlığı, disk planı, Wabbajack, MO2, ilk açılış ve kontrol listesi |
-| **[Önceden indirilecek iki arşiv](docs/MANUAL-DOWNLOADS.md)** | Özgün bağlantılar, doğru `Downloads` klasörü ve dosya doğrulama |
+| **[Kurulumdan önce indirmeler](docs/MANUAL-DOWNLOADS.md)** | İki hazırlık dosyası, diğer Google Drive kaynakları, doğru `Downloads` klasörü ve SHA-256 |
+| **[Diğer indirme kaynakları](docs/EXTERNAL-SOURCES.md)** | 77 Nexus dışı kaynağın bağlantıları, izin ve erişim durumu |
 | **[F11 ve fare makrosu](docs/CONTROLS.md)** | Güncel tuş haritası, Sağ Alt/AltGr hedef kilidi ve fare yan tuşu ayarı |
 | **[Kaynaklar ve katkılar](CREDITS.md)** | Koleksiyon ile üçüncü taraf modların yazarlık ayrımı |
 

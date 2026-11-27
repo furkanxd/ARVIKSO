@@ -10,7 +10,7 @@
 2. [Disk ve klasör planı](#2-disk-ve-klasör-planı)
 3. [Skyrim'i temiz hazırlama](#3-skyrimi-temiz-hazırlama)
 4. [Wabbajack ve hesaplar](#4-wabbajack-ve-hesaplar)
-5. [Kurulumdan önce iki manuel indirme](#5-kurulumdan-önce-iki-manuel-indirme)
+5. [Kurulumdan önce indirmeler](#5-kurulumdan-önce-indirmeler)
 6. [Wabbajack ile kurulum](#6-wabbajack-ile-kurulum)
 7. [MO2 profili ve kişisel seçimler](#7-mo2-profili-ve-kişisel-seçimler)
 8. [İlk oyun ve başlangıç ekranları](#8-ilk-oyun-ve-başlangıç-ekranları)
@@ -85,7 +85,7 @@ Eksik Creation Club dosyalarının nasıl indirileceği [Wabbajack'in resmî sor
 4. Nexus Premium otomatik indirmeyi kolaylaştırır; ücretsiz hesapla etkileşimli indirme adımları gerekebilir. Kaynak sitelerin indirme koşullarına uyun.
 5. [İki manuel dosyayı](docs/MANUAL-DOWNLOADS.md) önceden hazırlayın. Son paket yayımlanmadan yüklemeyi başlatamazsınız.
 
-## 5. Kurulumdan önce iki manuel indirme
+## 5. Kurulumdan önce indirmeler
 
 **Wabbajack kurulumu başlamadan** aşağıdaki arşivleri indirin ve `Download Location` olarak kullanacağınız klasöre taşıyın:
 
@@ -104,14 +104,16 @@ E:\ARVIKSO-Downloads\
 └── tintmasks .zip
 ```
 
-Dosya boyutları ve SHA-256 kontrolü için [manuel indirme sayfasını](docs/MANUAL-DOWNLOADS.md) açın. Bu dosyalar üçüncü taraf modlardır; ARVIKSO'nun katkısı koleksiyon yapılandırması ve uyarlamalarıdır.
+Dosya boyutları ve SHA-256 kontrolü için [manuel indirme sayfasını](docs/MANUAL-DOWNLOADS.md) açın. Aynı sayfada **BDOR Hair 0.23**, **FacePartMod 0.6b** ve **Nord Steelheart 3BA** için önceden indirme bağlantıları da var; bu üçünün kaynak izni mevcut. Özellikle BDOR için kaynak sürümü ve SHA-256 açıklamasını okuyun.
+
+Diğer otomatik indirmelerde sorun olursa [77 Nexus dışı kaynak listesini](docs/EXTERNAL-SOURCES.md) kullanın. Bu ek listenin tamamını indirmek zorunlu değildir; son paketin istediği dosyalar esas alınır. Bu dosyalar üçüncü taraf modlardır; ARVIKSO'nun katkısı koleksiyon yapılandırması ve uyarlamalarıdır.
 
 ## 6. Wabbajack ile kurulum
 
 1. Yayımlandığında `.wabbajack` paketini [ARVIKSO Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasından alın; aynı sürümün notlarını okuyun.
 2. Wabbajack'te **Install from disk** seçeneğini açıp `Target Modlist` alanında bu dosyayı seçin. Galeriye eklenmiş bir yayın varsa aynı sürümü galeriden seçmek de mümkündür.
 3. `Installation Location` olarak yeni, boş ARVIKSO klasörünü seçin.
-4. `Download Location` olarak **iki manuel arşivi koyduğunuz klasörü** seçin. Bu iki yol aynı olmamalı.
+4. `Download Location` olarak **önceden indirdiğiniz arşivleri koyduğunuz klasörü** seçin. Bu iki yol aynı olmamalı.
 5. Kurulumu başlatın. Gerekli indirme onaylarını tamamlayın; bilgisayarın uykuya geçmesine izin vermeyin.
 6. İndirme, doğrulama, açma, yama uygulama ve kurulum aşamalarının bitmesini bekleyin. Yüzde göstergesi tek başına kalan süreyi güvenilir biçimde göstermez.
 7. Başarılı bitiş mesajını görmeden MO2 ile oyunu açmayın. Başarısız olursa günlükteki ilk somut hatayı inceleyin.
