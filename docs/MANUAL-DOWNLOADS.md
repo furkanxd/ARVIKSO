@@ -52,4 +52,6 @@ Sonuçlar yukarıdaki değerlerle aynı olmalı; harflerin büyük/küçük olma
 
 ## Yayın durumu hakkında
 
-27 Kasım 2026 itibarıyla bu iki kaynak için [Wabbajack kaynak listesi talebi #1032](https://github.com/wabbajack-tools/opt-out-lists/issues/1032) açılmıştır. **Kullanıcının dosyaları önceden Downloads'a koyması, derleyicinin kaynak doğrulama/onay zorunluluğunu kaldırmaz.** Bu rehber, o denetimi atlatma veya paketin başarıyla tamamlandığını ilan etme yöntemi değildir. Son paket yayımlandığında geçerli kurulum tarifi ve kaynak durumu ayrıca doğrulanmalıdır.
+Bu iki kaynak için [Wabbajack kaynak listesi talebi #1032](https://github.com/wabbajack-tools/opt-out-lists/issues/1032) açılmıştır. 28 Kasım 2026'da, iki kaynak kimliğini ekleyen **[değişiklik talebi #1033](https://github.com/wabbajack-tools/opt-out-lists/pull/1033)** de incelemeye sunuldu; son kontrol sırasında henüz birleştirilmemişti.
+
+**Kullanıcının dosyaları önceden Downloads'a koyması, derleyicinin kaynak doğrulama/onay zorunluluğunu kaldırmaz.** `manualURL` da kaynak denetimine tabidir. Dosyayı bir rehberden indirmek veya önceden indirmiş olmak, derleme sırasında seçilmiş kaynağı kendiliğinden değiştirmez. Bu rehber, o denetimi atlatma veya paketin başarıyla tamamlandığını ilan etme yöntemi değildir. Son paket yayımlandığında geçerli kurulum tarifi ve kaynak durumu ayrıca doğrulanmalıdır.
