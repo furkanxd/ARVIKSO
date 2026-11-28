@@ -1,7 +1,5 @@
 # ARVIKSO
 
-![ARVIKSO — Türkçe / English](assets/arvikso-wabbajack-tr-en-v2.jpg)
-
 **Skyrim Special Edition · Full PBR · Community Shaders**
 
 Türkçe ve İngilizce dil seçenekleri, iki başlangıç profili, üç grafik kalite seviyesi ve ARVIKSO Souls görünüm ön ayarı.
