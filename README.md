@@ -1,6 +1,6 @@
 # ARVIKSO
 
-![ARVIKSO — Türkçe / English](assets/arvikso-wabbajack-tr-en-v3.jpg)
+![ARVIKSO — Türkçe / English](assets/arvikso-wabbajack-tr-en-v4.jpg)
 
 **Skyrim Special Edition · Full PBR · Community Shaders**
 
