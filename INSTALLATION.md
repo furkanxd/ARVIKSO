@@ -2,7 +2,7 @@
 
 [English](INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss) · [Ana sayfa](README.md) · [Manuel indirmeler](docs/MANUAL-DOWNLOADS.md) · [F11 / fare ayarı](docs/CONTROLS.md)
 
-**Belge kapsamı:** 0.3.0.1 derleme adayı, 28 Kasım 2026 tarihli ayrı paket yapılandırması. Paket üretildi ve arşiv/kopya bütünlüğü doğrulandı. Bağımsız temiz kurulum ve oyun testi henüz yapılmadı; herkese açık indirme bağlantısı bekliyor. Paket için [Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasını kullanın; burada bulunmayan bir indirme bağlantısını resmî ARVIKSO yayını olarak değerlendirmeyin.
+**BETA 0.3.0.1 — 28 Kasım 2026.** [Beta paketini indir](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta). Mevcut paket arşiv ve dosya özeti doğrulamasından sonra değiştirilmeden yayımlandı. **Bağımsız temiz kurulum ve oyun kabul testi YAPILMADI.** Bu sürüm erken test içindir; doğrulanmış kararlı sürüm değildir. Ayrı boş klasöre kurun, mevcut koleksiyonunuzu ve kayıtlarınızı koruyun. [Yayın durumu](docs/RELEASE-STATUS.md).
 
 ## İçindekiler
 
@@ -83,7 +83,7 @@ Eksik Creation Club dosyalarının nasıl indirileceği [Wabbajack'in resmî sor
 2. ARVIKSO yayın notunda belirli bir Wabbajack sürümü belirtilmişse onu kullanın. Bu aday **4.3.2.1** ile derlendi; ilerideki sürümlerin uyumu henüz doğrulanmadı.
 3. Uygulamanın hesap/ayar bölümünden Nexus Mods hesabınıza giriş yapın. Parolanızı veya erişim anahtarınızı rehbere, GitHub issue'suna ya da sohbete yazmayın.
 4. Nexus Premium otomatik indirmeyi kolaylaştırır; ücretsiz hesapla etkileşimli indirme adımları gerekebilir. Kaynak sitelerin indirme koşullarına uyun.
-5. [Paketin istediği elle indirilecek arşivleri](docs/MANUAL-DOWNLOADS.md) önceden hazırlayın. Son paket yayımlanmadan yüklemeyi başlatamazsınız.
+5. [Paketin istediği elle indirilecek arşivleri](docs/MANUAL-DOWNLOADS.md) önceden hazırlayın. İndirdiğiniz dosyanın adı ve SHA-256 değeri beta yayın notuyla eşleşmelidir.
 
 ## 5. Kurulumdan önce indirmeler
 
@@ -96,6 +96,8 @@ Arşivleri açmayın, yeniden sıkıştırmayın ve farklı sürümü aynı adla
 **Hedge Mage 3BA SMP ve XOXXOO3 tintmasks bu adaydan çıkarıldı.** Ana Wabbajack kurulumundan önce zorunlu değiller ve Downloads'a koymak onları otomatik kurmaz. Önce ana kurulumu tamamlayın; isterseniz daha sonra [ayrı eklenti adımlarını](docs/POST-INSTALL-ADDONS.md) izleyin.
 
 ## 6. Wabbajack ile kurulum
+
+[Beta yayınındaki indirme düğmesini](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta) kullanın. Bu düğme Wabbajack'in resmî tarayıcı indiricisini açar: Chrome veya Edge kullanın, paketin kaydedileceği yeri seçin ve indirme bitene kadar sekmeyi açık tutun. **Install from disk** için galeri onayını beklemeniz gerekmez.
 
 1. **Code → Download ZIP yalnız bu rehberi indirir, koleksiyon değildir.** Yayımlandığında `.wabbajack` paketini [ARVIKSO Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasından alın; aynı sürümün notlarını okuyun.
 2. Wabbajack'te **Install from disk** seçeneğini açıp `Target Modlist` alanında bu dosyayı seçin. Galeriye eklenmiş bir yayın varsa aynı sürümü galeriden seçmek de mümkündür.

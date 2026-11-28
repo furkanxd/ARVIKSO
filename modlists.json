@@ -1,0 +1,37 @@
+[
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "ARVIKSO — Beta",
+    "description": "BETA / Türkçe + English. Full PBR, Community Shaders, Helgen or Unbound starts and three quality presets. Package integrity verified; clean-install and in-game acceptance testing have NOT been completed.",
+    "author": "ARVIKSO",
+    "maintainers": [
+      "github/furkanxd"
+    ],
+    "game": "skyrimspecialedition",
+    "tags": [
+      "Steam"
+    ],
+    "nsfw": true,
+    "image_contains_title": true,
+    "force_down": false,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "https://raw.githubusercontent.com/furkanxd/ARVIKSO/main/assets/arvikso-wabbajack-tr-en-v4.jpg",
+      "readme": "https://github.com/furkanxd/ARVIKSO#readme",
+      "download": "https://authored-files.wabbajack.org/ARVIKSO-0.3.0.1-ManualAddons-20261128.wabbajack_9dcb9df9-1a57-4ee6-8f89-39f0e5266f3f",
+      "machineURL": "ARVIKSO",
+      "discordURL": "https://discord.gg/FXe6UX48ss"
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "HRSKySBB6nk=",
+      "Size": 18524057061,
+      "NumberOfArchives": 3994,
+      "SizeOfArchives": 295218422980,
+      "NumberOfInstalledFiles": 500748,
+      "SizeOfInstalledFiles": 460619640517,
+      "TotalSize": 755838063497
+    },
+    "version": "0.3.0.1"
+  }
+]

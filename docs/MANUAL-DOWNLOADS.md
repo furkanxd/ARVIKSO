@@ -2,7 +2,7 @@
 
 [English](MANUAL-DOWNLOADS.en.md) · [Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Tüm dış kaynaklar](EXTERNAL-SOURCES.md)
 
-**Sürüm kapsamı: 0.3.0.1 derleme adayı — 28 Kasım 2026.** Son paket henüz yayımlanmadı. Bağlantılar ön hazırlık içindir; nihai paketin istediği arşiv ve sürüm esas alınır.
+**Sürüm kapsamı: 0.3.0.1 beta — 28 Kasım 2026.** [Beta yayın notu ve indirme](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta). Aşağıdaki üç arşiv bu paketin manifestinde seçilmiştir; belirtilen sürüm ve dosya özetleriyle eşleşen özgün dosyaları kullanın. Temiz kurulum ve oyun kabul testi henüz yapılmadı.
 
 ## Doğru işlem sırası
 

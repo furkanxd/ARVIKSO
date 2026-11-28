@@ -10,7 +10,7 @@ ARVIKSO brings a cinematic Skyrim together with Turkish and English language opt
 
 ARVIKSO; Türkçe/İngilizce seçenekleri, klasik Helgen ve Unbound başlangıçları, üç kalite seviyesi ve Souls görünümüyle hazırlanmış bir Wabbajack koleksiyonudur. Kurulumdan sonra kendi MO2'si üzerinden açılır.
 
-> **28 November / Kasım 2026 — Candidate 0.3.0.1:** Package built; archive and copied-file verification passed. **Clean-install/game acceptance and public download are pending.** / Paket oluşturuldu ve dosya doğrulaması geçti. **Temiz kurulum/oyun testi ve herkese açık indirme bekliyor.** [Current status / Güncel durum](docs/RELEASE-STATUS.md).
+> **BETA 0.3.0.1 · 28 November / Kasım 2026:** **[Download beta / Betayı indir](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta)**. Archive integrity verified; **clean-install and in-game acceptance testing have NOT been completed**. / Arşiv bütünlüğü doğrulandı; **temiz kurulum ve oyun kabul testi YAPILMADI**. Install in a separate folder and keep your existing setup and saves. / Ayrı klasöre kurun; mevcut kurulumunuzu ve kayıtlarınızı koruyun. [Release status / Yayın durumu](docs/RELEASE-STATUS.md).
 
 ## Start here / Buradan başlayın
 

@@ -2,7 +2,7 @@
 
 **English** · [Türkçe](INSTALLATION.md) · [Home](README.md) · [Discord support](https://discord.gg/FXe6UX48ss)
 
-**Release candidate 0.3.0.1 — 28 November 2026.** The package has been built and its archive and copied file verified. A separate clean installation and in-game acceptance test are still pending. There is no public package download yet. Follow [release status](docs/RELEASE-STATUS.md); do not treat this guide as an announcement that the collection is available.
+**BETA 0.3.0.1 — 28 November 2026.** [Download the beta](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta). The existing package is published unchanged after archive and hash verification. **A clean installation and in-game acceptance test have NOT been completed.** This is an early tester release, not a verified stable release. Install into a separate empty folder; keep your existing collection and saves. See [release status](docs/RELEASE-STATUS.md).
 
 ## 1. What you are installing
 
@@ -57,17 +57,17 @@ Plan **900 GiB free** if everything is on one drive, or **550 GiB on the install
 
 ## 5. Prepare Wabbajack and manual downloads
 
-1. Get Wabbajack from [its official website](https://www.wabbajack.org/) and run it from your application folder. This candidate was compiled with **4.3.2.1**; follow the final release's version note.
+1. Get Wabbajack from [its official website](https://www.wabbajack.org/) and run it from your application folder. This beta was compiled with **4.3.2.1**; follow its release notes.
 2. Sign in to Nexus Mods through Wabbajack. Never post passwords, API keys or account tokens in support messages.
 3. Read [manual downloads](docs/MANUAL-DOWNLOADS.en.md). The final manifest selects **three Google Drive archives**: BDOR Hairs 0.23, FacePartMod 0.6b and Nord Steelheart 3BA. Prepare the exact files using the original links and checksums.
 4. Leave archives compressed. Move finished downloads to your chosen `Download Location`. Do not unpack, repack or substitute a similarly named version. A `.part` or `.crdownload` file is not finished.
 5. Other selected non-Nexus sources are listed in the [final external-source table](docs/SELECTED-SOURCES.md). It is a lookup table, not a demand to download every file manually.
 
-Hedge Mage 3BA SMP and XOXXOO3 tintmasks are **optional post-install additions excluded from this candidate**. They are not prerequisites for the main installation. Putting them in Downloads will not install them. [Optional add-on instructions](docs/POST-INSTALL-ADDONS.en.md).
+Hedge Mage 3BA SMP and XOXXOO3 tintmasks are **optional post-install additions excluded from this beta**. They are not prerequisites for the main installation. Putting them in Downloads will not install them. [Optional add-on instructions](docs/POST-INSTALL-ADDONS.en.md).
 
 ## 6. Install the released package
 
-These steps become usable when a public download is announced in [Releases](https://github.com/furkanxd/ARVIKSO/releases).
+Use the download button in the [beta release](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta). It opens Wabbajack's official browser downloader: use Chrome or Edge, choose where to save the package, and keep the tab open until the download finishes. Gallery approval is not required for **Install from disk**.
 
 1. Read the release notes and obtain the matching `.wabbajack` file through the official release link. GitHub's **Code → Download ZIP** downloads this documentation repository, not ARVIKSO.
 2. Open Wabbajack → **Install from disk** → choose that file in **Target Modlist**. Once the gallery listing is available, you can select the same version there instead.
