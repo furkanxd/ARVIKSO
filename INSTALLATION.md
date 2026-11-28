@@ -2,7 +2,7 @@
 
 [Ana sayfa](README.md) · [Manuel indirmeler](docs/MANUAL-DOWNLOADS.md) · [F11 / fare ayarı](docs/CONTROLS.md)
 
-**Belge kapsamı:** 0.3.0.0 derleme adayı, 27 Kasım 2026 tarihli yerel yapılandırma. Son paket ve bağımsız temiz kurulum testi henüz yayımlanmadı. Paket için [Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasını kullanın; burada bulunmayan bir indirme bağlantısını resmî ARVIKSO yayını olarak değerlendirmeyin.
+**Belge kapsamı:** 0.3.0.1 derleme adayı, 28 Kasım 2026 tarihli ayrı paket yapılandırması. Son paket ve bağımsız temiz kurulum testi henüz yayımlanmadı. Paket için [Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasını kullanın; burada bulunmayan bir indirme bağlantısını resmî ARVIKSO yayını olarak değerlendirmeyin.
 
 ## İçindekiler
 
@@ -83,30 +83,17 @@ Eksik Creation Club dosyalarının nasıl indirileceği [Wabbajack'in resmî sor
 2. ARVIKSO yayın notunda belirli bir Wabbajack sürümü belirtilmişse onu kullanın. Bu aday **4.3.2.1** ile derleniyor; ilerideki sürümlerin uyumu henüz doğrulanmadı.
 3. Uygulamanın hesap/ayar bölümünden Nexus Mods hesabınıza giriş yapın. Parolanızı veya erişim anahtarınızı rehbere, GitHub issue'suna ya da sohbete yazmayın.
 4. Nexus Premium otomatik indirmeyi kolaylaştırır; ücretsiz hesapla etkileşimli indirme adımları gerekebilir. Kaynak sitelerin indirme koşullarına uyun.
-5. [İki manuel dosyayı](docs/MANUAL-DOWNLOADS.md) önceden hazırlayın. Son paket yayımlanmadan yüklemeyi başlatamazsınız.
+5. [Paketin istediği elle indirilecek arşivleri](docs/MANUAL-DOWNLOADS.md) önceden hazırlayın. Son paket yayımlanmadan yüklemeyi başlatamazsınız.
 
 ## 5. Kurulumdan önce indirmeler
 
-**Wabbajack kurulumu başlamadan** aşağıdaki arşivleri indirin ve `Download Location` olarak kullanacağınız klasöre taşıyın:
+[Manuel indirme sayfasında](docs/MANUAL-DOWNLOADS.md) doğru sürüm, bağlantı, boyut ve bilinen SHA-256 değerleri bulunur. **Önce arşivi indirin → açmadan Download Location klasörüne koyun → Wabbajack'te aynı klasörü seçin → kurulumu başlatın.**
 
-| Dosya | İndirme |
-| --- | --- |
-| `HDT-SMP Hedge Mage Armor Patch for CBBE 3BA.rar` | [Google Drive](https://drive.google.com/file/d/1kEG7BU-qM5UuOg_rO5eoR0EuQK6jmky6/view) · [Yapımcının yayın sayfası](https://www.patreon.com/tatururutia/posts/hdt-smp-hedge-158487969) |
-| `tintmasks .zip` — XOXXOO3 tintmasks | [Google Drive](https://drive.google.com/file/d/1ASUh_Yfn8fFVKlZQacT5rCxyClPKy517/view) |
+BDOR Hairs **0.23**, FacePartMod **0.6b** ve Nord Steelheart **3BA** kaynakları için elle indirme bağlantıları hazırdır; kaynak izinleri vardır. Son paketin hangi dosyayı istediği esas alınır. Diğer kaynaklar için [75 Nexus dışı bağlantı listesini](docs/EXTERNAL-SOURCES.md) kullanın; listenin tamamını indirmek zorunlu değildir.
 
-**Arşivleri açmayın, yeniden sıkıştırmayın ve içlerindeki dosyaları MO2'ye elle kurmayın.** Tarayıcı indirmesi tamamen bitsin; `.crdownload`/`.part` dosyası kalmasın. Wabbajack içerik doğrulaması yapar; başka sürüme ait arşivi yeniden adlandırmak yeterli değildir.
+Arşivleri açmayın, yeniden sıkıştırmayın ve farklı sürümü aynı adla kullanmayın. Örnek arşiv klasörü `E:\ARVIKSO-Downloads` olabilir; Windows'un kullanıcı İndirilenler klasörüyle karıştırmayın. İndirme tamamlanmalı, `.crdownload`/`.part` dosyası kalmamalıdır.
 
-Örnek:
-
-```text
-E:\ARVIKSO-Downloads\
-├── HDT-SMP Hedge Mage Armor Patch for CBBE 3BA.rar
-└── tintmasks .zip
-```
-
-Dosya boyutları ve SHA-256 kontrolü için [manuel indirme sayfasını](docs/MANUAL-DOWNLOADS.md) açın. Aynı sayfada **BDOR Hair 0.23**, **FacePartMod 0.6b** ve **Nord Steelheart 3BA** için önceden indirme bağlantıları da var; bu üçünün kaynak izni mevcut. Özellikle BDOR için kaynak sürümü ve SHA-256 açıklamasını okuyun.
-
-Diğer otomatik indirmelerde sorun olursa [77 Nexus dışı kaynak listesini](docs/EXTERNAL-SOURCES.md) kullanın. Bu ek listenin tamamını indirmek zorunlu değildir; son paketin istediği dosyalar esas alınır. Bu dosyalar üçüncü taraf modlardır; ARVIKSO'nun katkısı koleksiyon yapılandırması ve uyarlamalarıdır.
+**Hedge Mage 3BA SMP ve XOXXOO3 tintmasks bu adaydan çıkarıldı.** Ana Wabbajack kurulumundan önce zorunlu değiller ve Downloads'a koymak onları otomatik kurmaz. Önce ana kurulumu tamamlayın; isterseniz daha sonra [ayrı eklenti adımlarını](docs/POST-INSTALL-ADDONS.md) izleyin.
 
 ## 6. Wabbajack ile kurulum
 
@@ -214,7 +201,7 @@ Fare yazılımında boş bir yan düğmeye **tek Sağ Alt tuşu** atayın. Sol A
 
 | Belirti | İlk kontrol / işlem |
 | --- | --- |
-| İki manuel arşiv tekrar isteniyor | `Download Location` gerçekten arşivlerin bulunduğu klasör mü? Arşiv tamamlandı mı? [SHA-256](docs/MANUAL-DOWNLOADS.md#dosyaları-doğrulama) aynı mı? Dosyayı açıp yeniden paketlemeyin. |
+| Elle indirilen arşiv tekrar isteniyor | `Download Location` gerçekten arşivlerin bulunduğu klasör mü? Arşiv tamamlandı mı? [SHA-256](docs/MANUAL-DOWNLOADS.md#dosyaları-doğrulama) aynı mı? Dosyayı açıp yeniden paketlemeyin. |
 | Google Drive kota veya erişim hatası | Özgün bağlantıyı tarayıcıda deneyin. Kota varsa tekrar erişilebilir olmasını bekleyin veya yapımcının yayın sayfasını kontrol edin. Bilinmeyen yeniden paketleri aynı dosya gibi kullanmayın. |
 | Eksik Creation Club / oyun dosyası | Sahip olunan içerikleri oyun içinden indirin; doğru Steam kurulumu ve sürümü seçildiğini kontrol edin. Günlükteki tam dosya adına bakın. |
 | `Kalite çıktısı eksik / Incomplete generated quality` | Seçilen kalite ve paket sürümünü kontrol edin. Aynı yayımlanmış paketle Wabbajack kurulumunu doğrulayın/yeniden çalıştırın; eksik çıktıyı susturmak için korumayı kapatmayın. |

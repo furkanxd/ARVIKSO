@@ -7,7 +7,7 @@ Koleksiyonda kullanılan modlar kendi yapımcılarına aittir. Bir modu koleksiy
 | Kaynak | Atıf |
 | --- | --- |
 | HDT-SMP Hedge Mage Armor Patch for CBBE 3BA | [tatururutia'nın yayın sayfası](https://www.patreon.com/tatururutia/posts/hdt-smp-hedge-158487969) |
-| XOXXOO3 tintmasks | [Derleme adayındaki indirme kaynağı](https://drive.google.com/file/d/1ASUh_Yfn8fFVKlZQacT5rCxyClPKy517/view). Özgün yayıncı atfı henüz bağımsız doğrulanmadı. |
+| XOXXOO3 tintmasks | [İsteğe bağlı eklentinin indirme kaynağı](https://drive.google.com/file/d/1ASUh_Yfn8fFVKlZQacT5rCxyClPKy517/view). Özgün yayıncı atfı henüz bağımsız doğrulanmadı. |
 | Wabbajack | [Proje](https://www.wabbajack.org/) · [Belgeler](https://wiki.wabbajack.org/) |
 | Mod Organizer 2 | [Proje](https://github.com/ModOrganizer2/modorganizer) |
 | SKSE | [Resmî site](https://skse.silverlock.org/) |

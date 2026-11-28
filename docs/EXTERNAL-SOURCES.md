@@ -2,22 +2,24 @@
 
 [Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Önceden indirme adımları](MANUAL-DOWNLOADS.md)
 
-**Son kontrol: 28 Kasım 2026.** Bu liste 0.3.0.0 derleme adayının arşiv havuzundaki **77 Nexus dışı kaynağı** gösterir. Son paketin arşiv seçimi henüz tamamlanmadığı için listedeki her dosyanın kuruluma gerekeceği söylenemez. Hepsini elle indirmeniz zorunlu değildir; yayımlanan paketin istediği sürüm ve içerik esas alınır.
+**Son kontrol: 28 Kasım 2026.** Bu liste 0.3.0.1 derleme adayının arşiv havuzundaki **75 Nexus dışı kaynağı** gösterir. Son paketin arşiv seçimi henüz tamamlanmadığı için listedeki her dosyanın kuruluma gerekeceği söylenemez. Hepsini elle indirmeniz zorunlu değildir; yayımlanan paketin istediği sürüm ve içerik esas alınır.
 
 | Kaynak grubu | Adet | Kaynak onayı / erişim kontrolü |
 | --- | ---: | --- |
-| Google Drive | 5 | 3 kimlik izin listesinde; 2 kimlik PR #1033'te bekliyor. Beşinden de arşiv yanıtı alındı. |
+| Google Drive | 3 | Üç kimlik de izin listesinde. İki arşiv erişilebilir; BDOR Hair son kontrolde kota uyarısı verdi. |
 | Patreon | 48 | Bağlantılar izin listesiyle uyumlu; arşiv yanıtı alındı. |
 | GitHub | 21 | Bağlantılar izin listesiyle uyumlu; arşiv yanıtı alındı. |
 | Wabbajack CDN | 3 | Kaynak türü destekleniyor; dosya tanımı, toplam boyut ve ilk/son parça kontrol edildi. |
 
-**Sonuç:** Kaynak izni eksik olanlar yalnız Hedge Mage 3BA ve XOXXOO3 tintmasks. İkisi için [PR #1033](https://github.com/wabbajack-tools/opt-out-lists/pull/1033) mevcut; diğer 75 kaynak için aynı başvuruyu tekrar göndermek gerekmiyor.
+**Sonuç:** Kaynak izni eksik Hedge Mage 3BA ve XOXXOO3, bu ayrı adayın havuzunda yok. Kalan 75 dış kaynağın izin kaydı var. İki çıkarılan modun bağlantıları [kurulum sonrası eklentiler sayfasında](POST-INSTALL-ADDONS.md).
 
-Bu kontrol 74 doğrudan bağlantının yanıtını, arşiv başlığını ve sunucunun bildirdiği boyutu kapsar; bütün uzak dosyalar baştan sona yeniden indirilip hash karşılaştırması yapılmadı. CDN'de de bütün parçalar indirilmedi. **4.027 Nexus kaynak kaydı sayıldı, tek tek ağ üzerinden doğrulanmadı.** Son derleme doğrulaması ve temiz kurulum testi ayrıca gereklidir. Bağlantıların durumu veya indirme kotası zamanla değişebilir.
+28 Kasım kontrolünde **71 doğrudan arşiv yanıtı**, **3 CDN dosya tanımı ve ilk/son parça yanıtı** doğrulandı; kalan **1 Google Drive kaynağı (BDOR Hair) kota aşımı** bildirdi. Kaynakların izin kayıtları ile geçici indirme erişimi ayrı konulardır. Bütün uzak dosyalar baştan sona yeniden indirilip hash karşılaştırması yapılmadı; CDN'nin bütün parçaları indirilmedi.
+
+**4.027 Nexus arşiv kaydı, 4.022 tekil mod/dosya kimliğine karşılık geliyor.** Tamamı için 27 Kasım tarihli başarılı doğrulama önbellek kaydı bulundu; bu, bugün tüm dosyaların yeniden ağ üzerinden doğrulandığı anlamına gelmez. Son derleme doğrulaması ve temiz kurulum testi ayrıca gereklidir. Erişim ve kotalar zamanla değişebilir.
 
 ## Önceden indirmek isteyenler
 
-1. [Manuel indirme sayfasındaki](MANUAL-DOWNLOADS.md) iki hazırlık dosyasını edinin.
+1. [Manuel indirme sayfasındaki](MANUAL-DOWNLOADS.md) paket ve sürüm açıklamasını okuyun; gerekli elle indirilecek arşivleri hazırlayın.
 2. Diğer kaynakları, otomatik indirmede sorun yaşarsanız veya önceden hazırlamak isterseniz aşağıdaki bağlantılardan edinebilirsiniz. Dosya sürümünü değiştirmeyin.
 3. Arşivleri **açmadan ve yeniden sıkıştırmadan**, Wabbajack'te kullanacağınız `Download Location` klasörünün içine koyun; örneğin `E:\ARVIKSO-Downloads`.
 4. Aynı klasörü seçerek kurulumu başlatın. Wabbajack doğru içerikteki mevcut arşivleri kullanır; ek dosyaların bulunması onları kendiliğinden kuruluma eklemez.
@@ -26,15 +28,13 @@ Google Drive'ın kota uyarısı çıkarsa daha sonra yeniden deneyin. Başka sü
 
 ## Google Drive
 
-Hedge Mage 3BA ve XOXXOO3 tintmasks için onay başvurusu bekliyor. Diğer üçünün kaynak kimliği zaten izin listesinde. Ayrıntılı boyut ve SHA-256 değerleri [manuel indirme sayfasındadır](MANUAL-DOWNLOADS.md).
+Bu adayda kalan üç kaynağın kimliği izin listesinde. Çıkarılan iki eklenti ana Wabbajack kurulumuna dahil değildir. Ayrıntılı boyut ve SHA-256 değerleri [manuel indirme sayfasındadır](MANUAL-DOWNLOADS.md).
 
 | Arşiv / kaynak sürümü | Boyut (MiB) | Bağlantı | Kaynak durumu |
 | --- | ---: | --- | --- |
-| `[Dint999] BDOR Hairs SSE 0.23.7z` | 383.58 | [İndir](https://drive.google.com/file/d/1B1p7p13mZWTrHCE6dsel4jRGtOsHuu7k/view) | İzin listesiyle uyumlu |
+| `[Dint999] BDOR Hairs SSE 0.23.7z` | 383.58 | [İndir](https://drive.google.com/file/d/1B1p7p13mZWTrHCE6dsel4jRGtOsHuu7k/view) | İzinli; 28 Kasım kontrolünde indirme kotası |
 | `[Dint999] FacePartMod (SSE)  v0.6b.7z` | 25.76 | [İndir](https://drive.google.com/file/d/1RQl8ki73fgLnzBZn6EWjneuW4Dk8TUO_/view) | İzin listesiyle uyumlu |
-| `HDT-SMP Hedge Mage Armor Patch for CBBE 3BA.rar` | 13.55 | [İndir](https://drive.google.com/file/d/1kEG7BU-qM5UuOg_rO5eoR0EuQK6jmky6/view) | PR #1033 bekleniyor |
 | `HDT-SMP Nord Steelheart Armor Patch for CBBE 3BA.rar` | 14.85 | [İndir](https://drive.google.com/file/d/1ADieQvqDlyL8wi4zq-Su_mV-dSBrLc7Y/view) | İzin listesiyle uyumlu |
-| `tintmasks .zip` | 6.25 | [İndir](https://drive.google.com/file/d/1ASUh_Yfn8fFVKlZQacT5rCxyClPKy517/view) | PR #1033 bekleniyor |
 
 **BDOR Hair sürüm ayrımı:** Doğru kaynak **0.23** arşividir. Derleme havuzundaki eski etiket `0.22` görünse de dosyanın içeriği ve indirme kaynağı 0.23'tür. Kurulum tarifindeki yamalar hedef içeriği oluşturur. Eski 0.22 arşivini indirip adını değiştirmeyin; [SHA-256 değerini](MANUAL-DOWNLOADS.md) karşılaştırın.
 

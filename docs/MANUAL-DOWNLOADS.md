@@ -1,31 +1,22 @@
 # Kurulumdan önce indirilecek arşivler
 
-[Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md)
+[Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Tüm dış kaynaklar](EXTERNAL-SOURCES.md)
 
-Bu iki dosyayı Wabbajack kurulumundan **önce** indirin ve Wabbajack'te seçeceğiniz **Download Location** klasörüne arşiv olarak koyun. Örnek: `E:\ARVIKSO-Downloads`. Windows'un varsayılan kullanıcı İndirilenler klasörüyle karıştırmayın.
+**Sürüm kapsamı: 0.3.0.1 derleme adayı — 28 Kasım 2026.** Son paket henüz yayımlanmadı. Bağlantılar ön hazırlık içindir; nihai paketin istediği arşiv ve sürüm esas alınır.
 
-## 1. Hedge Mage — CBBE 3BA SMP yaması
+## Doğru işlem sırası
 
-- Dosya: **`HDT-SMP Hedge Mage Armor Patch for CBBE 3BA.rar`**
-- [Yapımcı tatururutia'nın yayın sayfası](https://www.patreon.com/tatururutia/posts/hdt-smp-hedge-158487969)
-- **[Dosyayı Google Drive'dan indir](https://drive.google.com/file/d/1kEG7BU-qM5UuOg_rO5eoR0EuQK6jmky6/view)**
-- Boyut: **14.209.868 bayt** (yaklaşık 13,55 MiB).
-- SHA-256: `730cb56e7fd26a847ea1958bc093c7ad9bbb8a8f0e2156098f9b53fe7f0fbf73`
+1. Kullanacağınız ARVIKSO sürümünün yayın notunu ve bu sayfayı okuyun.
+2. Paketin istediği elle indirilecek dosyaları özgün bağlantılarından indirin. `.crdownload` veya `.part` dosyalarının tamamlanmasını bekleyin.
+3. Arşivleri **açmadan, değiştirmeden ve yeniden sıkıştırmadan**, Wabbajack'te seçeceğiniz **Download Location** klasörüne koyun. Örnek: `E:\ARVIKSO-Downloads`.
+4. Wabbajack'te aynı arşiv klasörünü seçip yayımlanmış doğru `.wabbajack` paketiyle kurulumu başlatın.
+5. Wabbajack içerik özeti eşleşen mevcut arşivleri kullanır. Farklı sürümü yeniden adlandırmak doğru dosyayı oluşturmaz. Bir arşivi klasöre koymak, pakette yer almayan bir modu otomatik olarak kurmaz.
 
-Bu arşiv ARVIKSO tarafından yazılmış bir mod olarak sunulmaz. Kaynak modun hakları ve izinleri yapımcısına aittir.
+Windows'un kullanıcı **İndirilenler** klasörü ile Wabbajack'in **Download Location** seçimini karıştırmayın. Kurulum klasörü ve arşiv klasörü farklı olmalıdır.
 
-## 2. XOXXOO3 tintmasks
+## Google Drive kaynakları
 
-- Dosya: **`tintmasks .zip`** — `tintmasks` ile `.zip` arasında bir boşluk vardır.
-- **[Dosyayı Google Drive'dan indir](https://drive.google.com/file/d/1ASUh_Yfn8fFVKlZQacT5rCxyClPKy517/view)**
-- Boyut: **6.554.074 bayt** (yaklaşık 6,25 MiB).
-- SHA-256: `f8d9eb16158ae70aa11efb1ceb5c893afd4c6b7925cc7727ff2606771039547a`
-
-XOXXOO3 dosyasının özgün yapımcı yayın sayfası bu rehber için bağımsız olarak doğrulanamadı. Verilen bağlantı derleme adayında kullanılan açık kaynaktır; ARVIKSO adına yazarlık veya yeniden dağıtım izni iddiası taşımaz.
-
-## 3. Diğer Google Drive kaynakları — önceden hazırlamak isteyenler için
-
-Aşağıdaki üç kaynak kimliği **zaten Wabbajack izin listesinde**. Ek kaynak başvurusu gerekmiyor. Otomatik indirmede kota/erişim sorunu yaşarsanız veya dosyaları önceden hazırlamak isterseniz kullanabilirsiniz. Son paket arşiv seçimi tamamlanmadığından üçünün de zorunlu olduğunu ilan etmiyoruz.
+Bu üç kaynak kimliği Wabbajack izin listesinde. Kullanılan **4.3.2.1** sürümünde Google Drive kaynakları elle indirme akışına yönlendirilir. Son arşiv seçimi tamamlanmadığından üçünün de kesin zorunlu olduğunu ilan etmiyoruz; yayımlanan paketin talep ettiği dosyaları kullanın.
 
 ### [Dint999] BDOR Hairs SSE 0.23.7z
 
@@ -34,6 +25,8 @@ Aşağıdaki üç kaynak kimliği **zaten Wabbajack izin listesinde**. Ek kaynak
 - SHA-256: `0882de9f2f5d40a7f0857929437cf7b7122e5164f7ab1a36553bd5e687c04237`
 
 **Doğru indirilecek sürüm 0.23.** Derleme adayındaki eski yerel arşiv etiketi 0.22 görünse de indirme kaynağı ve doğrulanan içerik 0.23'tür. Wabbajack hedef kurulum içeriğini kendi yamalarıyla oluşturur. Eski 0.22 dosyasını yeniden adlandırarak kullanmayın; yukarıdaki içerik özetiyle eşleşmesi gerekir.
+
+**28 Kasım erişim notu:** Google Drive bu dosya için kota aşımı bildirdi. Doğru arşivi daha önce indirdiyseniz aynı SHA-256 ile kullanabilirsiniz. Henüz indirmediyseniz erişimin yeniden açılmasını bekleyin veya yapımcının aynı dosyaya ait resmî alternatifini kontrol edin. GitHub'daki bağlantı kotayı kaldırmaz; burada doğrulanmış başka bir indirme kaynağı ilan edilmiyor.
 
 ### [Dint999] FacePartMod (SSE)  v0.6b.7z
 
@@ -49,40 +42,30 @@ Aşağıdaki üç kaynak kimliği **zaten Wabbajack izin listesinde**. Ek kaynak
 
 Bu 3BA varyantının son paket tarafından seçilip seçilmeyeceği henüz kesinleşmedi. Wabbajack farklı bir Nord Steelheart dosyası isterse bu arşivi onun yerine kullanmayın.
 
-## 4. Diğer indirme bağlantıları
+## Diğer kaynaklar ve indirme hataları
 
-**[77 Nexus dışı kaynağın bağlantı listesi](EXTERNAL-SOURCES.md)**: 48 Patreon, 21 GitHub, 5 Google Drive ve 3 Wabbajack CDN kaynağı. Listede bulunmak, her dosyanın elle indirilmesinin zorunlu olduğu anlamına gelmez. Son paketin istediği dosyaları esas alın; otomatik indirme sorunu olursa ilgili özgün bağlantıyı kullanın.
+**[75 Nexus dışı kaynak ve özgün bağlantıları](EXTERNAL-SOURCES.md)**: 48 Patreon, 21 GitHub, 3 Google Drive ve 3 Wabbajack CDN kaynağı. Gereken tarayıcı indirmelerini önceden yapabilirsiniz. Listenin tamamını indirmek zorunlu değildir.
 
-## 5. Doğru klasör ve kurulum
+Bir dosya tekrar istenirse hata mesajındaki **dosya adı ve sürümü** bu listeyle karşılaştırın; doğru dosyayı aynı Download Location klasörüne koyup aynı paket ve kurulum yollarıyla yeniden deneyin. Tamamlanmış arşivleri veya kurulum klasörünü silmeyin. Arşiv bozuksa yalnız o dosyayı yeniden indirin. Bağlantı silinmişse veya yanlış içerik sunuyorsa başka sürümü aynı adla kullanmayın; kaynak bağlantısının düzeltilmesi gerekir.
 
-```text
-E:\ARVIKSO-Downloads\
-├── HDT-SMP Hedge Mage Armor Patch for CBBE 3BA.rar
-└── tintmasks .zip
-```
+Yeni bir kaynak için rehbere eklenecek kayıt, tam dosya adını, sürümü, özgün bağlantıyı, bilinen boyut/özeti ve hangi ARVIKSO sürümünde gerektiğini belirtir. Gerekli dosyalar listesi nihai paket seçimiyle güncellenecektir.
 
-1. İndirmelerin tamamlanmasını bekleyin.
-2. `.rar`, `.zip` ve `.7z` dosyalarını **açmayın / yeniden sıkıştırmayın**.
-3. Dosyaları alt alt klasörlere ayırmadan seçtiğiniz arşiv klasörüne koyun.
-4. Wabbajack'te **Download Location** olarak bu klasörü seçin.
-5. Yayımlanmış doğru `.wabbajack` paketiyle kurulumu başlatın.
+## Bu adaydan çıkarılan iki eklenti
 
-Önceden bulunan dosyalar içerik özetiyle eşleştirilir. Farklı sürümü yeniden adlandırmak, eşleşen dosya oluşturmaz. Bu arşivleri MO2'ye elle eklemeyin; sıralama ve kurulum tarifini Wabbajack uygular.
+**Hedge Mage 3BA SMP yaması** ve **XOXXOO3 tintmasks**, 0.3.0.1 adayının Wabbajack kurulum tarifinde yok. Bunları önceden Downloads'a koymak bu adayda otomatik kurulumlarını sağlamaz. Özgün bağlantılar ve ayrı MO2 kurulumu [kurulum sonrası eklentiler sayfasında](POST-INSTALL-ADDONS.md) bulunur. Ana kurulum için zorunlu değiller.
 
 ## Dosyaları doğrulama
 
-PowerShell'de kendi arşiv yolunuzu kullanarak çalıştırabilirsiniz. Bu komutlar dosyaları değiştirmez:
+PowerShell'de kendi arşiv yolunuzu kullanın. Bu komut dosyayı değiştirmez:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath 'E:\ARVIKSO-Downloads\HDT-SMP Hedge Mage Armor Patch for CBBE 3BA.rar'
-Get-FileHash -Algorithm SHA256 -LiteralPath 'E:\ARVIKSO-Downloads\tintmasks .zip'
 Get-FileHash -Algorithm SHA256 -LiteralPath 'E:\ARVIKSO-Downloads\[Dint999] BDOR Hairs SSE 0.23.7z'
 ```
 
-Sonuçlar yukarıdaki değerlerle aynı olmalı; harflerin büyük/küçük olması fark etmez. Farklıysa eksik indirme veya farklı sürüm olasılığını kontrol edin.
+Diğer arşivler için dosya adını değiştirin. Sonuç yukarıdaki ilgili SHA-256 ile aynı olmalı; harflerin büyük/küçük olması fark etmez. Farklıysa eksik indirme veya farklı sürümü kontrol edin.
 
-## Yayın durumu hakkında
+## Derleme ile kurulum arasındaki ayrım
 
-Bu iki kaynak için [Wabbajack kaynak listesi talebi #1032](https://github.com/wabbajack-tools/opt-out-lists/issues/1032) açılmıştır. 28 Kasım 2026'da, iki kaynak kimliğini ekleyen **[değişiklik talebi #1033](https://github.com/wabbajack-tools/opt-out-lists/pull/1033)** de incelemeye sunuldu; son kontrol sırasında henüz birleştirilmemişti.
+Önceden indirme, **kullanıcının kurulumunda** doğru arşivin hazır bulunmasını sağlar. Wabbajack'in **paket hazırlanırken** yaptığı kaynak izin ve bütünlük doğrulamasını kaldırmaz. Bir bağlantıyı GitHub rehberine eklemek, dosyayı çalışan derlemenin kaynağına veya kurulum tarifine kendiliğinden eklemez.
 
-**Kullanıcının dosyaları önceden Downloads'a koyması, derleyicinin kaynak doğrulama/onay zorunluluğunu kaldırmaz.** `manualURL` da kaynak denetimine tabidir. Dosyayı bir rehberden indirmek veya önceden indirmiş olmak, derleme sırasında seçilmiş kaynağı kendiliğinden değiştirmez. Bu rehber, o denetimi atlatma veya paketin başarıyla tamamlandığını ilan etme yöntemi değildir. Son paket yayımlandığında geçerli kurulum tarifi ve kaynak durumu ayrıca doğrulanmalıdır.
+[Wabbajack kurulum rehberi](https://wiki.wabbajack.org/user_documentation/Installing%20a%20Modlist.html) · [4.3.2.1 manuel kaynak davranışı](https://github.com/wabbajack-tools/wabbajack/blob/4.3.2.1/Wabbajack.Downloaders.ManualSources/AManualSourceDownloader.cs)
