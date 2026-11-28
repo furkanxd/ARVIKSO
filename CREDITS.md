@@ -1,6 +1,6 @@
-# Kaynaklar ve katkılar
+# Credits / Kaynaklar ve katkılar
 
-ARVIKSO koleksiyon yapılandırması, uyumluluk düzenlemeleri, seçenek araçları ve bu kurulum rehberi **ARVIKSO / furkanxd** tarafından sunulur.
+ARVIKSO koleksiyon yapılandırması, uyumluluk düzenlemeleri, seçenek araçları ve bu kurulum rehberi **ARVIKSO** tarafından sunulur.
 
 Koleksiyonda kullanılan modlar kendi yapımcılarına aittir. Bir modu koleksiyona uyarlamak veya kurulum bağlantısını paylaşmak, özgün modun yazarlığını devralmak anlamına gelmez.
 
@@ -17,3 +17,5 @@ Koleksiyonda kullanılan modlar kendi yapımcılarına aittir. Bir modu koleksiy
 F11 rehber çizimi, ARVIKSO'nun etkin Hotkey Reminder veri dosyasındaki eşlemelerden hazırlanmıştır. Hotkey Reminder'ın oyun içi arayüzünün ekran görüntüsü veya yeniden dağıtılan SWF dosyası değildir.
 
 Bu depo bir mod arşivi dağıtım deposu değildir. Bağlantıların bulunması üçüncü taraf içerikler için yeni bir lisans vermez. Tam mod listesi ve nihai paket bilgileri, doğrulanmış yayınla birlikte tamamlanacaktır.
+
+ARVIKSO provides the collection configuration and documentation. Third-party mods remain the work of their respective authors; linking or adapting them is not a claim of authorship or redistribution permission. The F11 diagram is a guide derived from configured labels, not a screenshot of the original UI.

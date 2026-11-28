@@ -1,8 +1,8 @@
 # Kurulum sonrası isteğe bağlı eklentiler
 
-[Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Kurulum öncesi indirmeler](MANUAL-DOWNLOADS.md)
+[English](POST-INSTALL-ADDONS.en.md) · [Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Kurulum öncesi indirmeler](MANUAL-DOWNLOADS.md)
 
-**0.3.0.1 derleme adayı**, aşağıdaki iki eklenti olmadan hazırlanıyor. Ana kurulum bunları istemez. Dosyaları önceden indirebilirsiniz; ancak Downloads'a koymak bu iki modu otomatik kurmaz. Önce Wabbajack'in ana kurulumu başarıyla bitmelidir.
+**0.3.0.1 derleme adayı**, aşağıdaki iki eklenti olmadan hazırlandı. Ana kurulum bunları istemez. Dosyaları önceden indirebilirsiniz; ancak Downloads'a koymak bu iki modu otomatik kurmaz. Önce Wabbajack'in ana kurulumu başarıyla bitmelidir.
 
 Bu sayfa kaynak ve hazırlık bilgisidir. Son paket ile bu ek kurulumların oyun içi doğrulaması henüz yayımlanmadı; temel kurulumu önce eklentisiz kontrol edin. Mod arşivleri bu GitHub deposuna yeniden yüklenmez.
 

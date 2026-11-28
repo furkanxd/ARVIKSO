@@ -1,8 +1,8 @@
 # ARVIKSO — temiz kurulum rehberi
 
-[Ana sayfa](README.md) · [Manuel indirmeler](docs/MANUAL-DOWNLOADS.md) · [F11 / fare ayarı](docs/CONTROLS.md)
+[English](INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss) · [Ana sayfa](README.md) · [Manuel indirmeler](docs/MANUAL-DOWNLOADS.md) · [F11 / fare ayarı](docs/CONTROLS.md)
 
-**Belge kapsamı:** 0.3.0.1 derleme adayı, 28 Kasım 2026 tarihli ayrı paket yapılandırması. Son paket ve bağımsız temiz kurulum testi henüz yayımlanmadı. Paket için [Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasını kullanın; burada bulunmayan bir indirme bağlantısını resmî ARVIKSO yayını olarak değerlendirmeyin.
+**Belge kapsamı:** 0.3.0.1 derleme adayı, 28 Kasım 2026 tarihli ayrı paket yapılandırması. Paket üretildi ve arşiv/kopya bütünlüğü doğrulandı. Bağımsız temiz kurulum ve oyun testi henüz yapılmadı; herkese açık indirme bağlantısı bekliyor. Paket için [Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasını kullanın; burada bulunmayan bir indirme bağlantısını resmî ARVIKSO yayını olarak değerlendirmeyin.
 
 ## İçindekiler
 
@@ -24,11 +24,11 @@
 | Bileşen | Bu aday için durum |
 | --- | --- |
 | İşletim sistemi | Windows; mevcut yerel doğrulama Windows 11 üzerinde yapıldı. |
-| Oyun | Steam Skyrim Special Edition. Koleksiyonun `Stock Game` çalışma sürümü **1.6.1170.0**. GOG / Game Pass / VR bu adayda doğrulanmadı. |
+| Oyun | Steam Skyrim Special Edition. Son manifest Steam **kaynak sürümünü 1.7.104.0**, koleksiyonun ayrı `Stock Game` çalışma sürümünü **1.6.1170.0** gösteriyor. Kaynak ve hedef farklıdır; Steam oyununu elle düşürmeyin veya koleksiyonun EXE dosyasını değiştirmeyin. GOG / Game Pass / VR bu adayda doğrulanmadı. |
 | Ek içerik | Koleksiyon geniş Creation Club içeriği kullanır. **Anniversary Upgrade içeriğine sahip olun ve ilgili içerikleri oyun içinden indirin.** Yalnız ücretsiz dört Creation içeriğini yeterli saymayın. Son paketin eksik içerik denetimi esas alınır. |
 | Mod hesabı | Nexus Mods hesabı. Diğer kaynakların erişim koşulları ilgili yayıncıya aittir. |
 | Depolama | Oyunun ve MO2 modlarının bulunduğu kurulum için SSD. Arşivler ayrı HDD üzerinde tutulabilir. |
-| Grafik donanımı | Kesin minimum GPU/VRAM sınırı henüz ölçülmedi. Yerel referans sistem RTX 5080 16 GB ve 48 GB RAM'dir; bu, minimum gereksinim değildir. |
+| Grafik donanımı | Kesin minimum GPU/VRAM sınırı henüz ölçülmedi. [Tahmini donanım hedeflerini ve uyum sınırlarını okuyun](docs/REQUIREMENTS.md); bunlar FPS garantisi değildir. |
 | Görsel içerik | Koleksiyonda yetişkinlere yönelik isteğe bağlı içerik ve gövde seçenekleri bulunur. |
 
 Sürüm numarası aynı mağazadaki kaynak dosyalarının her zaman aynı olduğunu garanti etmez. Wabbajack bir oyun dosyası için farklı içerik beklerse, dosyanın adını değiştirerek geçmeye çalışmayın; yayın notundaki sürüm ve eksik dosya mesajını kontrol edin.
@@ -59,7 +59,7 @@ E:\ARVIKSO-Downloads\  → ikinci disk: .7z, .zip, .rar arşivleri
 
 İkinci diskin mekanik HDD olması indirme doğrulama ve arşiv açma süresini uzatabilir. Oyun sırasında kullanılan `mods` ve `Stock Game` klasörlerinin SSD üzerinde kalması hedeflenir. Yalnız arşivleri ikinci diskte tutmak, oyunu oradan çalıştırmak anlamına gelmez.
 
-**Alan planlaması — son paket ölçümü değildir:** Mevcut kaynak ölçümü yaklaşık **420 GiB koleksiyon**, **19 GiB ayrı temel oyun** ve **278 GiB arşiv havuzu** gösteriyor. Geçici işlemler ve pay için tek diskte yaklaşık **900 GiB boş alan**; iki diskte oyun/kurulum SSD'sinde **550 GiB**, arşiv diskinde **350 GiB** planlayın. Son paketin arşiv seçimi, paket boyutu ve gerçek kurulum tepe kullanımı değişebilir. Bunlar doğrulanmış minimumlar veya kullanıcının kesin indireceği boyutlar değildir. GB ile GiB farklı birimlerdir.
+**Son paket:** 18,52 GB. İnternetten alınacak mod arşivleri: 274,46 GB; paketle toplam 292,98 GB. Kurulu koleksiyon hesabı yaklaşık 450,31 GB; temiz kurulumda henüz ölçülmedi. Steam kaynak oyunu ve geçici alan ayrıca gerekir. Tek diskte 900 GiB boş veya kurulum SSD'sinde 550 GiB + arşiv diskinde 350 GiB boş planlayın. Bunlar kesin minimum değildir. [Boyutların kapsamı ve tahmini sistem gereksinimleri](docs/REQUIREMENTS.md).
 
 Kurulum klasörü Steam oyun klasörü, Wabbajack uygulama klasörü veya başka bir modlistin klasörü ile aynı olmamalı. Masaüstü, Belgeler, Windows'un kullanıcı İndirilenler klasörü, OneDrive ve Program Files altını kullanmayın. Kısa, sade yollar tercih edin. [Wabbajack klasör kuralları](https://wiki.wabbajack.org/user_documentation/Installing%20a%20Modlist.html)
 
@@ -80,7 +80,7 @@ Eksik Creation Club dosyalarının nasıl indirileceği [Wabbajack'in resmî sor
 ## 4. Wabbajack ve hesaplar
 
 1. Wabbajack'i [resmî sitesinden](https://www.wabbajack.org/) edinin. Uygulamayı örneğin `D:\Wabbajack` içinde çalıştırın.
-2. ARVIKSO yayın notunda belirli bir Wabbajack sürümü belirtilmişse onu kullanın. Bu aday **4.3.2.1** ile derleniyor; ilerideki sürümlerin uyumu henüz doğrulanmadı.
+2. ARVIKSO yayın notunda belirli bir Wabbajack sürümü belirtilmişse onu kullanın. Bu aday **4.3.2.1** ile derlendi; ilerideki sürümlerin uyumu henüz doğrulanmadı.
 3. Uygulamanın hesap/ayar bölümünden Nexus Mods hesabınıza giriş yapın. Parolanızı veya erişim anahtarınızı rehbere, GitHub issue'suna ya da sohbete yazmayın.
 4. Nexus Premium otomatik indirmeyi kolaylaştırır; ücretsiz hesapla etkileşimli indirme adımları gerekebilir. Kaynak sitelerin indirme koşullarına uyun.
 5. [Paketin istediği elle indirilecek arşivleri](docs/MANUAL-DOWNLOADS.md) önceden hazırlayın. Son paket yayımlanmadan yüklemeyi başlatamazsınız.
@@ -89,7 +89,7 @@ Eksik Creation Club dosyalarının nasıl indirileceği [Wabbajack'in resmî sor
 
 [Manuel indirme sayfasında](docs/MANUAL-DOWNLOADS.md) doğru sürüm, bağlantı, boyut ve bilinen SHA-256 değerleri bulunur. **Önce arşivi indirin → açmadan Download Location klasörüne koyun → Wabbajack'te aynı klasörü seçin → kurulumu başlatın.**
 
-BDOR Hairs **0.23**, FacePartMod **0.6b** ve Nord Steelheart **3BA** kaynakları için elle indirme bağlantıları hazırdır; kaynak izinleri vardır. Son paketin hangi dosyayı istediği esas alınır. Diğer kaynaklar için [75 Nexus dışı bağlantı listesini](docs/EXTERNAL-SOURCES.md) kullanın; listenin tamamını indirmek zorunlu değildir.
+BDOR Hairs **0.23**, FacePartMod **0.6b** ve Nord Steelheart **3BA** kaynaklarının üçü de son manifestte seçildi. Doğru sürüm ve içerik özetleri manuel indirme sayfasındadır. Diğer kaynaklar için [75 Nexus dışı bağlantı listesini](docs/EXTERNAL-SOURCES.md) kullanın; listenin tamamını indirmek zorunlu değildir.
 
 Arşivleri açmayın, yeniden sıkıştırmayın ve farklı sürümü aynı adla kullanmayın. Örnek arşiv klasörü `E:\ARVIKSO-Downloads` olabilir; Windows'un kullanıcı İndirilenler klasörüyle karıştırmayın. İndirme tamamlanmalı, `.crdownload`/`.part` dosyası kalmamalıdır.
 
@@ -97,7 +97,7 @@ Arşivleri açmayın, yeniden sıkıştırmayın ve farklı sürümü aynı adla
 
 ## 6. Wabbajack ile kurulum
 
-1. Yayımlandığında `.wabbajack` paketini [ARVIKSO Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasından alın; aynı sürümün notlarını okuyun.
+1. **Code → Download ZIP yalnız bu rehberi indirir, koleksiyon değildir.** Yayımlandığında `.wabbajack` paketini [ARVIKSO Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasından alın; aynı sürümün notlarını okuyun.
 2. Wabbajack'te **Install from disk** seçeneğini açıp `Target Modlist` alanında bu dosyayı seçin. Galeriye eklenmiş bir yayın varsa aynı sürümü galeriden seçmek de mümkündür.
 3. `Installation Location` olarak yeni, boş ARVIKSO klasörünü seçin.
 4. `Download Location` olarak **önceden indirdiğiniz arşivleri koyduğunuz klasörü** seçin. Bu iki yol aynı olmamalı.
@@ -229,3 +229,5 @@ Destek talebinde paket sürümü, profil, kalite, çözünürlük, GPU/VRAM, hat
 ---
 
 Genel kurulum için [Wabbajack belgeleri](https://wiki.wabbajack.org/user_documentation/Installing%20a%20Modlist.html), hata durumunda [resmî FAQ](https://wiki.wabbajack.org/user_documentation/Troubleshooting%20FAQ.html) kullanılmıştır. ARVIKSO'ya özgü menüler ve tuşlar, bu adayın yerel dosyalarından kontrol edilmiştir.
+
+Türkçe ve İngilizce yardım: [ARVIKSO Discord](https://discord.gg/FXe6UX48ss). Paket sürümü, profil, kalite, çözünürlük, GPU/VRAM, RAM ve hata adımını belirtin. Günlük paylaşmadan önce kişisel yolları, kullanıcı adlarını ve erişim anahtarlarını temizleyin.

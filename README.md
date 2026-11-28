@@ -2,35 +2,50 @@
 
 ![ARVIKSO — Türkçe / English](assets/arvikso-wabbajack-tr-en-v4.jpg)
 
-**Skyrim Special Edition · Full PBR · Community Shaders**
+**Skyrim Special Edition · Full PBR · Community Shaders · Türkçe / English**
 
-Türkçe ve İngilizce dil seçenekleri, iki başlangıç profili, üç grafik kalite seviyesi ve ARVIKSO Souls görünüm ön ayarı.
+**[English installation guide](INSTALLATION.en.md)** · **[Türkçe kurulum rehberi](INSTALLATION.md)** · **[Discord](https://discord.gg/FXe6UX48ss)**
 
-> **Yayın durumu — 28 Kasım 2026:** Bu depo, **0.3.0.1 derleme adayının** kurulum belgelerini içerir. İndirilebilir son `.wabbajack` paketi ve başka bir klasöre yapılmış temiz kurulum doğrulaması henüz yayımlanmadı. Rehberin hazır olması, koleksiyonun yayımlandığı anlamına gelmez. Paket hazır olduğunda [Releases](https://github.com/furkanxd/ARVIKSO/releases) bölümünde duyurulacaktır.
+ARVIKSO brings a cinematic Skyrim together with Turkish and English language options, classic Helgen and Unbound starts, three quality presets and the ARVIKSO Souls visual look. Install through Wabbajack and launch with the included Mod Organizer 2.
 
-## Buradan başlayın
+ARVIKSO; Türkçe/İngilizce seçenekleri, klasik Helgen ve Unbound başlangıçları, üç kalite seviyesi ve Souls görünümüyle hazırlanmış bir Wabbajack koleksiyonudur. Kurulumdan sonra kendi MO2'si üzerinden açılır.
 
-| Belge | İçerik |
-| --- | --- |
-| **[Temiz kurulum rehberi](INSTALLATION.md)** | Oyun hazırlığı, disk planı, Wabbajack, MO2, ilk açılış ve kontrol listesi |
-| **[Kurulumdan önce indirmeler](docs/MANUAL-DOWNLOADS.md)** | Doğru arşiv sürümleri, Google Drive bağlantıları, `Downloads` klasörü ve SHA-256 |
-| **[Diğer indirme kaynakları](docs/EXTERNAL-SOURCES.md)** | 75 Nexus dışı kaynağın bağlantıları, izin ve erişim durumu |
-| **[Kurulum sonrası eklentiler](docs/POST-INSTALL-ADDONS.md)** | Bu adaydan çıkarılan Hedge Mage 3BA SMP ve XOXXOO3 için özgün bağlantılar |
-| **[F11 ve fare makrosu](docs/CONTROLS.md)** | Güncel tuş haritası, Sağ Alt/AltGr hedef kilidi ve fare yan tuşu ayarı |
-| **[Kaynaklar ve katkılar](CREDITS.md)** | Koleksiyon ile üçüncü taraf modların yazarlık ayrımı |
+> **28 November / Kasım 2026 — Candidate 0.3.0.1:** Package built; archive and copied-file verification passed. **Clean-install/game acceptance and public download are pending.** / Paket oluşturuldu ve dosya doğrulaması geçti. **Temiz kurulum/oyun testi ve herkese açık indirme bekliyor.** [Current status / Güncel durum](docs/RELEASE-STATUS.md).
 
-## F11 — kısayol rehberi
+## Start here / Buradan başlayın
 
-![ARVIKSO güncel F11 tuş verilerinden hazırlanan klavye haritası](assets/arvikso-f11-hotkeys-tr.png)
+| Topic / Konu | English | Türkçe |
+| --- | --- | --- |
+| Complete installation / Baştan sona kurulum | [Install](INSTALLATION.en.md) | [Kurulum](INSTALLATION.md) |
+| Hardware and disk planning / Sistem ve alan | [Requirements](docs/REQUIREMENTS.en.md) | [Gereksinimler](docs/REQUIREMENTS.md) |
+| Prepare exact archives / Arşiv hazırlığı | [Manual downloads](docs/MANUAL-DOWNLOADS.en.md) | [Manuel indirmeler](docs/MANUAL-DOWNLOADS.md) |
+| F11 and mouse side-button mapping | [Controls](docs/CONTROLS.en.md) | [Kontroller](docs/CONTROLS.md) |
+| Excluded optional additions / Ayrı eklentiler | [Post-install add-ons](docs/POST-INSTALL-ADDONS.en.md) | [Kurulum sonrası](docs/POST-INSTALL-ADDONS.md) |
+| Final recipe's non-Nexus sources | [Selected sources / Seçilen kaynaklar](docs/SELECTED-SOURCES.md) | [Seçilen kaynaklar](docs/SELECTED-SOURCES.md) |
+| Release information / Yayın bilgisi | [Status and checksum](docs/RELEASE-STATUS.md) | [Durum ve dosya özeti](docs/RELEASE-STATUS.md) |
+| Authors and credits / Kaynaklar | [Credits](CREDITS.md) | [Katkılar](CREDITS.md) |
 
-Görsel, mevcut Türkçe profilin F11 veri dosyasından hazırlanmış **okunabilir bir rehber çizimidir; oyun içi ekran görüntüsü değildir**. Oyun içinde **F11** ile asıl Hotkey Reminder ekranını açabilirsiniz. [Tam tuş listesi ve fare ayarı →](docs/CONTROLS.md)
+## Size at a glance / Boyut özeti
 
-## Hızlı hatırlatma
+| Item / Kalem | Decimal GB |
+| --- | ---: |
+| Wabbajack package / Paket | **18.52** |
+| Mod-archive downloads / Mod indirmeleri | **274.46** |
+| Package + mod downloads / Toplam indirme | **292.98** |
+| Installed collection estimate / Tahmini kurulu koleksiyon | **450.31** |
 
-1. Önce [kurulum rehberini](INSTALLATION.md) okuyun ve uygun oyun sürümünü hazırlayın.
-2. Paketin istediği elle indirilecek arşivleri **açmadan**, Wabbajack'te seçeceğiniz `Download Location` klasörüne koyun. Çıkarılan iki eklenti ana kurulum için zorunlu değildir.
-3. Yayımlanmış ARVIKSO paketini ayrı, temiz bir kurulum klasörüne kurun.
-4. Koleksiyonun kendi MO2'sinde profil, ekran çözünürlüğü, kalite ve dili seçin.
-5. **ARVIKSO - Full PBR (SKSE)** üzerinden çalıştırın; yeni oyun başlatın.
+Downloads exclude the Steam source game and retries; installed size excludes archives and temporary work. A separate clean installation has not yet measured final/peak usage. / İndirme Steam kaynak oyununu ve tekrarları; kurulu boyut arşivleri ve geçici işlemleri içermez. [Detailed space plan / Ayrıntılı alan planı](docs/REQUIREMENTS.en.md#storage).
 
-Bu depo yalnız kullanıcı belgelerini ve rehber görselini barındırır. Mod arşivleri üçüncü taraf kaynaklarından edinilir; bu depoya yeniden yüklenmez.
+## F11 / Controls
+
+![ARVIKSO English keyboard guide](assets/arvikso-f11-hotkeys-en.png)
+
+[Türkçe tuş haritası](assets/arvikso-f11-hotkeys-tr.png). These diagrams use the supplied F11 labels; they are not in-game screenshots. / Bu çizimler mevcut F11 etiketlerinden hazırlanmıştır; oyun ekran görüntüsü değildir.
+
+## Community / Topluluk
+
+Join **[ARVIKSO Discord](https://discord.gg/FXe6UX48ss)** for Turkish or English support. Release links are announced in [Releases](https://github.com/furkanxd/ARVIKSO/releases) and the server's official-links channel. **Code → Download ZIP is only this documentation, not the collection.**
+
+Türkçe ve İngilizce destek için **[Discord'a katılın](https://discord.gg/FXe6UX48ss)**. İndirme bağlantıları Releases ve sunucunun resmî bağlantılar kanalında duyurulur. **Code → Download ZIP koleksiyonu indirmez.**
+
+Only public collection documentation and guide assets belong in this repository. Third-party mods remain their authors' work and are obtained from their original sources. Some collection content is adult-oriented; review the release information before installing.

@@ -1,6 +1,6 @@
 # F11, klavye ve fare makrosu
 
-[Ana sayfa](../README.md) · [Kurulum rehberi](../INSTALLATION.md)
+[English](CONTROLS.en.md) · [Ana sayfa](../README.md) · [Kurulum rehberi](../INSTALLATION.md)
 
 ![Güncel F11 verilerinden hazırlanan ARVIKSO tuş haritası](../assets/arvikso-f11-hotkeys-tr.png)
 

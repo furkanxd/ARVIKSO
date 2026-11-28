@@ -1,6 +1,6 @@
 # Kurulumdan önce indirilecek arşivler
 
-[Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Tüm dış kaynaklar](EXTERNAL-SOURCES.md)
+[English](MANUAL-DOWNLOADS.en.md) · [Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Tüm dış kaynaklar](EXTERNAL-SOURCES.md)
 
 **Sürüm kapsamı: 0.3.0.1 derleme adayı — 28 Kasım 2026.** Son paket henüz yayımlanmadı. Bağlantılar ön hazırlık içindir; nihai paketin istediği arşiv ve sürüm esas alınır.
 
@@ -16,7 +16,7 @@ Windows'un kullanıcı **İndirilenler** klasörü ile Wabbajack'in **Download L
 
 ## Google Drive kaynakları
 
-Bu üç kaynak kimliği Wabbajack izin listesinde. Kullanılan **4.3.2.1** sürümünde Google Drive kaynakları elle indirme akışına yönlendirilir. Son arşiv seçimi tamamlanmadığından üçünün de kesin zorunlu olduğunu ilan etmiyoruz; yayımlanan paketin talep ettiği dosyaları kullanın.
+Bu üç kaynak kimliği Wabbajack izin listesinde. Kullanılan **4.3.2.1** sürümünde Google Drive kaynakları elle indirme akışına yönlendirilir. **Son 0.3.0.1 manifestinde üç arşiv de seçildi; ana kurulum için doğru içerikleri hazırlayın.**
 
 ### [Dint999] BDOR Hairs SSE 0.23.7z
 
@@ -40,7 +40,7 @@ Bu üç kaynak kimliği Wabbajack izin listesinde. Kullanılan **4.3.2.1** sür�
 - Boyut: **15,568,018 bayt** (14.85 MiB).
 - SHA-256: `ae2f870e96653ca339e2c58b1d8160347bb0179785ebd5364dd79c07d3f5b0ab`
 
-Bu 3BA varyantının son paket tarafından seçilip seçilmeyeceği henüz kesinleşmedi. Wabbajack farklı bir Nord Steelheart dosyası isterse bu arşivi onun yerine kullanmayın.
+**Bu 3BA varyantı son manifestte seçildi.** Wabbajack farklı bir Nord Steelheart dosyası isterse bu arşivi onun yerine kullanmayın.
 
 ## Diğer kaynaklar ve indirme hataları
 
@@ -48,7 +48,7 @@ Bu 3BA varyantının son paket tarafından seçilip seçilmeyeceği henüz kesin
 
 Bir dosya tekrar istenirse hata mesajındaki **dosya adı ve sürümü** bu listeyle karşılaştırın; doğru dosyayı aynı Download Location klasörüne koyup aynı paket ve kurulum yollarıyla yeniden deneyin. Tamamlanmış arşivleri veya kurulum klasörünü silmeyin. Arşiv bozuksa yalnız o dosyayı yeniden indirin. Bağlantı silinmişse veya yanlış içerik sunuyorsa başka sürümü aynı adla kullanmayın; kaynak bağlantısının düzeltilmesi gerekir.
 
-Yeni bir kaynak için rehbere eklenecek kayıt, tam dosya adını, sürümü, özgün bağlantıyı, bilinen boyut/özeti ve hangi ARVIKSO sürümünde gerektiğini belirtir. Gerekli dosyalar listesi nihai paket seçimiyle güncellenecektir.
+Yeni bir kaynak için rehbere eklenecek kayıt, tam dosya adını, sürümü, özgün bağlantıyı, bilinen boyut/özeti ve hangi ARVIKSO sürümünde gerektiğini belirtir. Son seçim için [69 Nexus dışı arşiv tablosunu](SELECTED-SOURCES.md) kullanın; 75 kayıtlı eski envanter bir zorunlu indirme listesi değildir.
 
 ## Bu adaydan çıkarılan iki eklenti
 
