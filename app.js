@@ -1,0 +1,7 @@
+'use strict';
+const siteUrl='https://furkanxd.github.io/ARVIKSO/';
+let saved;try{saved=localStorage.getItem('arvikso-language')}catch{}
+let language=new URLSearchParams(location.search).get('lang')||saved||(navigator.language.toLowerCase().startsWith('tr')?'tr':'en');
+function setLanguage(v){language=v==='tr'?'tr':'en';document.documentElement.lang=language;document.querySelectorAll('[data-tr][data-en]').forEach(el=>{if(el.dataset.html==='true')el.innerHTML=el.dataset[language];else el.textContent=el.dataset[language]});document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===language)));document.title=language==='tr'?'ARVIKSO Studio · Tüm bağlantılar':'ARVIKSO Studio · Official links';document.querySelector('.world-image').setAttribute('aria-label',language==='tr'?'ARVIKSO’nun kendi oyun kaydından nehir kıyısı':'Riverside scenery from ARVIKSO’s own gameplay recording');try{localStorage.setItem('arvikso-language',language)}catch{}}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));setLanguage(language);
+document.getElementById('share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(siteUrl);document.getElementById('share-status').textContent=language==='tr'?'Bağlantı kopyalandı.':'Link copied.'}catch{document.getElementById('share-status').textContent=siteUrl}});

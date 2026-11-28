@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://furkanxd.github.io/ARVIKSO/sitemap.xml
