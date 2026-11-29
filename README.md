@@ -23,6 +23,8 @@ ARVIKSO; Türkçe/İngilizce seçenekleri, klasik Helgen ve Unbound başlangıç
 | Excluded optional additions / Ayrı eklentiler | [Post-install add-ons](docs/POST-INSTALL-ADDONS.en.md) | [Kurulum sonrası](docs/POST-INSTALL-ADDONS.md) |
 | Final recipe's non-Nexus sources | [Selected sources / Seçilen kaynaklar](docs/SELECTED-SOURCES.md) | [Seçilen kaynaklar](docs/SELECTED-SOURCES.md) |
 | Release information / Yayın bilgisi | [Status and checksum](docs/RELEASE-STATUS.md) | [Durum ve dosya özeti](docs/RELEASE-STATUS.md) |
+| Complete mod catalog / Tüm modlar | [Mods, categories and separators](docs/modlist/README.md) | [Modlar, kategoriler ve ayraçlar](docs/modlist/README.md) |
+| Plugins and load order / Eklenti sırası | [Plugin load order](docs/modlist/PLUGINS.md) | [Eklentiler ve yükleme sırası](docs/modlist/PLUGINS.md) |
 | Authors and credits / Kaynaklar | [Credits](CREDITS.md) | [Katkılar](CREDITS.md) |
 
 ## Size at a glance / Boyut özeti

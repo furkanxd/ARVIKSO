@@ -1,0 +1,33 @@
+{
+  "version": "0.3.0.1",
+  "mod_records": 4636,
+  "separators": 152,
+  "loadorder_records": 3489,
+  "explicit_enabled_plugins": 3408,
+  "explicit_disabled_plugins": 1,
+  "base_cc_records": 80,
+  "plugin_groups": 82,
+  "profile_enabled_mods": {
+    "classic": 4622,
+    "unbound": 4622
+  },
+  "absent_mod_directories": 0,
+  "manifest_sha256": "db9ce2a3a7ab4d429aa735ed464e84882df9ce687625ac1b5313e6422e9cc5ff",
+  "package_name": "ARVIKSO-0.3.0.1-ManualAddons-20261128.wabbajack",
+  "package_sha256": "8bae6a9e6678ea01f1a79b55df26b35e768cfcf9ff0f685c4eb1275789cceef3",
+  "generated_date": "2026-11-29",
+  "profile_files_sha256": {
+    "classic": {
+      "modlist.txt": "bdaf0cb43d8256812af45369c23aa6e12626a549d412f3e83ccd6bb330ef6ca6",
+      "plugins.txt": "3b266417b48e3f9e3fae7dd2300b82d3f5f3f96f10fe07ae1e60afff12a7ff51",
+      "loadorder.txt": "eb5db0846717f289b92d15f08d29f689400b9351715e3c909e83d6ae3d5c9ce0",
+      "plugingroups.txt": "6682ced76f999647f336dd492f74a69153477bf76b27831502920cd83985e525"
+    },
+    "unbound": {
+      "modlist.txt": "d7ea23a9cdf7e74a3f3eba73129c2cc955092000f7b470c5eca31f9ae7dd7410",
+      "plugins.txt": "3b266417b48e3f9e3fae7dd2300b82d3f5f3f96f10fe07ae1e60afff12a7ff51",
+      "loadorder.txt": "eb5db0846717f289b92d15f08d29f689400b9351715e3c909e83d6ae3d5c9ce0",
+      "plugingroups.txt": "d349629f7726bbc46305bad1a8a94e86667018f96200c043f581f285aef7100a"
+    }
+  }
+}
