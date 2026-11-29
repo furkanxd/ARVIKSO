@@ -186,3 +186,10 @@ Ayraç adları paketteki özgün adlarıyla korunmuştur. İngilizce açıklamal
 - **UNBOUND (önerilen):** [modlist.txt](raw/unbound/modlist.txt) · [plugins.txt](raw/unbound/plugins.txt) · [loadorder.txt](raw/unbound/loadorder.txt) · [plugingroups.txt](raw/unbound/plugingroups.txt)
 
 [Özet ve kaynak doğrulama değerleri / Summary and source hashes](snapshot.json). İsimler, sıra, seçim durumu ve kategori bilgileri yayımlanır; hesap bilgileri, kayıt oyunları, özel çalışma notları ve yerel bilgisayar yolları dahil değildir. / Only names, order, selection states and category metadata are published; account data, saves, private work notes and local machine paths are excluded.
+
+## Load Order Library
+
+- **[UNBOUND (önerilen / recommended)](https://loadorderlibrary.com/lists/arvikso-0-3-0-1-beta-unbound-recommended)**
+- **[KLASİK BAŞLANGIÇ / Classic Helgen](https://loadorderlibrary.com/lists/arvikso-0-3-0-1-beta-classic-helgen)**
+
+[Paylaşım kapsamı ve doğrulama / Scope and verification](LOAD-ORDER-LIBRARY.md). Her kayıt yayımlanan beta profilinin üç liste dosyasını içerir. / Each entry contains the three list files from the released beta profile.

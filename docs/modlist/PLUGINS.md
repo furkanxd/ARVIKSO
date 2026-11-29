@@ -123,3 +123,7 @@ Gruplar yükleme sırasındaki ilk görünümlerine göre; eklentiler yeniden s�
 - **UNBOUND (önerilen):** [loadorder.txt](raw/unbound/loadorder.txt) · [plugins.txt](raw/unbound/plugins.txt) · [plugingroups.txt](raw/unbound/plugingroups.txt)
 
 Bunlar başvuru içindir; mevcut profil dosyalarınızın üzerine kopyalamayın ve otomatik sıralama çalıştırmayın. / Reference only: do not overwrite your profile or auto-sort the collection based on this catalog.
+
+## Load Order Library görünümü / View
+
+[Unbound](https://loadorderlibrary.com/lists/arvikso-0-3-0-1-beta-unbound-recommended) · [Classic Helgen](https://loadorderlibrary.com/lists/arvikso-0-3-0-1-beta-classic-helgen) · [Açıklama / About](LOAD-ORDER-LIBRARY.md)
