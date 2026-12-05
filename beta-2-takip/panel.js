@@ -32,7 +32,7 @@ const picture=new Image();picture.src="./ejderha.jpg";
 const readyImage=picture.decode().then(()=>true).catch(()=>false);
 function duration(s){const n=Math.max(0,Math.floor(((s.end||s.seen)-s.start)/60));return n>=60?Math.floor(n/60)+" sa "+n%60+" dk":n+" dk";}
 async function decrypt(box){
- if(box.v!==1||typeof box.iv!=="string"||typeof box.data!=="string"||box.data.length>4000)throw Error();
+ if(box.v!==1||typeof box.iv!=="string"||typeof box.data!=="string"||box.data.length>65536)throw Error();
  const clear=await crypto.subtle.decrypt({name:"AES-GCM",iv:decode(box.iv)},key,decode(box.data));
  const s=JSON.parse(new TextDecoder().decode(clear));
  if(s.v!==1||!Object.hasOwn(phases,s.phase)||s.steps?.length!==7||!s.steps.every(x=>Object.hasOwn(badges,x))||![s.start,s.seen].every(Number.isFinite)||s.seen<s.start)throw Error();
@@ -44,7 +44,8 @@ function paintUI(s){
  $("phase").textContent=phases[s.phase][0];$("message").textContent=old?"Güncel sinyal alınamıyor. Aşağıdaki saat son doğrulanmış bildirime ait.":phases[s.phase][1];
  $("start").textContent=fmt(s.start);$("last").textContent=fmt(s.seen)+" · TSİ";$("last").title=displayDay(s.seen);$("elapsed").textContent=duration(s);
  $("steps").replaceChildren(...stages.map((name,i)=>{const li=document.createElement("li"),icon=document.createElement("i"),span=document.createElement("span"),small=document.createElement("small");const [cl,label]=badges[s.steps[i]];li.className=cl;span.textContent=name;small.textContent=label;li.append(icon,span,small);return li;}));
- const signature=JSON.stringify([s,old]);if(lastStory!==signature){lastStory=signature;void paintStory(s,old).catch(()=>{$("exportNote").textContent="Görsel hazırlanamadı. Sayfayı yenileyip tekrar deneyebilirsin.";});}
+ window.arviksoBuildDetails?.(s);
+ const signature=JSON.stringify([s.phase,s.steps,s.seen,old]);if(lastStory!==signature){lastStory=signature;void paintStory(s,old).catch(()=>{$("exportNote").textContent="Görsel hazırlanamadı. Sayfayı yenileyip tekrar deneyebilirsin.";});}
 }
 function wrap(ctx,text,x,y,width,step){
  let line="";for(const word of text.split(" ")){const joined=line?line+" "+word:word;if(line&&ctx.measureText(joined).width>width){ctx.fillText(line,x,y);y+=step;line=word;}else{line=joined;}}
