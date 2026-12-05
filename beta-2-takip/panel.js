@@ -27,7 +27,7 @@ const age=s=>Math.max(0,Date.now()/1000-s.seen);
 const isFinal=p=>["ready","buildfail","auditfail","installfail"].includes(p);
 const stale=s=>!isFinal(s.phase)&&(s.phase==="quiet"||age(s)>360);
 const decode=s=>Uint8Array.from(atob(s.replaceAll("-","+").replaceAll("_","/").padEnd(Math.ceil(s.length/4)*4,"=")),c=>c.charCodeAt(0));
-let key=null,current=null,fetching=false,storyBlob=null,storyURL=null,generation=0,lastStory="";
+let lastApiAttempt=0,key=null,current=null,fetching=false,storyBlob=null,storyURL=null,generation=0,lastStory="";
 const picture=new Image();picture.src="./ejderha.jpg";
 const readyImage=picture.decode().then(()=>true).catch(()=>false);
 function duration(s){const n=Math.max(0,Math.floor(((s.end||s.seen)-s.start)/60));return n>=60?Math.floor(n/60)+" sa "+n%60+" dk":n+" dk";}
@@ -78,8 +78,20 @@ async function refresh(){
  if(fetching||!key)return;fetching=true;$("check").disabled=true;
  const control=new AbortController(),timer=setTimeout(()=>control.abort(),12000);
  try{
-  const response=await fetch(stateUrl+"?t="+Math.floor(Date.now()/30000),{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:control.signal});
-  if(!response.ok)throw Error();const box=await response.json(),s=await decrypt(box);
+  const tick=Math.floor(Date.now()/30000), options={cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:control.signal};
+  let box,s;
+  if(Date.now()-lastApiAttempt>125000){
+   lastApiAttempt=Date.now();
+   try{
+    const api="https://api.github.com/repos/furkanxd/ARVIKSO/contents/state.json?ref=beta2-live-status&t="+tick;
+    const reply=await fetch(api,options);if(!reply.ok)throw Error();
+    const meta=await reply.json();box=JSON.parse(atob(meta.content));s=await decrypt(box);
+   }catch{box=null;}
+  }
+  if(!s){
+   const response=await fetch(stateUrl+"?t="+tick,options);if(!response.ok)throw Error();
+   box=await response.json();s=await decrypt(box);
+  }
   if(!current||s.seen>=current.seen){current=s;try{localStorage.setItem("arvikso-b2-envelope",JSON.stringify(box));}catch{}}
   paintUI(current);$("notice").textContent="";
  }catch{if(current){paintUI(current);$("notice").textContent="Bağlantı yenilenemedi. Son alınan durum gösteriliyor.";}else{$("gate").querySelector("p").textContent="Durum açılamadı. İnternet bağlantını ve kişisel linkin tamamını kontrol et.";}}
