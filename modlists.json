@@ -20,7 +20,8 @@
       "readme": "https://github.com/furkanxd/ARVIKSO#readme",
       "download": "https://authored-files.wabbajack.org/ARVIKSO-0.3.0.2-beta.wabbajack_1a3298d0-747b-42ba-b467-57bbd38cb1f7",
       "machineURL": "ARVIKSO",
-      "discordURL": "https://discord.gg/FXe6UX48ss"
+      "discordURL": "https://discord.gg/FXe6UX48ss",
+      "websiteURL": "https://furkanxd.github.io/ARVIKSO/beta-2/arsivler/"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",

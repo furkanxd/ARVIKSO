@@ -14,6 +14,7 @@ A Turkish and English Wabbajack collection for Skyrim Special Edition. Choose a 
 | --- | --- | --- |
 | Kurulum / Installation | [Steam, Wabbajack ve ilk açılış](INSTALLATION.md) | [Steam, Wabbajack and first launch](INSTALLATION.en.md) |
 | Dosyalar / Archives | [Resmî ENB ZIP’i ve elle indirmeler](docs/MANUAL-DOWNLOADS.md) | [Official ENB ZIP and manual downloads](docs/MANUAL-DOWNLOADS.en.md) |
+| Paket içeriği / Package contents | [4.046 arşivde ara](https://furkanxd.github.io/ARVIKSO/beta-2/arsivler/) | [Search all 4,046 archives](https://furkanxd.github.io/ARVIKSO/beta-2/arsivler/) |
 | Kontroller / Controls | [Klavye, fare ve oyun kolu](docs/CONTROLS.md) | [Keyboard, mouse and controller](docs/CONTROLS.en.md) |
 | Alan / Storage | [Disk ve donanım planı](docs/REQUIREMENTS.md) | [Storage and hardware planning](docs/REQUIREMENTS.en.md) |
 | Sürüm / Release | [Beta 2 değişiklikleri ve bilinen sorun](docs/beta-2/CHANGES.md) | [Beta 2 changes and known issue](docs/beta-2/CHANGES.md#english) |
