@@ -2,7 +2,7 @@
 
 [Türkçe](INSTALLATION.md) · [Keyboard, mouse and controller](docs/CONTROLS.en.md) · [Manual downloads](docs/MANUAL-DOWNLOADS.en.md) · [Release status](docs/RELEASE-STATUS.md)
 
-**BETA 0.3.0.1 is the current public download.** This guide covers 0.3.0.2. Beta 2 is undergoing clean-install and ENB checks. To install the previous release today, use the [0.3.0.1 package](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta) with its [matching guide](https://github.com/furkanxd/ARVIKSO/blob/2199f02c2dda0f87e28d247203571b64dd48fceb/INSTALLATION.en.md).
+**[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Temiz kurulum ve iki profilin ENB testleri sürüyor. Clean-install and ENB checks for both profiles are in progress. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).
 
 ## 1. Prepare Skyrim and your drives
 

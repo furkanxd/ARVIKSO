@@ -2,7 +2,7 @@
 
 [English](INSTALLATION.en.md) · [Tuşlar ve oyun kolu](docs/CONTROLS.md) · [İndirilecek dosyalar](docs/MANUAL-DOWNLOADS.md) · [Sürüm durumu](docs/RELEASE-STATUS.md)
 
-**BETA 0.3.0.1 şu anda indirilebilen sürüm.** Bu rehber 0.3.0.2 içindir. Beta 2 temiz kurulum ve ENB kontrolünde. Bugün önceki sürümü kurmak için [0.3.0.1 paketini](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta) ve [o sürümün rehberini](https://github.com/furkanxd/ARVIKSO/blob/2199f02c2dda0f87e28d247203571b64dd48fceb/INSTALLATION.md) birlikte kullanın.
+**[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Temiz kurulum ve iki profilin ENB testleri sürüyor. Clean-install and ENB checks for both profiles are in progress. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).
 
 ## 1. Skyrim’i ve diskleri hazırlayın
 

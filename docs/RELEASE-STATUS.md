@@ -1,19 +1,17 @@
-# Beta 2 · Yayın durumu / Release status
+# ARVIKSO Beta 2
 
-**0.3.0.2** · 6 Aralık / December 2026
+**[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.2-beta.wabbajack_1a3298d0-747b-42ba-b467-57bbd38cb1f7)**
 
-| Aşama / Stage | Durum / Status |
-| --- | --- |
-| Wabbajack paketi / Build | Tamamlandı / Complete |
-| Paket bütünlüğü, gizlilik ve sekiz profil listesi / Package integrity, privacy and eight profile lists | Doğrulandı / Passed |
-| Resmî ENB 0.505 ZIP kaynak testi / Official ENB archive acquisition test | Elle indirilen arşiv doğrulandı / Official manual download verified |
-| Tam temiz kurulum / Full clean install | Sürüyor / In progress |
-| Klasik ve UNBOUND ENB önayarları / Installed profiles and ENB presets | Kurulum sonucunu bekliyor / Pending clean install |
-| Genel indirme ve Discord / Public download and Discord announcement | Yayın kontrollerini bekliyor / Pending release checks |
+Klasik Helgen ve UNBOUND için Türkçe ve İngilizce seçenekler bulunur. Paket gizlilik denetiminden geçti. Farklı bir klasöre kurun ve kayıtlarınızı yedekleyin. Temiz kurulum ve iki profilin ENB testleri sürüyor.
 
-**Güncel herkese açık sürüm / Current public release:** [0.3.0.1 beta](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta).
+Classic Helgen and UNBOUND support Turkish and English. The package passed its privacy audit. Use a separate installation folder and back up your saves. Clean-install and ENB checks for both profiles are in progress.
 
-Beta 2 paket dosyası / package filename: `ARVIKSO-0.3.0.2-beta.wabbajack` · **27,837,287,001 bytes**
-SHA-256: `07f1e10e63d472bf12cc524b8356603ece48442fe507271aa75995837e49a330`
+ENB 0.505 için resmî ZIP’i indirme klasörüne koyun. [Türkçe kurulum rehberi](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.md). Place the official ENB ZIP in your downloads folder. [English installation guide](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.en.md).
 
-[Değişiklikler ve bilinen Arcadia kaş sorunu / Changes and known Arcadia eyebrow issue](beta-2/CHANGES.md) · [TR kurulum](../INSTALLATION.md) · [English installation](../INSTALLATION.en.md)
+Bilinen sorun / Known issue · Arcadia kadın karakter önayarında kaşlar hatalı görünebilir. Eyebrows may appear incorrect with the Arcadia female character preset.
+
+**0.3.0.2** · 27.84 GB Wabbajack · 4,046 kaynak / archive entries.
+
+SHA-256 `07f1e10e63d472bf12cc524b8356603ece48442fe507271aa75995837e49a330`
+
+[Ayrıntılı kurulum / Installation guide](https://github.com/furkanxd/ARVIKSO#readme)
