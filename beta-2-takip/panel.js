@@ -98,7 +98,7 @@ async function refresh(){
    const response=await fetch(stateUrl+"?t="+tick,options);if(!response.ok)throw Error();
    box=await response.json();s=await decrypt(box);
   }
-  if(!current||s.seen>current.seen||(s.seen===current.seen&&(s.upload?.at||0)>=(current.upload?.at||0))){current=s;try{localStorage.setItem("arvikso-b2-envelope",JSON.stringify(box));}catch{}}
+  if(!current||(s.sampled_at??s.seen)>=(current.sampled_at??current.seen)){current=s;try{localStorage.setItem("arvikso-b2-envelope",JSON.stringify(box));}catch{}}
   paintUI(current);$("notice").textContent="";
  }catch{if(current){paintUI(current);$("notice").textContent="Bağlantı yenilenemedi. Son alınan durum gösteriliyor.";}else{$("gate").querySelector("p").textContent="Durum açılamadı. İnternet bağlantını ve kişisel linkin tamamını kontrol et.";}}
  finally{clearTimeout(timer);fetching=false;$("check").disabled=false;}
