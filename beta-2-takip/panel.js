@@ -43,7 +43,23 @@ async function decrypt(box){
  if(s.v!==1||!Object.hasOwn(phases,s.phase)||s.steps?.length!==7||!s.steps.every(x=>Object.hasOwn(badges,x))||![s.start,s.seen].every(Number.isFinite)||s.seen<s.start)throw Error();
  return s;
 }
+let releaseImages;
+async function loadReleaseImages() {
+ const response = await fetch("./stories.json");
+ if (!response.ok) throw new Error();
+ const box = await response.json();
+ const clear = await crypto.subtle.decrypt({name:"AES-GCM",iv:decode(box.iv)},key,decode(box.data));
+ const images = JSON.parse(new TextDecoder().decode(clear));
+ for (const lang of ["TR","EN"]) {
+  const link = $("release-"+lang.toLowerCase());
+  link.href = URL.createObjectURL(new Blob([decode(images[lang])], {type:"image/jpeg"}));
+  link.download = "ARVIKSO-Beta2-"+lang+".jpg";
+  link.hidden = false;
+ }
+}
 function paintUI(s){
+ if (!releaseImages) releaseImages = loadReleaseImages().catch(()=>{releaseImages=null;$("release-note").textContent="Görseller yüklenemedi. Şimdi yenile ile tekrar deneyebilirsin.";});
+
  $("gate").hidden=true;$("app").hidden=false;const old=stale(s);
  $("live").textContent=isFinal(s.phase)?"Sonuç bildirildi":old?"Son bilinen durum":"Canlı takip";$("live").classList.toggle("warn",old||s.phase.endsWith("fail"));
  $("phase").textContent=phases[s.phase][0];$("message").textContent=old?"Güncel sinyal alınamıyor. Aşağıdaki saat son doğrulanmış bildirime ait.":phases[s.phase][1];
