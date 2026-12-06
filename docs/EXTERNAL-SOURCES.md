@@ -1,5 +1,7 @@
 # Nexus dışı indirme kaynakları
 
+> **0.3.0.1** · [Beta 2 için 73 kaynak / The 73 sources selected for Beta 2](SELECTED-SOURCES.md)
+
 [Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Önceden indirme adımları](MANUAL-DOWNLOADS.md)
 
 **Son kontrol: 28 Kasım 2026.** Bu liste 0.3.0.1 derleme adayının arşiv havuzundaki **75 Nexus dışı kaynağı** gösterir. Son paketin arşiv seçimi henüz tamamlanmadığı için listedeki her dosyanın kuruluma gerekeceği söylenemez. Hepsini elle indirmeniz zorunlu değildir; yayımlanan paketin istediği sürüm ve içerik esas alınır.

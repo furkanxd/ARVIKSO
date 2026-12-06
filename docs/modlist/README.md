@@ -1,5 +1,7 @@
 # ARVIKSO — Tüm modlar / Complete mod catalog
 
+> **0.3.0.1 arşivi / historical inventory** · [Beta 2 için güncel katalog / Current Beta 2 catalog](../beta-2/catalog/README.md)
+
 **0.3.0.1 beta · 28 Kasım / November 2026 paketi · 29 Kasım / November 2026 tarihinde çıkarıldı.**
 
 [Plugin load order / Eklenti sırası](PLUGINS.md) · [MO2 kategorileri / Categories](CATEGORIES.md) · [Kurulum](../../INSTALLATION.md) · [English guide](../../INSTALLATION.en.md)

@@ -1,54 +1,46 @@
 # ARVIKSO
 
-![ARVIKSO — Türkçe / English](assets/arvikso-wabbajack-tr-en-v4.jpg)
+![ARVIKSO · Türkçe ve English](assets/arvikso-wabbajack-tr-en-v4.jpg)
 
-**Skyrim Special Edition · Full PBR · Community Shaders · Türkçe / English**
+Skyrim Special Edition için Türkçe ve İngilizce Wabbajack koleksiyonu. Klasik Helgen veya UNBOUND ile başlayın. MO2 içinden grafik sistemini, ekran düzenini, kaliteyi ve isteğe bağlı karakter paketlerini seçin.
 
-**[English installation guide](INSTALLATION.en.md)** · **[Türkçe kurulum rehberi](INSTALLATION.md)** · **[Discord](https://discord.gg/FXe6UX48ss)**
+A Turkish and English Wabbajack collection for Skyrim Special Edition. Choose a classic Helgen or UNBOUND start, then select your renderer, screen layout, quality and optional character kit in MO2.
 
-ARVIKSO brings a cinematic Skyrim together with Turkish and English language options, classic Helgen and Unbound starts, three quality presets and the ARVIKSO Souls visual look. Install through Wabbajack and launch with the included Mod Organizer 2.
+> **BETA 0.3.0.1 · Mevcut indirme / Current download.** [0.3.0.1 paketini indir / Download 0.3.0.1](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta) · [0.3.0.1 TR](https://github.com/furkanxd/ARVIKSO/blob/2199f02c2dda0f87e28d247203571b64dd48fceb/INSTALLATION.md) · [0.3.0.1 EN](https://github.com/furkanxd/ARVIKSO/blob/2199f02c2dda0f87e28d247203571b64dd48fceb/INSTALLATION.en.md). **Beta 2 (0.3.0.2)** derlendi. Temiz kurulum ve ENB testleri sürüyor. / Beta 2 has been built. Clean-install and ENB checks are in progress. [Durum / Status](docs/RELEASE-STATUS.md)
 
-ARVIKSO; Türkçe/İngilizce seçenekleri, klasik Helgen ve Unbound başlangıçları, üç kalite seviyesi ve Souls görünümüyle hazırlanmış bir Wabbajack koleksiyonudur. Kurulumdan sonra kendi MO2'si üzerinden açılır.
+## Beta 2 · Buradan başlayın / Start here
 
-> **BETA 0.3.0.1 · 28 November / Kasım 2026:** **[Download beta / Betayı indir](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.1-beta)**. Archive integrity verified; **clean-install and in-game acceptance testing have NOT been completed**. / Arşiv bütünlüğü doğrulandı; **temiz kurulum ve oyun kabul testi YAPILMADI**. Install in a separate folder and keep your existing setup and saves. / Ayrı klasöre kurun; mevcut kurulumunuzu ve kayıtlarınızı koruyun. [Release status / Yayın durumu](docs/RELEASE-STATUS.md).
-
-## Start here / Buradan başlayın
-
-| Topic / Konu | English | Türkçe |
+| Konu / Topic | Türkçe | English |
 | --- | --- | --- |
-| Complete installation / Baştan sona kurulum | [Install](INSTALLATION.en.md) | [Kurulum](INSTALLATION.md) |
-| Hardware and disk planning / Sistem ve alan | [Requirements](docs/REQUIREMENTS.en.md) | [Gereksinimler](docs/REQUIREMENTS.md) |
-| Prepare exact archives / Arşiv hazırlığı | [Manual downloads](docs/MANUAL-DOWNLOADS.en.md) | [Manuel indirmeler](docs/MANUAL-DOWNLOADS.md) |
-| F11 and mouse side-button mapping | [Controls](docs/CONTROLS.en.md) | [Kontroller](docs/CONTROLS.md) |
-| Excluded optional additions / Ayrı eklentiler | [Post-install add-ons](docs/POST-INSTALL-ADDONS.en.md) | [Kurulum sonrası](docs/POST-INSTALL-ADDONS.md) |
-| Final recipe's non-Nexus sources | [Selected sources / Seçilen kaynaklar](docs/SELECTED-SOURCES.md) | [Seçilen kaynaklar](docs/SELECTED-SOURCES.md) |
-| Release information / Yayın bilgisi | [Status and checksum](docs/RELEASE-STATUS.md) | [Durum ve dosya özeti](docs/RELEASE-STATUS.md) |
-| Complete mod catalog / Tüm modlar | [Mods, categories and separators](docs/modlist/README.md) | [Modlar, kategoriler ve ayraçlar](docs/modlist/README.md) |
-| Load Order Library | [Unbound](https://loadorderlibrary.com/lists/arvikso-0-3-0-1-beta-unbound-recommended) · [Classic Helgen](https://loadorderlibrary.com/lists/arvikso-0-3-0-1-beta-classic-helgen) | [Açıklama / About](docs/modlist/LOAD-ORDER-LIBRARY.md) |
-| Plugins and load order / Eklenti sırası | [Plugin load order](docs/modlist/PLUGINS.md) | [Eklentiler ve yükleme sırası](docs/modlist/PLUGINS.md) |
-| Authors and credits / Kaynaklar | [Credits](CREDITS.md) | [Katkılar](CREDITS.md) |
+| Kurulum / Installation | [Steam, Wabbajack ve ilk açılış](INSTALLATION.md) | [Steam, Wabbajack and first launch](INSTALLATION.en.md) |
+| Dosyalar / Archives | [Resmî ENB ZIP’i ve elle indirmeler](docs/MANUAL-DOWNLOADS.md) | [Official ENB ZIP and manual downloads](docs/MANUAL-DOWNLOADS.en.md) |
+| Kontroller / Controls | [Klavye, fare ve oyun kolu](docs/CONTROLS.md) | [Keyboard, mouse and controller](docs/CONTROLS.en.md) |
+| Alan / Storage | [Disk ve donanım planı](docs/REQUIREMENTS.md) | [Storage and hardware planning](docs/REQUIREMENTS.en.md) |
+| Sürüm / Release | [Beta 2 değişiklikleri ve bilinen sorun](docs/beta-2/CHANGES.md) | [Beta 2 changes and known issue](docs/beta-2/CHANGES.md#english) |
+| MO2 | [Klasik ve UNBOUND mod ve eklenti sırası](docs/beta-2/catalog/README.md) | [Both profile inventories and load orders](docs/beta-2/catalog/README.md) |
+| Kaynaklar / Sources | [Nexus dışı arşiv bağlantıları](docs/SELECTED-SOURCES.md) | [Non-Nexus source links](docs/SELECTED-SOURCES.md) |
 
 ## Size at a glance / Boyut özeti
 
-| Item / Kalem | Decimal GB |
+| Beta 2 · Ondalık GB / Decimal GB | GB |
 | --- | ---: |
-| Wabbajack package / Paket | **18.52** |
-| Mod-archive downloads / Mod indirmeleri | **274.46** |
-| Package + mod downloads / Toplam indirme | **292.98** |
-| Installed collection estimate / Tahmini kurulu koleksiyon | **450.31** |
+| Wabbajack paketi / Wabbajack package | 27.84 |
+| Steam dışında sağlanan arşivler / Non-Steam archives | 283.61 |
+| Paket ve tüm harici arşivler / Package plus all external archives | 311.45 |
+| Tahmini kurulu dosyalar / Estimated installed files | 441.11 |
 
-Downloads exclude the Steam source game and retries; installed size excludes archives and temporary work. A separate clean installation has not yet measured final/peak usage. / İndirme Steam kaynak oyununu ve tekrarları; kurulu boyut arşivleri ve geçici işlemleri içermez. [Detailed space plan / Ayrıntılı alan planı](docs/REQUIREMENTS.en.md#storage).
+Wabbajack eşleşen indirmeleri yeniden kullanabilir. Kurulum ve doğrulama sırasında ek geçici alan gerekir. / Wabbajack can reuse matching downloads. Allow additional temporary space during installation. [TR](docs/REQUIREMENTS.md) · [EN](docs/REQUIREMENTS.en.md)
 
-## F11 / Controls
+## F11 · Oyun içi tuş rehberi / In-game controls
 
-![ARVIKSO English keyboard guide](assets/arvikso-f11-hotkeys-en.png)
+[![Beta 2 kısayolları / Common shortcuts](assets/arvikso-f11-hotkeys-tr.png)](docs/CONTROLS.md)
 
-[Türkçe tuş haritası](assets/arvikso-f11-hotkeys-tr.png). These diagrams use the supplied F11 labels; they are not in-game screenshots. / Bu çizimler mevcut F11 etiketlerinden hazırlanmıştır; oyun ekran görüntüsü değildir.
+[Tam Türkçe tuş listesi](docs/CONTROLS.md) · [English quick reference and full controls](docs/CONTROLS.en.md). **F2** fener / lantern · **F3** Tailor · **9** müzik / music · **Num 7** otomatik kamera / Auto Camera.
 
-## Community / Topluluk
+## Topluluk / Community
 
-Join **[ARVIKSO Discord](https://discord.gg/FXe6UX48ss)** for Turkish or English support. Release links are announced in [Releases](https://github.com/furkanxd/ARVIKSO/releases) and the server's official-links channel. **Code → Download ZIP is only this documentation, not the collection.**
+[Discord](https://discord.gg/FXe6UX48ss) · [Sürümler / Releases](https://github.com/furkanxd/ARVIKSO/releases) · [Katkılar / Credits](CREDITS.md)
 
-Türkçe ve İngilizce destek için **[Discord'a katılın](https://discord.gg/FXe6UX48ss)**. İndirme bağlantıları Releases ve sunucunun resmî bağlantılar kanalında duyurulur. **Code → Download ZIP koleksiyonu indirmez.**
+Oyun paketini sürüm sayfasındaki Wabbajack indirmesinden alın. GitHub’ın **Code → Download ZIP** düğmesi bu belgeleri indirir. Koleksiyonda yetişkinlere yönelik isteğe bağlı içerik bulunur. Modlar özgün yapımcılarına aittir.
 
-Only public collection documentation and guide assets belong in this repository. Third-party mods remain their authors' work and are obtained from their original sources. Some collection content is adult-oriented; review the release information before installing.
+Use the Wabbajack download on the release page to install the collection. GitHub’s **Code → Download ZIP** downloads these documents. The collection includes optional adult content. Third-party mods belong to their respective authors.

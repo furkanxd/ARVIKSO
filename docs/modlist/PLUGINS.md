@@ -1,5 +1,7 @@
 # Eklentiler ve yükleme sırası / Plugins and load order
 
+> **0.3.0.1** · [Beta 2: iki profilin eklenti sırası / Both Beta 2 plugin lists](../beta-2/catalog/README.md)
+
 [Tüm modlar / All mods](README.md) · [Kurulum / Installation](../../INSTALLATION.md) · [English installation](../../INSTALLATION.en.md)
 
 **ARVIKSO 0.3.0.1 beta · yayımlanan paketin anlık görüntüsü / released-package snapshot.**

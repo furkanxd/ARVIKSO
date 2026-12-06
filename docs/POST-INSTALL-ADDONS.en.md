@@ -1,5 +1,7 @@
 # Optional additions after installation
 
+> **Beta 2 (0.3.0.2):** Both optional archives below are also excluded from the Beta 2 recipe. [Beta 2 installation](../INSTALLATION.en.md) · [Required manual downloads](MANUAL-DOWNLOADS.en.md)
+
 [Home](../README.md) · [Install](../INSTALLATION.en.md) · [Türkçe](POST-INSTALL-ADDONS.md)
 
 **0.3.0.1 excludes the following two additions.** Finish the main Wabbajack installation and verify a new game before adding either. Placing their archives in Downloads does not automatically install them. The optional paths below have not passed a clean-install gameplay test; keep your working baseline or use a separate copied MO2 profile.

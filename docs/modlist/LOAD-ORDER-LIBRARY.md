@@ -1,5 +1,7 @@
 # ARVIKSO on Load Order Library / Load Order Library'de ARVIKSO
 
+> [Beta 2 için Klasik ve UNBOUND listeleri / Beta 2 profile lists on GitHub](../beta-2/catalog/README.md)
+
 **0.3.0.1 beta · released 2026-11-28 · catalog uploaded 2026-11-29**
 
 | Profile / Profil | Public listing / Herkese açık liste |

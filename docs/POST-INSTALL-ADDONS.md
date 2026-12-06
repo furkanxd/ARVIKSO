@@ -1,5 +1,7 @@
 # Kurulum sonrası isteğe bağlı eklentiler
 
+> **Beta 2 (0.3.0.2):** Aşağıdaki iki isteğe bağlı arşiv Beta 2 kurulum tarifinde de yer almıyor. [Beta 2 ana kurulumu](../INSTALLATION.md) · [Gerekli elle indirmeler](MANUAL-DOWNLOADS.md)
+
 [English](POST-INSTALL-ADDONS.en.md) · [Ana sayfa](../README.md) · [Temiz kurulum](../INSTALLATION.md) · [Kurulum öncesi indirmeler](MANUAL-DOWNLOADS.md)
 
 **0.3.0.1 derleme adayı**, aşağıdaki iki eklenti olmadan hazırlandı. Ana kurulum bunları istemez. Dosyaları önceden indirebilirsiniz; ancak Downloads'a koymak bu iki modu otomatik kurmaz. Önce Wabbajack'in ana kurulumu başarıyla bitmelidir.
