@@ -2,8 +2,9 @@
 const stateUrl="https://raw.githubusercontent.com/furkanxd/ARVIKSO/beta2-live-status/state.json";
 const $=id=>document.getElementById(id);
 const stages=["Oyun testi","Temiz aday","Dosya ve gizlilik kontrolü","Kaynak arşivleri","Wabbajack derlemesi","Paket ve temiz kurulum","Yayın kararı"];
-const badges={ok:["pass","Doğrulandı"],working:["run","Sürüyor"],review:["run","İnceleniyor"],fail:["fail","İnceleme gerekli"],wait:["","Bekliyor"]};
+const badges={cancelled:["","İptal edildi"],ok:["pass","Doğrulandı"],working:["run","Sürüyor"],review:["run","İnceleniyor"],fail:["fail","İnceleme gerekli"],wait:["","Bekliyor"]};
 const phases={
+ installcancelled:["Temiz kurulum iptal edildi","Klasik ve UNBOUND için temiz kurulum sonrası ENB kontrolleri tamamlanmadı."],
  spacehold:["SSD alanı bekleniyor","Derleme disk alanı açılana kadar duraklatıldı."],
  noactivity:["Derlemede hareket bekleniyor","Derleyici günlüğünde ve işlem sayaçlarında ilerleme gözlenmedi."],
  shipfail:["Yayın incelemede","Yayın sırasındaki bir kontrol müdahale gerektiriyor."],
@@ -29,7 +30,7 @@ const date=new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",day:"2-di
 const fmt=t=>clock.format(new Date(t*1000));
 const displayDay=t=>date.format(new Date(t*1000));
 const age=s=>Math.max(0,Date.now()/1000-s.seen);
-const isFinal=p=>["ready","buildfail","auditfail","installfail","publicdone","shipfail"].includes(p);
+const isFinal=p=>["installcancelled","ready","buildfail","auditfail","installfail","publicdone","shipfail"].includes(p);
 const stale=s=>!isFinal(s.phase)&&(s.phase==="quiet"||age(s)>360);
 const decode=s=>Uint8Array.from(atob(s.replaceAll("-","+").replaceAll("_","/").padEnd(Math.ceil(s.length/4)*4,"=")),c=>c.charCodeAt(0));
 let lastApiAttempt=0,key=null,current=null,fetching=false,storyBlob=null,storyURL=null,generation=0,lastStory="";
