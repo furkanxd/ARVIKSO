@@ -2,7 +2,7 @@
 
 [Türkçe](INSTALLATION.md) · [Keyboard, mouse and controller](docs/CONTROLS.en.md) · [Manual downloads](docs/MANUAL-DOWNLOADS.en.md) · [Release status](docs/RELEASE-STATUS.md)
 
-**[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Temiz kurulum ve iki profilin ENB testleri sürüyor. Clean-install and ENB checks for both profiles are in progress. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).
+**[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. A player completed a clean installation of Beta 2 and verified switching between all MO2 user options. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).
 
 ## 1. Prepare Skyrim and your drives
 
@@ -12,12 +12,16 @@
 
 ## 2. Prepare the archives and run Wabbajack
 
-**Installing ENB 0.505.** Use the download button on the official release page to get `enbseries_skyrimse_v0505.zip`. Keep its original filename and place the unopened ZIP in your selected Wabbajack downloads folder before starting the installation. If the ENB download already stopped, rerun Wabbajack with the same install and downloads folders. [ENBSeries 0.505](https://enbdev.com/mod_tesskyrimse_v0505.htm).
+**ENB 0.505 · If the last archive stalls**
+
+1. If **Preflight → Automated downloads** stops at `enbseries_skyrimse_v0505.zip`, choose **Download by hand**, then **Open page** in the **Manual download** screen. Your browser may start the download immediately.
+2. If the browser pauses only because of an insecure connection or an uncommon download, check that the source is **enbdev.com** and the filename matches exactly. You can choose **Keep / Download anyway** for this file. Stop if malware is detected.
+3. Leave the unopened ZIP in the **Downloads** folder Wabbajack says it is watching. Wabbajack picks it up, verifies the contents and continues. If you saved it elsewhere, choose **I downloaded it elsewhere** and select the ZIP. If it fails to match, download it again from the [official 0.505 page](https://enbdev.com/mod_tesskyrimse_v0505.htm). The expected size is **3,363,815 bytes**. The [manual downloads table](docs/MANUAL-DOWNLOADS.en.md) lists its SHA-256.
 
 All three graphics systems ship in one installation. Wabbajack needs this archive during installation even if you plan to play with Community Shaders. Original links, names and sizes for the remaining manual files are in the [download list](docs/MANUAL-DOWNLOADS.en.md).
 
 1. Open [Wabbajack](https://www.wabbajack.org/) and sign in to Nexus. Beta 2 was compiled with **4.3.2.2**.
-2. Once published, get `ARVIKSO-0.3.0.2-beta.wabbajack` from **0.3.0.2** on the [Releases page](https://github.com/furkanxd/ARVIKSO/releases). Select **Install from disk** in Wabbajack. GitHub’s **Code → Download ZIP** downloads the documentation.
+2. In **Browse lists**, enable **Non-featured** and **NSFW**, search for **ARVIKSO**, then choose **0.3.0.2 → Download & Install**. You can also open the [.wabbajack package from the release page](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta) using **Install from disk**.
 3. For **Installation Location**, select the empty Beta 2 folder. For **Download Location**, select the folder that contains your archives. Complete any browser downloads Wabbajack requests. After an interruption, resume with the same package and both folders.
 4. After Wabbajack reports success, open `ModOrganizer.exe` inside the new installation.
 

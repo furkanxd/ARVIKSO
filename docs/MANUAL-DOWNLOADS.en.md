@@ -2,7 +2,7 @@
 
 [Installation](../INSTALLATION.en.md) · [Türkçe](MANUAL-DOWNLOADS.md)
 
-For **0.3.0.2**, place these original archives, unopened, in Wabbajack’s **Download Location** folder. Matching archives can be reused from a previous installation. For ENB, use the download button on the official version page.
+For **0.3.0.2**, place these original archives, unopened, in Wabbajack’s **Download Location** folder. Matching archives can be reused from a previous installation. If ENB is the last file, select **Download by hand → Open page**. Leave the unopened ZIP in the Downloads folder Wabbajack is watching. [Browser prompts and alternate folder](../INSTALLATION.en.md).
 
 | Archive | Download | Bytes | SHA-256 |
 | --- | --- | --- | --- |

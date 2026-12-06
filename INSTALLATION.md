@@ -2,7 +2,7 @@
 
 [English](INSTALLATION.en.md) · [Tuşlar ve oyun kolu](docs/CONTROLS.md) · [İndirilecek dosyalar](docs/MANUAL-DOWNLOADS.md) · [Sürüm durumu](docs/RELEASE-STATUS.md)
 
-**[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Temiz kurulum ve iki profilin ENB testleri sürüyor. Clean-install and ENB checks for both profiles are in progress. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).
+**[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Bir oyuncu Beta 2’yi temiz kurdu ve MO2’deki tüm kullanıcı seçenekleri arasında geçişi doğruladı. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).
 
 ## 1. Skyrim’i ve diskleri hazırlayın
 
@@ -12,12 +12,16 @@
 
 ## 2. Arşivleri hazırlayıp Wabbajack’i çalıştırın
 
-**ENB 0.505 kurulumu.** Resmî sürüm sayfasındaki indirme düğmesinden `enbseries_skyrimse_v0505.zip` dosyasını indir. ZIP dosyasını açmadan, adıyla birlikte Wabbajack’te seçtiğin indirme klasörüne koy. Ardından kurulumu başlat. Kurulum ENB indirmesinde durduysa aynı hedef ve indirme klasörleriyle tekrar çalıştır. [ENBSeries 0.505](https://enbdev.com/mod_tesskyrimse_v0505.htm).
+**ENB 0.505 · Son arşiv beklemede kalırsa**
+
+1. **Preflight → Automated downloads** ekranında kalan dosya `enbseries_skyrimse_v0505.zip` ise **Download by hand** düğmesine basın. Açılan **Manual download** ekranında **Open page** seçeneğini kullanın. Tarayıcı indirmeyi doğrudan başlatabilir.
+2. Tarayıcı yalnızca güvenli olmayan bağlantı veya az indirilen dosya uyarısıyla indirmeyi duraklatırsa, kaynağın **enbdev.com** ve dosya adının yukarıdakiyle aynı olduğunu kontrol edin. Bu dosya için **Yine de indir / Sakla** seçeneğini kullanabilirsiniz. Zararlı yazılım algılanırsa durun.
+3. ZIP’i açmadan Wabbajack’in ekranda izlediğini belirttiği **İndirilenler** klasöründe bırakın. Wabbajack dosyayı algılar, içeriğini doğrular ve kuruluma devam eder. Başka klasöre indirdiyseniz **I downloaded it elsewhere** ile ZIP’i gösterin. Dosya eşleşmezse [resmî 0.505 sayfasından](https://enbdev.com/mod_tesskyrimse_v0505.htm) yeniden alın. Beklenen boyut **3.363.815 bayt**, SHA-256 değeri [elle indirilen dosyalar](docs/MANUAL-DOWNLOADS.md) tablosundadır.
 
 Seçilebilir grafik sistemleri aynı kurulum paketindedir. Community Shaders kullanacak olsanız bile Wabbajack kurulum sırasında ENB arşivini ister. Elle sağlanan diğer dosyaların adları, boyutları ve özgün bağlantıları [indirme listesinde](docs/MANUAL-DOWNLOADS.md) bulunur.
 
 1. [Resmî Wabbajack uygulamasını](https://www.wabbajack.org/) açın ve Nexus hesabınızla oturum açın. Beta 2 için kullanılan derleyici sürümü **4.3.2.2**.
-2. Beta 2 yayımlandığında [Releases](https://github.com/furkanxd/ARVIKSO/releases) sayfasındaki **0.3.0.2** indirmesinden `ARVIKSO-0.3.0.2-beta.wabbajack` dosyasını alın. Wabbajack’te **Install from disk** ile açın. GitHub’daki **Code → Download ZIP** proje belgelerini indirir.
+2. **Browse lists** ekranında **Non-featured** ve **NSFW** filtrelerini açıp **ARVIKSO** arayın. **0.3.0.2 → Download & Install** seçeneğine basın. [Sürüm sayfasından indirdiğiniz .wabbajack paketini](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta) **Install from disk** ile de açabilirsiniz.
 3. **Installation Location** alanında boş Beta 2 klasörünü, **Download Location** alanında hazırladığınız arşiv klasörünü seçin. İstenen tarayıcı indirmelerini tamamlayın. Kurulum kesilirse aynı paketle aynı iki konumu seçerek devam edin.
 4. Başarı bildiriminin ardından kurulum klasörünün içindeki `ModOrganizer.exe` dosyasını açın.
 

@@ -2,11 +2,11 @@
 
 **[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.2-beta.wabbajack_1a3298d0-747b-42ba-b467-57bbd38cb1f7)**
 
-Klasik Helgen ve UNBOUND için Türkçe ve İngilizce seçenekler bulunur. Paket gizlilik denetiminden geçti. Farklı bir klasöre kurun ve kayıtlarınızı yedekleyin. Temiz kurulum ve iki profilin ENB testleri sürüyor.
+Klasik Helgen ve UNBOUND için Türkçe ve İngilizce seçenekler bulunur. Paket gizlilik denetiminden geçti. Farklı bir klasöre kurun ve kayıtlarınızı yedekleyin. Bir oyuncu Beta 2’yi temiz kurdu ve MO2’deki tüm kullanıcı seçenekleri arasında geçişi doğruladı.
 
-Classic Helgen and UNBOUND support Turkish and English. The package passed its privacy audit. Use a separate installation folder and back up your saves. Clean-install and ENB checks for both profiles are in progress.
+Classic Helgen and UNBOUND support Turkish and English. The package passed its privacy audit. Use a separate installation folder and back up your saves. A player completed a clean installation of Beta 2 and verified switching between all MO2 user options.
 
-ENB 0.505 için resmî ZIP’i indirme klasörüne koyun. [Türkçe kurulum rehberi](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.md). Place the official ENB ZIP in your downloads folder. [English installation guide](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.en.md).
+ENB 0.505 son dosyada beklerse **Download by hand → Open page** adımlarını izleyin. [Türkçe kurulum rehberi](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.md). If ENB 0.505 stalls at the last file, choose **Download by hand → Open page**. [English installation guide](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.en.md).
 
 Bilinen sorun / Known issue · Arcadia kadın karakter önayarında kaşlar hatalı görünebilir. Eyebrows may appear incorrect with the Arcadia female character preset.
 

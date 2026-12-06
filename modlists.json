@@ -2,7 +2,7 @@
   {
     "$type": "ModListMetadata, Wabbajack.Lib",
     "title": "ARVIKSO — Beta",
-    "description": "Beta 2 · TR / EN · Klasik ve UNBOUND. Temiz kurulum ve ENB testleri sürüyor. Clean-install and ENB checks for both profiles are in progress.",
+    "description": "Beta 2 · TR / EN · Klasik Helgen & UNBOUND. Temiz kurulum ve MO2 seçenekleri doğrulandı. Clean install and MO2 option switching verified.",
     "author": "ARVIKSO",
     "maintainers": [
       "github/furkanxd"

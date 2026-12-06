@@ -2,7 +2,7 @@
 
 [Kurulum](../INSTALLATION.md) · [English](MANUAL-DOWNLOADS.en.md)
 
-**0.3.0.2** için aşağıdaki özgün dosyaları Wabbajack’in **Download Location** klasörüne açmadan koyun. Eşleşen arşivleri önceki kurulumdan kullanabilirsiniz. ENB’nin sürüm sayfasında indirme düğmesini kullanın.
+**0.3.0.2** için aşağıdaki özgün dosyaları Wabbajack’in **Download Location** klasörüne açmadan koyun. Eşleşen arşivleri önceki kurulumdan kullanabilirsiniz. Son dosya ENB ise **Download by hand → Open page** yolunu izleyin. ZIP’i Wabbajack’in izlediği İndirilenler klasöründe açmadan bırakın. [Tarayıcı uyarısı ve farklı klasöre indirme](../INSTALLATION.md).
 
 | Dosya | İndirme | Bayt | SHA-256 |
 | --- | --- | --- | --- |

@@ -6,7 +6,7 @@ Skyrim Special Edition için Türkçe ve İngilizce Wabbajack koleksiyonu. Klasi
 
 A Turkish and English Wabbajack collection for Skyrim Special Edition. Choose a classic Helgen or UNBOUND start, then select your renderer, screen layout, quality and optional character kit in MO2.
 
-> **[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Temiz kurulum ve iki profilin ENB testleri sürüyor. Clean-install and ENB checks for both profiles are in progress.
+> **[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Bir oyuncu Beta 2’yi temiz kurdu ve MO2’deki tüm kullanıcı seçenekleri arasında geçişi doğruladı. A player completed a clean installation of Beta 2 and verified switching between all MO2 user options.
 
 ## Beta 2 · Buradan başlayın / Start here
 
