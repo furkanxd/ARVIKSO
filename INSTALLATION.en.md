@@ -33,7 +33,7 @@ All three graphics systems ship in one installation. Wabbajack needs this archiv
 ### Install the NPC face hotfix before playing
 
 1. [Download NPC Face Hotfix 1.1 (ZIP)](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-0.3.0.2-NPC-Faces-Hotfix-1.1.zip). After Wabbajack finishes, close Skyrim. In MO2, select **Install a new mod from an archive** and choose the ZIP.
-2. Enable the mod in the left pane and \`ARVIKSO - Beta 2 NPC Faces.esp\` in **Plugins** on the right. In the stock Beta 2 order, place it immediately above \`DynDOLOD.esp\`.
+2. Enable the mod in the left pane and `ARVIKSO - Beta 2 NPC Faces.esp` in **Plugins** on the right. In the stock Beta 2 order, place it immediately above `DynDOLOD.esp`.
 3. If you play both Classic and UNBOUND, enable it in each profile. If you installed the earlier 1.0 three-face Whiterun hotfix, disable it and use 1.1. You can continue your existing save.
 
 The patch matches the head parts in 76 NPC records to the installed face meshes. Both profiles passed file-level checks. In-game visual confirmation is pending. Bothela’s race conflict remains open. [Full NPC list](docs/BETA2-NPC-FACES.txt).

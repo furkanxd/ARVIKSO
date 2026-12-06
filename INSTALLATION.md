@@ -33,7 +33,7 @@ Seçilebilir grafik sistemleri aynı kurulum paketindedir. Community Shaders kul
 ### İlk oynayıştan önce NPC yüz yamasını kurun
 
 1. [NPC yüz düzeltmesi 1.1’i indir (ZIP)](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-0.3.0.2-NPC-Faces-Hotfix-1.1.zip). Wabbajack kurulumu tamamlanınca oyunu kapatın. MO2’de **Arşivden mod kur** ile ZIP’i seçin.
-2. Sol panelde yamayı, sağdaki **Eklentiler** sekmesinde \`ARVIKSO - Beta 2 NPC Faces.esp\` dosyasını etkinleştirin. Beta 2’nin varsayılan sırasında eklentiyi \`DynDOLOD.esp\` dosyasının hemen üstüne yerleştirin.
+2. Sol panelde yamayı, sağdaki **Eklentiler** sekmesinde `ARVIKSO - Beta 2 NPC Faces.esp` dosyasını etkinleştirin. Beta 2’nin varsayılan sırasında eklentiyi `DynDOLOD.esp` dosyasının hemen üstüne yerleştirin.
 3. Klasik ve UNBOUND kullanıyorsanız seçimi iki profilde de yapın. Daha önce üç Akçay yüzü için 1.0 yamasını kurduysanız onu kapatıp 1.1’i kullanın. Mevcut kaydınızla devam edebilirsiniz.
 
 Yama 76 NPC kaydındaki baş parçalarını kurulu yüz modelleriyle eşleştirir. İki profilin dosyaları kontrol edildi. Oyun içi görsel teyit bekleniyor. Bothela’nın ırk uyuşmazlığı açık. [Tam NPC listesi](docs/BETA2-NPC-FACES.txt).
