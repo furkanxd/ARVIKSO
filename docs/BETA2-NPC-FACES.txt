@@ -1,0 +1,82 @@
+ARVIKSO Beta 2 (0.3.0.2) • NPC yüz düzeltmesi / NPC face hotfix 1.1
+
+76 NPC kaydı / 76 NPC records. Genel adlar birden fazla farklı NPC kaydına ait olabilir. / Generic actors can share a display name.
+
+Adrianne Avenicci  |  AdrianneAvenicci  |  skyrim.esm|013bb9
+Aldepius  |  ccBGSSSE058_AldepiusImperial  |  ccbgssse058-ba_steel.esl|00081e
+Alessandra  |  Alessandra  |  skyrim.esm|013347
+Alfhild Battle-Born  |  AlfhildBattleBorn  |  skyrim.esm|013bb0
+Angeline Morrard  |  AngelineMorrard  |  skyrim.esm|013260
+Anuriel  |  Anuriel  |  skyrim.esm|013349
+Arcadia  |  Arcadia  |  skyrim.esm|013ba4
+Balimund  |  Balimund  |  skyrim.esm|01334c
+Beautiful Barbarian  |  DBRecurringTarget10GraniteHill  |  skyrim.esm|087b9e
+Birna  |  Birna  |  skyrim.esm|01c187
+Borkul the Beast  |  Borkul  |  skyrim.esm|01338a
+Boti  |  Boti  |  skyrim.esm|0136be
+Breya  |  BreyaCorpse  |  skyrim.esm|04c754
+Captain Wayfinder  |  LeifWayfinder  |  skyrim.esm|013296
+Carlotta Valentia  |  CarlottaValentia  |  skyrim.esm|013b99
+Dinya Balu  |  Dinya  |  skyrim.esm|013352
+Drifa  |  Drifa  |  skyrim.esm|013354
+EncWitchIce02BretonF  |  EncWitchIce02BretonF  |  skyrim.esm|074f8a
+EncWitchIce02HighElfF  |  EncWitchIce02HighElfF  |  skyrim.esm|074f8b
+EncWitchIce02ImperialF  |  EncWitchIce02ImperialF  |  skyrim.esm|074f8c
+EncWitchIce02NordF  |  EncWitchIce02NordF  |  skyrim.esm|074f8d
+EncWitchStorm02BretonF  |  EncWitchStorm02BretonF  |  skyrim.esm|074f8e
+EncWitchStorm02DarkElfF  |  EncWitchStorm02DarkElfF  |  skyrim.esm|074f8f
+EncWitchStorm02HighElfF  |  EncWitchStorm02HighElfF  |  skyrim.esm|074f90
+EncWitchStorm02ImperialF  |  EncWitchStorm02ImperialF  |  skyrim.esm|074f91
+Evette San  |  EvetteSan  |  skyrim.esm|013273
+Faralda  |  Faralda  |  skyrim.esm|01c197
+Freir  |  Freir  |  skyrim.esm|013277
+Gadba gro-Largash  |  GadbaGroLargash  |  skyrim.esm|01b09a
+Gat gro-Shargakh  |  GatgroShargakh  |  skyrim.esm|0199b7
+Gh�ra  |  AAA_OrcLargashburArcher01  |  orc strongholds - all in one.esp|000adf
+Gisli  |  Gisli  |  skyrim.esm|013282
+Gjak  |  Gjak  |  skyrim.esm|0876da
+Gregor  |  BYOHHousecarlPale  |  hearthfires.esm|00521e
+Grelod the Kind  |  Grelod  |  skyrim.esm|01335e
+Hag  |  EncWitchFire02ImperialF  |  skyrim.esm|074f89
+Hag  |  EncWitchFire02HighElfF  |  skyrim.esm|074f88
+Hag  |  EncWitchFire02DarkElfF  |  skyrim.esm|074f87
+Hag  |  EncWitchFire02BretonF  |  skyrim.esm|074f86
+Haran  |  Haran  |  skyrim.esm|01c184
+Idesa Sadri  |  IdesaSadri  |  skyrim.esm|01411b
+Illia  |  dunDarklightIllia  |  skyrim.esm|048c2f
+Jenassa  |  HirelingJenassa  |  skyrim.esm|0b9982
+Jora  |  Jora  |  skyrim.esm|014120
+Karl  |  Karl  |  skyrim.esm|013619
+Katria  |  DLC1LD_Katria  |  dawnguard.esm|004d0c
+Lorm  |  AAA_OrcLargasburMiner01  |  orc strongholds - all in one.esp|000ae6
+Lydia  |  HousecarlWhiterun  |  skyrim.esm|0a2c8e
+Marise Aravel  |  Marise  |  skyrim.esm|013369
+Mathies  |  Mathies  |  skyrim.esm|01364e
+Melaran  |  Melaran  |  skyrim.esm|013299
+Michel Lylvieve  |  MichelLylvieve  |  skyrim.esm|019a2e
+Niranye  |  Niranye  |  skyrim.esm|014123
+Nivenor  |  Nivenor  |  skyrim.esm|01336f
+Njada Stonearm  |  NjadaStonearm  |  skyrim.esm|01a6d9
+Olfina Gray-Mane  |  OlfinaGrayMane  |  skyrim.esm|013b9b
+Redguard Woman  |  WERJ03RedguardFemale  |  skyrim.esm|0b85ab
+Ritual Master  |  MS06NecromancerLeader  |  skyrim.esm|0284f2
+Salma  |  dunIronbindSalma  |  skyrim.esm|06cd5a
+Salonia Carvain  |  WEDL03SaloniaCarvain  |  skyrim.esm|0b8149
+Sam Guevenne  |  DA14Samwell  |  skyrim.esm|01bb9c
+Senna  |  Senna  |  skyrim.esm|0133b7
+Sifnar Ironkettle  |  Sifnar  |  skyrim.esm|029d96
+Sorine Jurard  |  DLC1SorineJurard  |  dawnguard.esm|00336b
+Stormcloak Soldier  |  EncGuardSonsF03FemaleNord  |  skyrim.esm|0aa931
+Stormcloak Soldier  |  EncGuardSonsF02FemaleNord  |  skyrim.esm|0aa924
+Stormcloak Soldier  |  EncGuardSonsF01FemaleNord  |  skyrim.esm|0aa922
+Stormcloak Soldier  |  EncSoldierSonsNordF03FemaleNord  |  skyrim.esm|017169
+Sugra  |  aaa_Archer01  |  orc strongholds - all in one.esp|000c66
+Tolfdir  |  Tolfdir  |  skyrim.esm|01c19e
+Tonilia  |  Tonilia  |  skyrim.esm|0b8827
+Valdimar  |  BYOHHousecarlHjaalmarch  |  hearthfires.esm|00521b
+Voldsea Giryon  |  VoldseaGiryon  |  skyrim.esm|01411c
+Wylandriah  |  Wylandriah  |  skyrim.esm|019def
+Yatul  |  Yatul  |  skyrim.esm|01b077
+Zaria  |  Zaria  |  skyrim.esm|03a19a
+
+Açık / Open: Bothela — iki kaynak farklı ırk kullanıyor / the two sources assign different races. Oyun içi görünüm kullanıcı testinde / visual confirmation in game pending.

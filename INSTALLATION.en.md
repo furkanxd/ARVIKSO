@@ -4,6 +4,9 @@
 
 **[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. A player completed a clean installation of Beta 2 and verified switching between all MO2 user options. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).
 
+> [!IMPORTANT]
+> [Download NPC Face Hotfix 1.1 (ZIP)](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-0.3.0.2-NPC-Faces-Hotfix-1.1.zip) — After installation, complete step 3 before launching Skyrim.
+
 ## 1. Prepare Skyrim and your drives
 
 1. Install the Steam edition of Skyrim Special Edition in English on Windows. Verify the game through Steam. Launch it once, use **Creations** to download the Anniversary Upgrade content you own, then exit. The package references Steam source version **1.7.104.0**. Its separate **Stock Game** runs **1.6.1170.0**.
@@ -26,6 +29,14 @@ All three graphics systems ship in one installation. Wabbajack needs this archiv
 4. After Wabbajack reports success, open `ModOrganizer.exe` inside the new installation.
 
 ## 3. First launch in Mod Organizer 2
+
+### Install the NPC face hotfix before playing
+
+1. [Download NPC Face Hotfix 1.1 (ZIP)](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-0.3.0.2-NPC-Faces-Hotfix-1.1.zip). After Wabbajack finishes, close Skyrim. In MO2, select **Install a new mod from an archive** and choose the ZIP.
+2. Enable the mod in the left pane and \`ARVIKSO - Beta 2 NPC Faces.esp\` in **Plugins** on the right. In the stock Beta 2 order, place it immediately above \`DynDOLOD.esp\`.
+3. If you play both Classic and UNBOUND, enable it in each profile. If you installed the earlier 1.0 three-face Whiterun hotfix, disable it and use 1.1. You can continue your existing save.
+
+The patch matches the head parts in 76 NPC records to the installed face meshes. Both profiles passed file-level checks. In-game visual confirmation is pending. Bothela’s race conflict remains open. [Full NPC list](docs/BETA2-NPC-FACES.txt).
 
 | Option | What to select |
 | --- | --- |

@@ -4,6 +4,9 @@
 
 **[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Bir oyuncu Beta 2’yi temiz kurdu ve MO2’deki tüm kullanıcı seçenekleri arasında geçişi doğruladı. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).
 
+> [!IMPORTANT]
+> [NPC yüz düzeltmesi 1.1’i indir (ZIP)](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-0.3.0.2-NPC-Faces-Hotfix-1.1.zip) — Kurulumdan sonra, oyunu açmadan önce 3. bölümü uygulayın.
+
 ## 1. Skyrim’i ve diskleri hazırlayın
 
 1. Windows’ta Steam üzerinden Skyrim Special Edition’ı İngilizce kurun. Steam’den dosyaları doğrulayın. Oyunu bir kez açıp **Creations** içinden sahip olduğunuz Anniversary Upgrade içeriklerini indirin ve oyunu kapatın. Paket Steam kaynak sürümü **1.7.104.0** ile eşleşir. Koleksiyon kendi `Stock Game` klasöründe **1.6.1170.0** çalıştırır.
@@ -26,6 +29,14 @@ Seçilebilir grafik sistemleri aynı kurulum paketindedir. Community Shaders kul
 4. Başarı bildiriminin ardından kurulum klasörünün içindeki `ModOrganizer.exe` dosyasını açın.
 
 ## 3. İlk açılışta MO2 seçenekleri
+
+### İlk oynayıştan önce NPC yüz yamasını kurun
+
+1. [NPC yüz düzeltmesi 1.1’i indir (ZIP)](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-0.3.0.2-NPC-Faces-Hotfix-1.1.zip). Wabbajack kurulumu tamamlanınca oyunu kapatın. MO2’de **Arşivden mod kur** ile ZIP’i seçin.
+2. Sol panelde yamayı, sağdaki **Eklentiler** sekmesinde \`ARVIKSO - Beta 2 NPC Faces.esp\` dosyasını etkinleştirin. Beta 2’nin varsayılan sırasında eklentiyi \`DynDOLOD.esp\` dosyasının hemen üstüne yerleştirin.
+3. Klasik ve UNBOUND kullanıyorsanız seçimi iki profilde de yapın. Daha önce üç Akçay yüzü için 1.0 yamasını kurduysanız onu kapatıp 1.1’i kullanın. Mevcut kaydınızla devam edebilirsiniz.
+
+Yama 76 NPC kaydındaki baş parçalarını kurulu yüz modelleriyle eşleştirir. İki profilin dosyaları kontrol edildi. Oyun içi görsel teyit bekleniyor. Bothela’nın ırk uyuşmazlığı açık. [Tam NPC listesi](docs/BETA2-NPC-FACES.txt).
 
 | Seçim | Ne yapmalısınız? |
 | --- | --- |

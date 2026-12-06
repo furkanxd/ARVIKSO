@@ -8,6 +8,13 @@ A Turkish and English Wabbajack collection for Skyrim Special Edition. Choose a 
 
 > **[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Bir oyuncu Beta 2’yi temiz kurdu ve MO2’deki tüm kullanıcı seçenekleri arasında geçişi doğruladı. A player completed a clean installation of Beta 2 and verified switching between all MO2 user options.
 
+> [!IMPORTANT]
+> **Beta 2 (0.3.0.2) · Kurulumdan sonra gereken yama / Required after installation**
+>
+> [NPC yüz düzeltmesi 1.1’i indir (ZIP)](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-0.3.0.2-NPC-Faces-Hotfix-1.1.zip). Yeni kurulumlarda ve mevcut kayıtlarda, oynadığınız her MO2 profilinde etkinleştirin.
+>
+> [Download NPC Face Hotfix 1.1 (ZIP)](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-0.3.0.2-NPC-Faces-Hotfix-1.1.zip). Enable it in every MO2 profile you play, for both new installations and existing saves.
+
 ## Beta 2 · Buradan başlayın / Start here
 
 | Konu / Topic | Türkçe | English |
