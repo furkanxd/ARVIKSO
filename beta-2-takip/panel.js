@@ -7,7 +7,7 @@ const phases={
  spacehold:["SSD alanı bekleniyor","Derleme disk alanı açılana kadar duraklatıldı."],
  noactivity:["Derlemede hareket bekleniyor","Derleyici günlüğünde ve işlem sayaçlarında ilerleme gözlenmedi."],
  shipfail:["Yayın incelemede","Yayın sırasındaki bir kontrol müdahale gerektiriyor."],
- publicupload:["Beta 2 yayına hazırlanıyor","Kurulum ve ENB kontrolleri geçti. Paket aktarımı veya genel indirme kontrolü sürüyor."],
+ publicupload:["Beta 2 yayına hazırlanıyor","Paket aktarımı veya genel indirme kontrolü sürüyor."],
  publicdone:["Beta 2 yayında","Yayın sayfası ve genel indirme bağlantısı doğrulandı."],
  scan:["Arşivler taranıyor","Wabbajack, MO2 dosyalarını ve kaynak arşivlerinin içeriğini okuyor."],
  index:["Arşivler indeksleniyor","Kurulumda kullanılacak kaynakların dizini hazırlanıyor."],
@@ -98,7 +98,7 @@ async function refresh(){
    const response=await fetch(stateUrl+"?t="+tick,options);if(!response.ok)throw Error();
    box=await response.json();s=await decrypt(box);
   }
-  if(!current||s.seen>=current.seen){current=s;try{localStorage.setItem("arvikso-b2-envelope",JSON.stringify(box));}catch{}}
+  if(!current||s.seen>current.seen||(s.seen===current.seen&&(s.upload?.at||0)>=(current.upload?.at||0))){current=s;try{localStorage.setItem("arvikso-b2-envelope",JSON.stringify(box));}catch{}}
   paintUI(current);$("notice").textContent="";
  }catch{if(current){paintUI(current);$("notice").textContent="Bağlantı yenilenemedi. Son alınan durum gösteriliyor.";}else{$("gate").querySelector("p").textContent="Durum açılamadı. İnternet bağlantını ve kişisel linkin tamamını kontrol et.";}}
  finally{clearTimeout(timer);fetching=false;$("check").disabled=false;}
@@ -107,5 +107,5 @@ async function refresh(){
  const fragment=location.hash.slice(1);if(!/^[A-Za-z0-9_-]{43}$/.test(fragment)){$("gate").querySelector("p").textContent="Bu paneli açmak için sana gönderilen kişisel bağlantıyı kullan.";return;}
  key=await crypto.subtle.importKey("raw",decode(fragment),"AES-GCM",false,["decrypt"]);
  try{current=await decrypt(JSON.parse(localStorage.getItem("arvikso-b2-envelope")));paintUI(current);}catch{}
- $("check").addEventListener("click",refresh);await refresh();setInterval(()=>{if(document.visibilityState==="visible"){if(current)paintUI(current);void refresh();}},45000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)void refresh();});window.addEventListener("online",refresh);
+ $("check").addEventListener("click",refresh);await refresh();setInterval(()=>{if(document.visibilityState==="visible"){if(current)paintUI(current);void refresh();}},30000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)void refresh();});window.addEventListener("online",refresh);
 })().catch(()=>{$("gate").querySelector("p").textContent="Güvenli bağlantı açılamadı. Linki Safari’de yeniden aç.";});

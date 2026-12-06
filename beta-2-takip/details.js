@@ -21,6 +21,44 @@
     return [Math.floor(n/3600),Math.floor(n%3600/60),n%60].map(x=>String(x).padStart(2,"0")).join(":");
   };
   const approx=n=>n<60?"1 dk’dan kısa":(n>=3600?Math.floor(n/3600)+" sa ":"")+Math.floor(n%3600/60)+" dk";
+  const transfer=tag("section",null,"bm-transfer");
+  transfer.id="uploadStatus";
+  transfer.hidden=true;
+  const uploadTitle=tag("h2","Wabbajack yüklemesi");
+  const uploadHead=tag("div",null,"bm-transfer-head"), percent=tag("strong",null,"bm-percent");
+  const progress=tag("progress"), detail=tag("p",null,"bm-transfer-state"), updated=tag("p",null,"bm-transfer-time");
+  progress.setAttribute("aria-label","Wabbajack paketinin yüklenen kısmı");
+  const numbers=tag("dl",null,"bm-transfer-numbers");
+  const fields={};
+  for (const [field,label] of [["volume","Yüklenen / toplam"],["speed","Ortalama hız"],["eta","Tahmini kalan"]]){
+    const group=tag("div");fields[field]=tag("dd");group.append(tag("dt",label),fields[field]);numbers.append(group);
+  }
+  const checks=tag("p",null,"bm-transfer-checks");
+  uploadHead.append(uploadTitle,percent);
+  transfer.append(uploadHead,progress,detail,numbers,updated,checks);
+  // Keep the transfer above the fold on both layouts, independently of installation.
+  const anchor=document.querySelector(target.dataset.local==="true"?".status":"#app .stage");
+  if(anchor)anchor.before(transfer);else target.prepend(transfer);
+  const decimal=new Intl.NumberFormat("tr-TR",{minimumFractionDigits:2,maximumFractionDigits:2});
+  const timeOfDay=new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"});
+  const transferNames={preparing_upload:"Paket aktarım için hazırlanıyor",waiting_for_cdn_auth:"Yükleme yetkisi bekleniyor",connecting_cdn:"Wabbajack sunucusuna bağlanılıyor",uploading:"Paket yükleniyor",finalizing:"Sunucu yüklemeyi sonlandırıyor",uploaded:"Paket aktarımı tamamlandı",failed:"Yükleme durdu"};
+  let lastTransfer="";
+  function showUpload(u){
+    if(!u||!Object.hasOwn(transferNames,u.stage)||!(u.total>0)||!Number.isFinite(u.sent)){transfer.hidden=true;lastTransfer="";return;}
+    const stale=["uploading","connecting_cdn","finalizing","preparing_upload"].includes(u.stage)&&Date.now()/1000-u.at>180;
+    const fingerprint=JSON.stringify([u,stale]);
+    if(fingerprint===lastTransfer)return;
+    lastTransfer=fingerprint;transfer.hidden=false;
+    progress.max=u.total;progress.value=u.sent;
+    const ratio=u.sent===u.total?100:Math.min(99.99,100*u.sent/u.total);
+    percent.textContent="%"+decimal.format(ratio);
+    detail.textContent=transferNames[u.stage]+(u.attention?" · Müdahale gerekiyor":stale?" · Yeni ölçüm bekleniyor":"");
+    fields.volume.textContent=decimal.format(u.sent/1e9)+" / "+decimal.format(u.total/1e9)+" GB";
+    fields.speed.textContent=!stale&&!u.attention&&u.speed>0?decimal.format(u.speed/1e6)+" MB/sn":"—";
+    fields.eta.textContent=u.stage==="uploaded"?"Tamamlandı":!stale&&!u.attention&&Number.isFinite(u.eta)&&u.eta>0?approx(u.eta):"—";
+    updated.textContent=u.at?"Yükleyicinin son ölçümü · "+timeOfDay.format(new Date(u.at*1000))+" TSİ":"Ölçüm bekleniyor";
+    checks.textContent="CDN kontrolü "+(u.cdn?"geçti":"bekliyor")+" · Galeri "+(u.gallery?"yayında":"bekliyor")+" · Uygulamadan indirme "+(u.application?"doğrulandı":u.checking?"sınanıyor":"bekliyor");
+  }
   const heading=tag("h2","Derleme ayrıntıları");
   const line=tag("p","","bm-line"), cards=tag("div",null,"bm-cards");
   const clocks={};
@@ -44,6 +82,7 @@
   }
   function tick(){
     if (!state) return;
+    showUpload(state.upload);
     const d=state.metrics,now=Math.floor(Date.now()/1000);
     const stale=state.phase==="quiet"||now-d.measured>360;
     const at=d.end||(stale?d.measured:Math.max(d.measured,now));
