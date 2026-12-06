@@ -30,6 +30,7 @@ const date=new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",day:"2-di
 const fmt=t=>clock.format(new Date(t*1000));
 const displayDay=t=>date.format(new Date(t*1000));
 const age=s=>Math.max(0,Date.now()/1000-s.seen);
+const phaseSummary=s=>s.externalCleanInstall && s.phase==="publicdone" ? "Bir oyuncu temiz kurulumu tamamladı ve MO2 kullanıcı seçeneklerini doğruladı. Beta 2 Discord’da duyuruldu." : phases[s.phase][1];
 const isFinal=p=>["installcancelled","ready","buildfail","auditfail","installfail","publicdone","shipfail"].includes(p);
 const stale=s=>!isFinal(s.phase)&&(s.phase==="quiet"||age(s)>360);
 const decode=s=>Uint8Array.from(atob(s.replaceAll("-","+").replaceAll("_","/").padEnd(Math.ceil(s.length/4)*4,"=")),c=>c.charCodeAt(0));
@@ -63,7 +64,7 @@ function paintUI(s){
 
  $("gate").hidden=true;$("app").hidden=false;const old=stale(s);
  $("live").textContent=isFinal(s.phase)?"Sonuç bildirildi":old?"Son bilinen durum":"Canlı takip";$("live").classList.toggle("warn",old||s.phase.endsWith("fail"));
- $("phase").textContent=phases[s.phase][0];$("message").textContent=old?"Güncel sinyal alınamıyor. Aşağıdaki saat son doğrulanmış bildirime ait.":phases[s.phase][1];
+ $("phase").textContent=phases[s.phase][0];$("message").textContent=old?"Güncel sinyal alınamıyor. Aşağıdaki saat son doğrulanmış bildirime ait.":phaseSummary(s);
  $("start").textContent=fmt(s.start);$("last").textContent=fmt(s.seen)+" · TSİ";$("last").title=displayDay(s.seen);$("elapsed").textContent=duration(s);
  $("steps").replaceChildren(...stages.map((name,i)=>{const li=document.createElement("li"),icon=document.createElement("i"),span=document.createElement("span"),small=document.createElement("small");const [cl,label]=badges[s.steps[i]];li.className=cl;span.textContent=name;small.textContent=label;li.append(icon,span,small);return li;}));
  window.arviksoBuildDetails?.(s);
@@ -85,7 +86,7 @@ async function paintStory(s,old){
  g.fillStyle="#91aaa7";g.fillRect(78,1001,923,2);
  g.fillStyle="#e1c18b";g.font="600 32px Arial,sans-serif";g.fillText(old?"SON BİLİNEN DURUM":"PAKETLEME DURUMU",78,1090);
  g.fillStyle="#f3f2e9";g.font="78px Georgia,serif";const y=wrap(g,phases[s.phase][0],74,1201,922,89);
- g.fillStyle="#c3d0cc";g.font="38px Arial,sans-serif";wrap(g,old?"Son doğrulanan bildirim gösteriliyor.":phases[s.phase][1],78,y+12,902,54);
+ g.fillStyle="#c3d0cc";g.font="38px Arial,sans-serif";wrap(g,old?"Son doğrulanan bildirim gösteriliyor.":phaseSummary(s),78,y+12,902,54);
  const first=79,gap=18,w=115;for(let i=0;i<7;i++){g.fillStyle=({ok:"#a6c6b4",working:"#e7bc77",review:"#b59c74",fail:"#d88d74",wait:"#344548"})[s.steps[i]];g.fillRect(first+i*(w+gap),1552,w,8);}
  g.fillStyle="#b6c7c3";g.font="34px Arial,sans-serif";g.fillText(displayDay(s.seen)+"  ·  "+fmt(s.seen)+" TSİ",78,1668);
  g.fillStyle="#d4bb8b";g.font="31px Georgia,serif";g.fillText("ARVIKSO Studio",78,1733);
