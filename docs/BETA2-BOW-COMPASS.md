@@ -1,6 +1,6 @@
 # ARVIKSO Beta 2 · Yay ve Pusula / Bow and Compass 1.0.0
 
-[Windows için aracı indir / Download the Windows tool](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-Bow-and-Compass-1.0.0.zip)
+Windows · [GitHub ZIP](https://github.com/furkanxd/ARVIKSO/releases/download/v0.3.0.2-beta/ARVIKSO-Beta2-Bow-and-Compass-1.0.0.zip) · [Nexus Mods (Optional files)](https://www.nexusmods.com/skyrimspecialedition/mods/201425?tab=files&file_id=852438)
 
 SHA-256 `9e56cf10a0b0fa3c7f3ba3c1241da43951ee2c6ed894e78a38a39c802f8ddbde`
 
