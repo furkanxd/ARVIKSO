@@ -1,5 +1,7 @@
 # ARVIKSO Beta 2 kurulum rehberi · 0.3.0.2
 
+Beta 2 için [Yay ve Pusula 1.0.0](https://github.com/furkanxd/ARVIKSO/blob/main/docs/BETA2-BOW-COMPASS.md) · Yönlü yay taklası ve kişisel harita işaretinin mesafesi.
+
 [English](INSTALLATION.en.md) · [Tuşlar ve oyun kolu](docs/CONTROLS.md) · [İndirilecek dosyalar](docs/MANUAL-DOWNLOADS.md) · [Sürüm durumu](docs/RELEASE-STATUS.md)
 
 **[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. Bir oyuncu Beta 2’yi temiz kurdu ve MO2’deki tüm kullanıcı seçenekleri arasında geçişi doğruladı. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).

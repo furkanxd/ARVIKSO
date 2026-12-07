@@ -1,5 +1,7 @@
 # ARVIKSO Beta 2 installation guide · 0.3.0.2
 
+[Bow and Compass 1.0.0 for Beta 2](https://github.com/furkanxd/ARVIKSO/blob/main/docs/BETA2-BOW-COMPASS.md) · Directional bow dodge and custom waypoint distance.
+
 [Türkçe](INSTALLATION.md) · [Keyboard, mouse and controller](docs/CONTROLS.en.md) · [Manual downloads](docs/MANUAL-DOWNLOADS.en.md) · [Release status](docs/RELEASE-STATUS.md)
 
 **[ARVIKSO Beta 2 · 0.3.0.2 · İndir / Download](https://github.com/furkanxd/ARVIKSO/releases/tag/v0.3.0.2-beta)**. A player completed a clean installation of Beta 2 and verified switching between all MO2 user options. [Kurulum ve ENB kontrolü / Installation and ENB checks](docs/RELEASE-STATUS.md).

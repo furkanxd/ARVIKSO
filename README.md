@@ -1,5 +1,9 @@
 # ARVIKSO
 
+Beta 2 için [Yay ve Pusula 1.0.0](https://github.com/furkanxd/ARVIKSO/blob/main/docs/BETA2-BOW-COMPASS.md) · Yönlü yay taklası ve kişisel harita işaretinin mesafesi.
+
+[Bow and Compass 1.0.0 for Beta 2](https://github.com/furkanxd/ARVIKSO/blob/main/docs/BETA2-BOW-COMPASS.md) · Directional bow dodge and custom waypoint distance.
+
 ![ARVIKSO · Türkçe ve English](assets/arvikso-wabbajack-tr-en-v4.jpg)
 
 Skyrim Special Edition için Türkçe ve İngilizce Wabbajack koleksiyonu. Klasik Helgen veya UNBOUND ile başlayın. MO2 içinden grafik sistemini, ekran düzenini, kaliteyi ve isteğe bağlı karakter paketlerini seçin.
