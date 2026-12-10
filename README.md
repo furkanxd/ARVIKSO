@@ -1,8 +1,8 @@
 # ARVIKSO
 
-Beta 2 için [Yay ve Pusula 1.0.0](https://github.com/furkanxd/ARVIKSO/blob/main/docs/BETA2-BOW-COMPASS.md) · Yönlü yay taklası ve kişisel harita işaretinin mesafesi.
+**Beta 2 · [Kırmızı kişisel harita işareti ve mesafe düzeltmesi 1.1.0](https://furkanxd.github.io/ARVIKSO/beta2-pusula/)** — MO2 klasörünü seçip kurulum ZIP’ini indir.
 
-[Bow and Compass 1.0.0 for Beta 2](https://github.com/furkanxd/ARVIKSO/blob/main/docs/BETA2-BOW-COMPASS.md) · Directional bow dodge and custom waypoint distance.
+**Beta 2 · [Red personal waypoint and distance fix 1.1.0](https://furkanxd.github.io/ARVIKSO/beta2-pusula/)** — Choose your MO2 folder and download the installable ZIP.
 
 ![ARVIKSO · Türkçe ve English](assets/arvikso-wabbajack-tr-en-v4.jpg)
 
