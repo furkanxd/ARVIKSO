@@ -1,0 +1,123 @@
+[Master]
+Implementation=2
+FontFace=Consolas
+FontHeight=-9
+FontWeight=600
+ZoomRatio=1
+
+[Settings]
+Name=ARVIKSO 480p GPU2
+RefreshPeriod=1000
+LockUserSettings=1
+
+[General]
+Sources=10
+Tables=0
+Layers=1
+
+[Source0]
+Name=Framerate
+Units=FPS
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000050
+Gpu=FFFFFFFF
+
+[Source1]
+Name=Frametime
+Units=ms
+Format=%.1f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000051
+Gpu=FFFFFFFF
+
+[Source2]
+Name=GPU temperature
+Units=°C
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000000
+Gpu=00000001
+
+[Source3]
+Name=GPU usage
+Units=%
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000030
+Gpu=00000001
+
+[Source4]
+Name=GPU power
+Units=W
+Format=%.1f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000061
+Gpu=00000001
+
+[Source5]
+Name=GPU clock
+Units=MHz
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000020
+Gpu=00000001
+
+[Source6]
+Name=VRAM
+Units=MB
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000031
+Gpu=00000001
+
+[Source7]
+Name=CPU temperature
+Units=°C
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000080
+Gpu=FFFFFFFF
+
+[Source8]
+Name=CPU usage
+Units=%
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000090
+Gpu=FFFFFFFF
+
+[Source9]
+Name=RAM
+Units=MB
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcName=
+SrcId=00000091
+Gpu=00000000
+
+[Layer0]
+Name=ARVIKSO
+Text=<S1=50>ARVIKSO %Framerate%<S1> FPS<S> | KARE %Frametime%<S1> ms<S> | GPU %GPU temperature%<S1> °C<S> %GPU usage%<S1> %<S> %GPU power%<S1> W<S> %GPU clock%<S1> MHz<S> | VRAM %VRAM%<S1> MB<S> | CPU %CPU temperature%<S1> °C<S> %CPU usage%<S1> %<S> | RAM %RAM%<S1> MB<S>
+PositionSticky=1
+MarginTop=6
+TextColor=E8D4B8
