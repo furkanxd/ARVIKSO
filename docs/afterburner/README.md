@@ -4,7 +4,7 @@
 
 [ARVIKSO OSD 1.0.0 ZIP dosyasını indir](https://raw.githubusercontent.com/furkanxd/ARVIKSO/main/docs/afterburner/ARVIKSO-OSD-1.0.0.zip)
 
-Bu ekran üstü gösterge (OSD) MSI Afterburner’dan CPU, GPU ve bellek ölçümlerini alır. RivaTuner Statistics Server (RTSS) bunları oyun içinde FPS ve kare süresiyle birlikte gösterir. Paket, profil başına yüklenen taşınabilir **.ovl** düzenleri içerir. Güç ve frekans değerleri ölçüm amaçlıdır. Paket isteğe bağlıdır ve iki ARVIKSO başlangıç profiliyle de aynı şekilde kurulur.
+Bu ekran üstü gösterge (OSD) MSI Afterburner’dan CPU, GPU ve bellek ölçümlerini alır. RivaTuner Statistics Server (RTSS) bunları oyun içinde FPS ve kare süresiyle birlikte gösterir. Paket, OverlayEditor’da açılan taşınabilir **.ovl** düzenleri içerir. Güç ve frekans değerleri ölçüm amaçlıdır. Paket isteğe bağlıdır ve iki ARVIKSO başlangıç profiliyle de aynı şekilde kurulur.
 
 ![1080p ve 1440p düzenlerinin örnek değerlerle önizlemesi](layout-preview.png)
 
