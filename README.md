@@ -27,6 +27,7 @@ A Turkish and English Wabbajack collection for Skyrim Special Edition. Choose a 
 | Dosyalar / Archives | [Resmî ENB ZIP’i ve elle indirmeler](docs/MANUAL-DOWNLOADS.md) | [Official ENB ZIP and manual downloads](docs/MANUAL-DOWNLOADS.en.md) |
 | Paket içeriği / Package contents | [4.046 arşivde ara](https://furkanxd.github.io/ARVIKSO/beta-2/arsivler/) | [Search all 4,046 archives](https://furkanxd.github.io/ARVIKSO/beta-2/arsivler/) |
 | Kontroller / Controls | [Klavye, fare ve oyun kolu](docs/CONTROLS.md) | [Keyboard, mouse and controller](docs/CONTROLS.en.md) |
+| Performans göstergesi / Performance overlay | [MSI Afterburner ve RTSS](docs/afterburner/README.md) | [MSI Afterburner and RTSS](docs/afterburner/README.en.md) |
 | Alan / Storage | [Disk ve donanım planı](docs/REQUIREMENTS.md) | [Storage and hardware planning](docs/REQUIREMENTS.en.md) |
 | Sürüm / Release | [Beta 2 değişiklikleri ve bilinen sorun](docs/beta-2/CHANGES.md) | [Beta 2 changes and known issue](docs/beta-2/CHANGES.md#english) |
 | MO2 | [Klasik ve UNBOUND mod ve eklenti sırası](docs/beta-2/catalog/README.md) | [Both profile inventories and load orders](docs/beta-2/catalog/README.md) |

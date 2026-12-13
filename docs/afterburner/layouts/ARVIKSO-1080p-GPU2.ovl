@@ -1,0 +1,345 @@
+[Master]
+Implementation=2
+FontFace=Consolas
+FontHeight=-16
+FontWeight=400
+ZoomRatio=1
+
+[Settings]
+Name=ARVIKSO 1080p GPU2
+RefreshPeriod=1000
+LockUserSettings=0
+
+[General]
+Sources=8
+Tables=0
+Layers=25
+
+[Source0]
+Name=GPU load
+Units=%
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcId=00000030
+Gpu=00000001
+SrcName=
+
+[Source1]
+Name=GPU temp
+Units=°C
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcId=00000000
+Gpu=00000001
+SrcName=
+
+[Source2]
+Name=VRAM
+Units=MB
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcId=00000031
+Gpu=00000001
+SrcName=
+
+[Source3]
+Name=GPU power
+Units=W
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcId=00000061
+Gpu=00000001
+SrcName=
+
+[Source4]
+Name=GPU clock
+Units=MHz
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcId=00000020
+Gpu=00000001
+SrcName=
+
+[Source5]
+Name=CPU load
+Units=%
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcId=00000090
+Gpu=FFFFFFFF
+SrcName=
+
+[Source6]
+Name=CPU temp
+Units=°C
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcId=00000080
+Gpu=FFFFFFFF
+SrcName=
+
+[Source7]
+Name=RAM
+Units=MB
+Format=%.0f
+Formula=
+Provider=MSI Afterburner
+SrcId=00000091
+Gpu=FFFFFFFF
+SrcName=
+
+[Layer0]
+Name=Panel
+Text=
+PositionX=0
+PositionY=0
+ExtentX=-40
+ExtentY=-8
+ExtentOrigin=0
+BgndColor=EB141210
+
+[Layer1]
+Name=Header
+Text=
+PositionX=0
+PositionY=0
+ExtentX=-40
+ExtentY=-1
+ExtentOrigin=0
+BgndColor=FF3B3022
+
+[Layer2]
+Name=ARVIKSO title
+Text=ARVIKSO
+PositionX=-2
+PositionY=0
+ExtentX=-14
+ExtentY=-1
+ExtentOrigin=0
+TextColor=E3BD75
+
+[Layer3]
+Name=Panel title
+Text=PERF OSD
+PositionX=-30
+PositionY=0
+ExtentX=-10
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer4]
+Name=FPS
+Text=FPS
+PositionX=-2
+PositionY=-2
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer5]
+Name=FPS value
+Text=<FR>
+PositionX=-11
+PositionY=-2
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=E3BD75
+
+[Layer6]
+Name=Frame time
+Text=FRAME
+PositionX=-21
+PositionY=-2
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer7]
+Name=Frame time value
+Text=<FT> ms
+PositionX=-30
+PositionY=-2
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=E3BD75
+
+[Layer8]
+Name=GPU load
+Text=GPU
+PositionX=-2
+PositionY=-3
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer9]
+Name=GPU load value
+Text=%GPU load%%
+PositionX=-11
+PositionY=-3
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=F0E9D9
+
+[Layer10]
+Name=GPU temperature
+Text=GPU TEMP
+PositionX=-21
+PositionY=-3
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer11]
+Name=GPU temperature value
+Text=%GPU temp% °C
+PositionX=-30
+PositionY=-3
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=F0E9D9
+
+[Layer12]
+Name=Video memory
+Text=VRAM
+PositionX=-2
+PositionY=-4
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer13]
+Name=Video memory value
+Text=%VRAM% MB
+PositionX=-11
+PositionY=-4
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=F0E9D9
+
+[Layer14]
+Name=GPU power
+Text=GPU PWR
+PositionX=-21
+PositionY=-4
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer15]
+Name=GPU power value
+Text=%GPU power% W
+PositionX=-30
+PositionY=-4
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=F0E9D9
+
+[Layer16]
+Name=GPU clock
+Text=GPU CORE
+PositionX=-2
+PositionY=-5
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer17]
+Name=GPU clock value
+Text=%GPU clock% MHz
+PositionX=-11
+PositionY=-5
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=F0E9D9
+
+[Layer18]
+Name=CPU use
+Text=CPU
+PositionX=-21
+PositionY=-5
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer19]
+Name=CPU use value
+Text=%CPU load%%
+PositionX=-30
+PositionY=-5
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=F0E9D9
+
+[Layer20]
+Name=System memory
+Text=RAM
+PositionX=-2
+PositionY=-6
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer21]
+Name=System memory value
+Text=%RAM% MB
+PositionX=-11
+PositionY=-6
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=F0E9D9
+
+[Layer22]
+Name=CPU temperature
+Text=CPU TEMP
+PositionX=-21
+PositionY=-6
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=BDB39E
+
+[Layer23]
+Name=CPU temperature value
+Text=%CPU temp% °C
+PositionX=-30
+PositionY=-6
+ExtentX=-9
+ExtentY=-1
+ExtentOrigin=0
+TextColor=F0E9D9
+
+[Layer24]
+Name=Cursor
+Text=" \b"
+PositionX=0
+PositionY=-8
+ExtentX=0
+ExtentY=0
+ExtentOrigin=0
