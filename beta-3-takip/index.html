@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0a121c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src https://raw.githubusercontent.com; img-src data:;base-uri 'none';form-action 'none';object-src 'none'">
+<title>ARVIKSO · Beta 3 takibi</title>
+<style>
+:root{color-scheme:dark;--bg:#0a121c;--fg:#f7f6ef;--muted:#abb9ca;--line:#2a3948;--sea:#64e3c3;--gold:#f5d29a;--surface:#111e2b;--warn:#ffbb7b}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);background:radial-gradient(ellipse at 95% 10%,#12323899,transparent 46%),var(--bg);font:15px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums;min-height:100vh}
+main{max-width:760px;margin:auto;padding:calc(env(safe-area-inset-top) + 18px) clamp(14px,4vw,28px) calc(env(safe-area-inset-bottom) + 36px)}
+header,.row,.split{display:flex;align-items:center;justify-content:space-between;gap:9px}header{margin-bottom:20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--gold);letter-spacing:.22em;font:600 16px Georgia,serif;letter-spacing:.19em}
+svg{vertical-align:middle;flex-shrink:0}
+#live{font-weight:600;font-size:12px;display:flex;align-items:center;gap:6px;color:var(--sea);background:#102d2b;padding:5px 10px;border:1px solid #23534b;border-radius:100px}
+#live:before{content:'';width:6px;height:6px;border-radius:100%;background:currentColor}
+body.problem #live{color:var(--warn);background:#2e211b;border-color:#573a25}
+small,.dim,footer{color:var(--muted);font-size:13px}
+b,strong,h1,h2,p{margin:0}h1{font-size:clamp(23px,6vw,32px);line-height:1.14;margin:11px 0 7px;letter-spacing:-.035em}h2{font-size:17px;letter-spacing:-.02em}p{color:#c4ced9;font-size:14px}
+.tag{color:var(--gold);font-weight:650;font-size:11px;letter-spacing:.17em}
+.hero{background:linear-gradient(122deg,#173342,#101e2c 78%);border:1px solid #345465;border-radius:21px;padding:19px;overflow:hidden;position:relative;isolation:isolate}
+.ridge{position:absolute;right:0;top:0;opacity:.18;z-index:-1;width:270px;height:128px}
+#info{max-width:480px;min-height:40px}#time{font-size:clamp(26px,7.8vw,37px);line-height:1.25;letter-spacing:-.04em;font-weight:550}
+.timer{margin:18px 0 14px;align-items:flex-end}.timer small{display:block;margin-bottom:4px}.timer div:last-child{text-align:right}
+#boot{font-size:17px}
+#segments{display:flex;gap:5px;margin-top:13px}#segments i{display:block;flex:1;height:5px;border-radius:8px;background:#324452}#segments .ok{background:var(--sea)}#segments .now{background:var(--gold)}
+.numbers{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #34505e;padding-top:13px;margin-top:17px;gap:10px}
+.numbers b{display:block;font-size:19px}.numbers b span{font-size:12px;color:#afbfce;font-weight:500}
+.statusline{margin:9px 2px 17px;font-size:12px;color:var(--muted)}
+button{border:1px solid #334559;background:#152333;color:#edf3fa;border-radius:10px;font:inherit;font-size:13px;min-width:76px;min-height:42px;padding:8px 12px;cursor:pointer}button:disabled{opacity:.6}
+.box{border:1px solid var(--line);background:var(--surface);border-radius:17px;padding:16px;margin-bottom:13px}
+.disk{margin:15px 0}.disk:last-child{margin-bottom:0}.disk strong{font-size:18px}.disk .row{align-items:baseline}
+.progress{background:#2e424f;height:9px;border-radius:9px;position:relative;margin:7px 0;overflow:hidden}.progress b{display:block;height:100%;border-radius:9px;background:var(--sea)}.progress i{display:block;width:2px;position:absolute;top:0;bottom:0;background:#ffdb9c}
+#guard{font-size:12px;color:var(--sea)}#flag{background:#33251e;border:1px solid #62412e;border-radius:14px;padding:13px;font-size:14px;color:#ffd5b4;margin-bottom:14px}
+ol{margin:14px 0 0;padding:0;list-style:none}li{display:flex;align-items:center;gap:10px;padding:8px 0;color:var(--muted);font-size:14px}li:before{content:'';height:9px;width:9px;border-radius:50%;border:1px solid #506275;flex-shrink:0}li.ok:before{background:var(--sea);border-color:var(--sea)}li.now:before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 4px #f5d29a1a}
+li.now{color:var(--gold);font-weight:600}li span{margin-left:auto;font-size:12px;white-space:nowrap}
+details{border-top:1px solid var(--line);margin-top:13px;padding-top:10px}summary{color:#c4d4df;font-size:14px;padding:5px 0;cursor:pointer}details p{font-size:13px;margin:8px 0}footer{padding:6px 2px 0;line-height:1.6}footer div{margin-top:6px}
+@media(min-width:650px){.area{display:grid;grid-template-columns:1fr 1fr;gap:14px}.hero{padding:26px}.timer{margin:14px 0}h1{margin-top:14px}#info{min-height:20px}.ridge{width:350px;height:auto}}
+@media(max-width:360px){.hero,.box{padding:13px}.row{gap:5px}.brand{font-size:14px}.disk strong{font-size:16px}small,.dim{font-size:12px}}
+</style></head>
+<body><main>
+<header><div class="brand"><svg width="39" height="34" viewBox="0 0 64 52" fill="currentColor"><path d="M1 4l21 8 4 8-18-8zm7 13 17 6 3 7-14-5zm55-13-21 8-4 8 18-8zm-7 13-17 6-3 7 14-5zM32 0l19 48-8-4-4-10H25l-4 10-8 4zm0 16-5 13h10z" fill-rule="evenodd"/><path d="M27 40h10l-5 9z" fill="#64e3c3"/></svg>ARVIKSO</div><div id="live" role="status">Bağlanıyor</div></header>
+<div id="flag" hidden role="alert"></div>
+<section class="hero"><svg class="ridge" viewBox="0 0 270 128" fill="none" stroke="#b5e7e3"><path d="M0 112L58 65l18 10L142 8l39 49 15-12L264 2l35 17M0 127l59-54 18 12 64-67 40 48 16-12 67-43 35 17M13 135l47-54 18 12 62-65 40 47 18-12 66-43 35 17M40 130l21-41 18 12 60-62 40 45 20-12 65-43 35 17M53 140l10-42 17 12 58-61 40 44 22-11 64-44 35 17M80 120l57-61 40 43 24-10 63-45 35 17"/></svg>
+<div class="tag">BETA 3 &nbsp; / &nbsp; 0.3.0.3</div><h1 id="headline">Derleme takibi</h1><p id="info">Son durum alınıyor…</p>
+<div id="segments" aria-hidden="true"></div>
+<div class="row timer"><div><small>Geçen süre</small><div id="time">––:––:––</div></div><div><small>Başlangıç · TSİ</small><b id="boot">–</b></div></div>
+<div class="numbers"><div><small>Derleyici okuma</small><b id="rate">–</b></div><div><small>Paket çıktısı</small><b id="size">–</b></div></div>
+</section>
+<div class="row statusline"><div>Son ölçüm · <span id="clock">–</span><br><span id="age">–</span></div><button id="refresh" type="button" onclick="load()">↻ &nbsp;Yenile</button></div>
+<div class="area"><section class="box"><div class="row"><h2>Boş alan</h2><span id="guard">Kontrol ediliyor</span></div><div id="drives"></div><details><summary>Alan koruması nasıl çalışır?</summary><p>Yeşil çubuk boş alanı, altın çizgi duraklatma sınırını gösterir. C’de 75 GiB, F’de 95 GiB altında erken uyarı verilir.</p><p>C’de 54 GiB veya F’de 64 GiB sınırına gelinirse derleme duraklatılır. C’de en az 70 GiB ve F’de en az 85 GiB olduğunda izleyici kendi duraklattığı işlemi sürdürür.</p></details></section>
+<section class="box"><div class="row"><h2>Derleme akışı</h2><small>Wabbajack</small></div><ol id="steps"></ol><details open><summary>Son hareket</summary><p id="act">–</p><p id="stats">–</p></details></section></div>
+<footer>Kaynak havuzu 4.311 arşiv · 325,61 GB<br>Aday kurulum 350,16 GB · Yüksek LOD ayrı<div>Panel öndeyken 30 saniyede bir yenilenir. Ev bilgisayarı yaklaşık 70 saniyede bir ölçüm gönderir. Bağlantıyı özel tut.</div></footer></main>
+<script>
+const $=s=>document.getElementById(s), now=()=>Math.floor(Date.now()/1000), key=location.hash.slice(1),decode=s=>Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/').padEnd(Math.ceil(s.length/4)*4,'=')),x=>x.charCodeAt(0));
+const url='https://raw.githubusercontent.com/furkanxd/ARVIKSO/beta3-live-status/state.json';
+const clock=t=>new Date(t*1000).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit',second:'2-digit'}),num=x=>x.toLocaleString('tr-TR',{maximumFractionDigits:1}),age=x=>x<60?Math.max(0,x)+' sn önce':Math.floor(x/60)+' dk önce';
+const steps=['Ön kontroller','Kaynak taraması','Kurulum yönergeleri','Yama ve paket üretimi','Paket denetimi','Temiz kurulum'];
+const phases={scan:[1,'Kaynaklar taranıyor','Dosyalar ve arşivler eşleştiriliyor.'],verify:[1,'Kaynaklar doğrulanıyor','Derleyici indirme kayıtlarını kontrol ediyor.'],build:[2,'Kurulum hazırlanıyor','Dosyaların nasıl kurulacağı belirleniyor.'],patch:[3,'Yamalar hazırlanıyor','Değişen dosyaların farkları çıkarılıyor.'],pack:[3,'Paket yazılıyor','Wabbajack dosyası oluşturuluyor.'],audit:[4,'Paket denetleniyor','Bütünlük, profil ve gizlilik kontrolleri sürüyor.'],done:[4,'Derleme bitti','Temiz kurulum ve yayın onayı bekleniyor.']};
+const notes={runner:'Derleyici izleyicisinden güncel yanıt alınamadı.',idle:'10 dakikadır işlemci, dosya veya günlük hareketi görülmedi.',space:'Boş alan azalıyor. Erken uyarı devrede.',paused:'Alan koruması derlemeyi duraklattı.',log:'Derleyici günlüğünde inceleme gereken bir kayıt var.',failed:'Derleme hata ile sonlandı. Paket inceleme bekliyor.',review:'Paket denetiminde incelenmesi gereken bulgular var.',lost:'İzlenen derleyici süreci artık görünmüyor.',network:'Uzak bağlantıda gecikme algılandı.','audit-error':'Paket kontrolü kesildi.'};
+let d=null,busy=false,err='';
+function tick(){
+ let delta=d?Math.max(0,now()-d.at):0,done=d&&['compiled-awaiting-install','review','failed','lost'].includes(d.status), stale=d&&delta>210&&!done;
+ let flag=err||(stale?'Ölçüm gecikti. Son doğrulanan durum gösteriliyor.':d&&notes[d.notice]);
+ document.body.classList.toggle('problem',!!flag);$('flag').hidden=!flag;$('flag').textContent=flag||'';
+ $('live').textContent=err?'Bağlantı yok':!d?'Bağlanıyor':stale?'Gecikme':flag?'Dikkat':done?'Son durum':'Canlı';
+ if(!d)return;
+ let s=Math.max(0,(done?d.elapsed:d.at-d.start)+((done||stale||err)?0:delta));
+ $('time').textContent=[Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(z=>String(z).padStart(2,'0')).join(':');
+ $('age').textContent=age(delta)+(stale||err?' · Son değerler':'');
+ $('guard').textContent=err||stale?'Son ölçüm':done?'İzleme bitti':d.guard?'Koruma açık':'Kontrol gerekli';
+}
+function draw(){
+ const [index,title,text]=phases[d.stage],ok=d.status==='compiled-awaiting-install',paused=d.notice==='paused',fail=['lost','failed'].includes(d.status);
+ $('headline').textContent=fail?'Derleme durdu':paused?'Derleme beklemede':d.status==='review'?'İnceleme gerekiyor':title;
+ $('info').textContent=fail?'Son aşama · '+steps[index]:paused?'Yeterli alan oluştuğunda devam edilecek.':text;
+ $('boot').textContent=clock(d.start);$('clock').textContent=clock(d.at)+' TSİ';
+ $('rate').textContent=d.worker?num(d.read)+' MB/sn':'–';$('size').textContent=d.output?num(d.output/1e9)+' GB':'Henüz yok';
+ $('segments').innerHTML=$('steps').innerHTML='';
+ steps.forEach((s,i)=>{let k=i<index||(ok&&i===index)?'ok':i===index?'now':'';
+ $('segments').insertAdjacentHTML('beforeend','<i class="'+k+'"></i>');
+ $('steps').insertAdjacentHTML('beforeend','<li class="'+k+'">'+s+'<span>'+(k==='ok'?'Bitti':k==='now'?fail?'Durdu':paused?'Durakladı':d.status==='review'?'İncele':'Sürüyor':'Sırada')+'</span></li>')});
+ $('drives').innerHTML='';
+ d.disks.forEach(([f,t],i)=>{let v=['C · SSD','F · HDD'][i],lim=[54,64][i],safe=f>[75,95][i];if(f==null){$('drives').textContent=v+' erişilemiyor';return}
+ let trend=d.trend[i],change=trend<-.1?num(-trend)+' GiB/dk azalış':trend>.1?num(trend)+' GiB/dk artış':'Sabit';
+ $('drives').insertAdjacentHTML('beforeend','<div class="disk"><div class="row"><b>'+v+'</b><strong>'+num(f)+' GiB</strong></div><div class="progress"><b style="width:'+100*f/t+'%;background:var(--'+(safe?'sea':'warn')+')"></b><i style="left:'+100*lim/t+'%"></i></div><div class="row dim"><span>'+change+'</span><span>Sınır '+lim+' GiB</span></div></div>')});
+ $('act').textContent='Son işlem hareketi '+clock(d.activity)+' · Günlük '+clock(d.log);
+ $('stats').textContent='Günlükte açılmaya başlanan '+num(d.archive)+' farklı kaynak arşivi var. Önbellek kullanıldığı için bu sayı toplam ilerlemeyi göstermez.';
+ tick();
+}
+async function load(){
+ if(busy)return;busy=true;$('refresh').disabled=true;
+ const ctrl=new AbortController(),tim=setTimeout(()=>ctrl.abort(),12000);
+ try{
+ if(!/^[\w-]{43}$/.test(key))throw Error('key');
+ const response=await fetch(url+'?v='+Math.floor(now()/15),{signal:ctrl.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!response.ok)throw Error();
+ const box=await response.json(),k=await crypto.subtle.importKey('raw',decode(key),'AES-GCM',false,['decrypt']);
+ const result=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(box.iv)},k,decode(box.data))));
+ if(!d||d.at<=result.at)d=result;err='';draw()
+ }catch(e){err=e.message==='key'||e.name==='OperationError'?'Özel bağlantı eksik veya geçersiz. Sohbetteki tam bağlantıyı aç.':'Güncel ölçüm alınamadı. Yeniden denenecek.';if(!d)$('info').textContent='Veri bekleniyor.';tick()}
+ finally{clearTimeout(tim);busy=false;$('refresh').disabled=false}
+}
+load();setInterval(tick,1000);setInterval(()=>{if(!document.hidden)load()},30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});window.addEventListener('pageshow',()=>load());
+</script></body></html>
