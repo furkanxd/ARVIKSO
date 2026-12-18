@@ -178,15 +178,7 @@ details[open]>summary .chev{transform:rotate(180deg)}
 <body><main>
 <header><div class="brand"><svg width="39" height="34" viewBox="0 0 64 52" fill="currentColor"><path d="M1 4l21 8 4 8-18-8zm7 13 17 6 3 7-14-5zm55-13-21 8-4 8 18-8zm-7 13-17 6-3 7 14-5zM32 0l19 48-8-4-4-10H25l-4 10-8 4zm0 16-5 13h10z" fill-rule="evenodd"/><path d="M27 40h10l-5 9z" fill="#64e3c3"/></svg>ARVIKSO</div><div id="live" role="status">Bağlanıyor</div></header>
 <div id="flag" hidden role="alert"></div>
-<section class="box" id="game" hidden aria-label="Oyun testleri">
-<div class="line"><div class="strap">BETA 3 &nbsp; / &nbsp; OYUN TESTLERİ</div><span id="glast"></span></div>
-<div class="line"><h2 id="gtitle">Oyun testleri</h2><button id="greload" type="button">Yenile</button></div>
-<p id="gameNow" aria-live="polite"></p>
-<div id="gTabs" role="group" aria-label="Test sonucuna göre filtrele"><button data-g="all" aria-pressed="true"><b>0</b>Tümü</button><button data-g="pass" aria-pressed="false"><b>0</b>Geçti</button><button data-g="part" aria-pressed="false"><b>0</b>Kısmi</button><button data-g="issue" aria-pressed="false"><b>0</b>Sorun</button></div>
-<div id="gActions" class="line"><small id="gCount"></small><div><button id="gfirst" type="button">İlk test ↑</button><button id="gend" type="button">Son test ↓</button></div></div>
-<div id="gList" tabindex="0" role="region" aria-label="Testlerin gerçekleşme sırası"></div>
-<p id="gMsg"></p><p id="gHold">Yayın beklemede · Bu paket için temiz kurulum yapılmadı.</p>
-</section>
+
 <section class="hero"><svg class="ridge" viewBox="0 0 270 128" fill="none" stroke="#b5e7e3"><path d="M0 112L58 65l18 10L142 8l39 49 15-12L264 2l35 17M0 127l59-54 18 12 64-67 40 48 16-12 67-43 35 17M13 135l47-54 18 12 62-65 40 47 18-12 66-43 35 17M40 130l21-41 18 12 60-62 40 45 20-12 65-43 35 17M53 140l10-42 17 12 58-61 40 44 22-11 64-44 35 17M80 120l57-61 40 43 24-10 63-45 35 17"/></svg>
 <div class="tag">BETA 3 &nbsp; / &nbsp; 0.3.0.3 &nbsp; · &nbsp; <span id="seq">DERLEME</span></div><h1 id="headline">Derleme takibi</h1><p id="info">Son ölçüm alınıyor…</p>
 <p id="retry" hidden style="color:var(--sea);font-size:13px;line-height:1.45;margin:6px 0 12px"></p>
@@ -212,7 +204,16 @@ details[open]>summary .chev{transform:rotate(180deg)}
 <button type="button" id="jump" hidden>Etkin adıma git ↓</button>
 <ol id="steps"></ol><p id="empty" hidden>Bu görünümde adım yok.</p><p id="policy">Temiz kurulum ve yayın ayrı işlemlerdir. Kalan süre paket denetiminin sonuna kadardır.</p>
 </section></div>
-<footer>Kaynak havuzu 4.311 arşiv · 325,61 GB<br>Aday kurulum 350,16 GB · Yüksek LOD ayrı<div>Başlangıç <span id="boot">–</span> · Tüm saatler TSİ</div><div>Panel öndeyken 30 saniyede bir yenilenir. Testler doğrulandıkça listeye eklenir. Derleme ve disk değerleri son derleme ölçümüne aittir. Bağlantıyı özel tut.</div></footer></main>
+<section class="box" id="game" hidden aria-label="Oyun testleri">
+<div class="line"><div class="strap">BETA 3 &nbsp; / &nbsp; DERLEME ÖNCESİ OYUN TESTLERİ</div><span id="glast"></span></div>
+<div class="line"><h2 id="gtitle">Oyun testleri</h2><button id="greload" type="button">Yenile</button></div>
+<p id="gameNow" aria-live="polite"></p>
+<div id="gTabs" role="group" aria-label="Test sonucuna göre filtrele"><button data-g="all" aria-pressed="true"><b>0</b>Tümü</button><button data-g="pass" aria-pressed="false"><b>0</b>Geçti</button><button data-g="part" aria-pressed="false"><b>0</b>Kısmi</button><button data-g="issue" aria-pressed="false"><b>0</b>Sorun</button></div>
+<div id="gActions" class="line"><small id="gCount"></small><div><button id="gfirst" type="button">İlk test ↑</button><button id="gend" type="button">Son test ↓</button></div></div>
+<div id="gList" tabindex="0" role="region" aria-label="Testlerin gerçekleşme sırası"></div>
+<p id="gMsg"></p><p id="gHold">Yayın beklemede · Bu paket için temiz kurulum yapılmadı.</p>
+</section>
+<footer>Kaynak havuzu 4.311 arşiv · 325,61 GB<br>Yüksek LOD ayrı<div>Başlangıç <span id="boot">–</span> · Tüm saatler TSİ</div><div>Panel öndeyken 30 saniyede bir yenilenir. Derleme bilgisayarda kalır. Otomatik yayın kapalı. Bağlantıyı özel tut.</div></footer></main>
 
 <script>
 const $=s=>document.getElementById(s), now=()=>Math.floor(Date.now()/1000), key=location.hash.slice(1),decode=s=>Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/').padEnd(Math.ceil(s.length/4)*4,'=')),x=>x.charCodeAt(0));
@@ -234,9 +235,9 @@ const plan=[
  ['zEdit birleştirmeleri',1.7,'Varsa birleştirilmiş eklentilerin kayıtları inceleniyor.'],
  ['Yama arama',.45,'Kullanılabilir dosya yamaları aranıyor.'],
  ['Yama planı',29,'Yeni yama gerektiren dosyalar belirleniyor.'],
- ['Yama kaynaklarını çıkarma',5904,'Karşılaştırılacak dosyalar kaynak arşivlerinden çıkarılıyor.'],
- ['Yama dosyalarını üretme',17159,'Kaynak ile kurulum dosyaları arasındaki farklar hesaplanıyor.'],
- ['Yamaları pakete aktarma',3387,'Üretilen ve önbellekte bulunan yamalar pakete eklenmek üzere okunuyor.'],
+ ['Yama kaynaklarını çıkarma',3826,'Karşılaştırılacak dosyalar kaynak arşivlerinden çıkarılıyor.'],
+ ['Yama dosyalarını üretme',4940,'Kaynak ile kurulum dosyaları arasındaki farklar hesaplanıyor.'],
+ ['Yamaları pakete aktarma',431,'Üretilen ve önbellekte bulunan yamalar pakete eklenmek üzere okunuyor.'],
  ['Arşiv seçimi',4.7,'Kurulum için kullanılacak kaynaklar seçiliyor.'],
  ['Arşiv listesini toplama',1.4,'İndirilecek arşivlerin listesi oluşturuluyor.'],
  ['Arşiv bilgilerini toplama',.014,'Kaynaklara ait indirme bilgileri alınıyor.'],
@@ -244,11 +245,11 @@ const plan=[
  ['Son arşiv doğrulaması',1.2,'Seçilen arşivler son kez kontrol ediliyor.'],
  ['Kurulum manifestosu',.18,'Kurulumun dosya ve işlem listesi oluşturuluyor.'],
  ['Mod listesini dışa aktarma',10,'Paket içeriği yazılmak üzere düzenleniyor.'],
- ['Paketi yazma',2242,'Wabbajack paketi diske yazılıyor.'],
- ['Paket bilgilerini yazma',159,'Boyut, dosya sayısı ve özet bilgileri kaydediliyor.'],
+ ['Paketi yazma',2372,'Wabbajack paketi diske yazılıyor.'],
+ ['Paket bilgilerini yazma',6,'Boyut, dosya sayısı ve özet bilgileri kaydediliyor.'],
  ['Geçici alanı kapatma',2,'Derleyicinin geçici çalışma alanı kapatılıyor.'],
- ['Bütünlük ve içerik kontrolü',300,'Arşiv bütünlüğü, dosya listesi ve dışlama kuralları denetleniyor.'],
- ['Profiller, gizlilik ve SHA-256',1500,'İki profil karşılaştırılıyor, özel veri taranıyor ve paket özeti hesaplanıyor.']
+ ['Bütünlük ve içerik kontrolü',1612,'Arşiv bütünlüğü, dosya listesi ve dışlama kuralları denetleniyor.'],
+ ['Profiller, gizlilik ve SHA-256',1950,'İki profil karşılaştırılıyor, özel veri taranıyor ve paket özeti hesaplanıyor.']
 ];
 const groups=[[0,'Hazırlık ve kaynaklar'],[5,'Kurulum yönergeleri'],[11,'Dosya yamaları'],[16,'Arşivler ve manifesto'],[22,'Paket üretimi'],[26,'Paket denetimi']];
 const notes={runner:'Derleyici izleyicisinden yanıt alınamadı.',idle:'10 dakikadır işlem, dosya veya günlük hareketi görülmedi.',space:'Diskte boş alan azalıyor. Erken uyarı devrede.',paused:'Disk koruması derlemeyi duraklattı.',log:'Derleme günlüğünde inceleme gereken kayıt var.',failed:'Derleme hata ile sonlandı.',review:'Paket denetiminde incelenmesi gereken bulgular var.',lost:'İzlenen derleyici artık görünmüyor.',network:'Gönderimde gecikme var.','audit-error':'Paket denetiminde sorun çıktı.',fault:'İzleyici kontrol edilmeli.'};
@@ -270,7 +271,7 @@ const formatBytes=n=>n?num(n>=1e9?n/1e9:n/1e6)+(n>=1e9?' GB':' MB'):'Henüz yok'
 function state(){
  const delay=Math.max(0,now()-d.at),ok=d.status==='compiled-awaiting-install',review=d.status==='review',fail=['lost','failed'].includes(d.status),ended=ok||review||fail;
  const paused=['hold','paused-for-space','disk-critical'].includes(d.status)||d.notice==='paused',stale=delay>210&&!ended;
- const noEta=paused||ended||stale||err||['runner','idle','fault','audit-error'].includes(d.notice);
+ const noEta=d.status==='starting'||paused||ended||stale||err||['runner','idle','fault','audit-error'].includes(d.notice);
  const valid=d.timeline?.v===2&&d.timeline.steps?.length>0;
  const flags=err||(stale?'Ölçüm gecikti. Son doğrulanan durum gösteriliyor.':notes[d.notice])||(!valid?'Ayrıntılı ölçüm bekleniyor.':'');
  const elapsed=ended?(d.timeline?.end/1000||d.elapsed):Math.max(0,d.at-d.start)+(stale||err?0:delay);
@@ -279,16 +280,16 @@ function state(){
 function project(s){
  const t=d.timeline,starts={},spent={},id=t.steps[t.steps.length-1][0];
  t.steps.forEach(([i,at],j)=>{starts[i]=at/1000;let next=t.steps[j+1]?.[1]??t.end;if(next)spent[i]=Math.max(0,(next-at)/1000)});
- const used=Math.max(0,s.elapsed-starts[id]),patch=t.details[1],size=d.output>0?d.output/1e9:27.84;
- const weight=patch?Math.min(4,Math.max(.06,patch/122831)):1;
+ const used=Math.max(0,s.elapsed-starts[id]),patch=t.details[1],size=d.output>0?d.output/1e9:15;
+ const weight=patch?Math.min(4,Math.max(.06,patch/27033)):1;
  const full=plan.map(p=>p[1]),recent=t.retry?.length===29?t.retry:null;
  if(recent){
    for(let k=0;k<8;k++)full[k]=Math.max(.5,recent[4+k]);
    // With a warm cache there may be no archive extractions at all.
    if(id===1&&t.details[0]===0)full[1]=Math.min(full[1],plan[1][1]);
  }
- full[13]*=Math.sqrt(weight);full[14]*=weight;
- if(id>=24){full[26]=Math.max(60,size*11);full[27]=Math.max(90,size*53)}
+ if(id>=15&&!patch){full[13]=full[14]=0}full[13]*=Math.sqrt(weight);full[14]*=weight;
+ if(id>=24){full[26]=Math.max(60,size*106);full[27]=Math.max(90,size*130)}
  let range=0,fast=0,slow=0,seen=0,skipped=0;
  const rows=plan.map(([name,base,desc],i)=>{
   const done=starts[i]!=null&&(i<id||i===id&&(s.ok||s.review)),missed=i<id&&starts[i]==null,active=i===id&&!done;
@@ -373,7 +374,7 @@ function tick(){
  $('live').textContent=err?'Bağlantı yok':!s?'Bağlanıyor':s.stale?'Gecikme':flag?'Dikkat':s.ended?'Son durum':'Canlı';
  if(!s)return;
  $('time').textContent=seconds(s.elapsed);$('age').textContent=age(s.delay)+(s.stale||err?' · Son değerler':'');
- $('guard').textContent=err||s.stale?'Son ölçüm':s.ended?'İzleme bitti':d.guard?'Koruma açık':'Kontrol gerekli';
+ $('guard').textContent=err||s.stale?'Son ölçüm':s.ended?'İzleme bitti':d.status==='starting'?'Ön kontrol':d.guard?'Koruma açık':'Kontrol gerekli';
  if(!s.valid)return;
  const p=project(s),cur=p.rows[p.id],hidden=s.noEta;
  $('goto').hidden=s.ended;
@@ -437,11 +438,19 @@ function draw(){
  $('headline').textContent=s.fail?'Derleme durdu':s.paused?'Derleme beklemede':s.review?'Paket incelemede':s.ok?'Paket denetimi geçti':cur.name;
  const r=d.timeline.retry;
  $('retry').hidden=!r;
- if(r)$('retry').textContent='Deneme '+r[0]+' · Ön testte '+num(r[1])+' dosya eşleşti. '+num(r[2])+' dosya denetlendi.'+(p.id<10&&!s.ended?' Tam derlemenin eşleşme sonucu 10. adımda kontrol edilecek.':'');
+ if(r)$('retry').textContent='Derleme '+r[0]+' · Ön testte '+num(r[1])+' dosya eşleşti. '+num(r[2])+' dosya denetlendi.'+(p.id<10&&!s.ended?' Tam derlemenin eşleşme sonucu 10. adımda kontrol edilecek.':'');
  $('seq').textContent=s.ended?'DERLEME SONUCU':'ADIM '+pad(p.id+1)+' / '+plan.length;
  $('info').textContent=s.ok?'Paket hazır. Kurulum ve yayın için ayrıca onay gerekiyor.':s.fail||s.review||s.paused?'Son adım · '+cur.name:d.timeline.details[5]?'Son tanınan aşama gösteriliyor. Yeni adım ölçüm bekliyor.':cur.desc;
  $('stats').textContent=meter(p.id,d.timeline)||'İşlem hareketi ile günlük satırları farklı zamanlarda güncellenebilir.';
  $('model').textContent=(p.id<12?'Önbellek senaryosunda 13–15. adımlar atlanır. ':'')+'Bitiş saati yaklaşık bir tahmindir. İlk süre aşılırsa o adımın kalan süresi geçen sürenin %20’siyle, en az 15 saniye olarak yeniden hesaplanır. Bu durumda belirsizlik artar.';
+ if(d.status==='starting'&&d.prep){
+ const [n,files,checked,phase]=d.prep;
+ $('headline').textContent=['Dağıtım kopyası hazırlanıyor','Düzeltmeler doğrulanıyor','İki profil denetleniyor','Derleme ön kontrolü'][phase];
+ $('seq').textContent='ÖN HAZIRLIK';
+ $('info').textContent=num(files)+' dosya işlendi · '+num(checked)+' içerik tarandı.';
+ $('stats').textContent='Son tamamlanan grup '+num(n)+' · Derleyici ön kontrollerden sonra başlayacak.';
+ $('model').textContent='Tahminler Wabbajack başladığında güncellenir.';
+ }
  drawSteps(s,p);tick();
 }
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{
