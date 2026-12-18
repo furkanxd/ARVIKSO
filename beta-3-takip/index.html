@@ -142,10 +142,51 @@ details[open]>summary .chev{transform:rotate(180deg)}
 #steps details.bsaTimes[open] summary:before{content:'− '}
 #steps .detail .bsaTimes div{font-variant-numeric:tabular-nums;font-size:12px;margin:2px 0}
 
+
+#game{background:linear-gradient(146deg,#183441,#101f2d 44%);border-color:#345465;overflow-wrap:anywhere;margin:0 0 16px}
+#game[hidden]{display:none}
+#game .line{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
+#game h2{font-size:clamp(22px,5vw,29px);letter-spacing:-.7px;margin:4px 0 7px}
+#game .strap{color:var(--sea);font-size:11px;font-weight:700;letter-spacing:1.5px}
+#game p{color:#bed0de;font-size:13px;margin:4px 0 10px;line-height:1.45}
+#game #gameNow{color:#ecf3f8;font-size:16px;font-weight:600}
+#game #glast{font-size:12px;color:var(--muted)}
+#game #gHold{color:var(--gold);margin:7px 0}
+#gTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#gTabs button{text-align:left;font-size:12px;min-width:0;min-height:60px;padding:7px 10px;color:var(--muted);background:#0c1926}
+#gTabs button[aria-pressed=true]{border-color:currentColor;background:#223848}
+#gTabs button b{display:block;font-size:21px;line-height:1.2}
+#gTabs [data-g=pass],#game .pass{color:var(--sea)}
+#gTabs [data-g=part],#game .part{color:var(--gold)}
+#gTabs [data-g=issue],#game .issue{color:#ffa294}
+#gList{margin:5px 0 0;max-height:min(49vh,504px);overflow:auto;scrollbar-color:#50707e #101f2c;border-bottom:1px solid var(--line)}
+#gList details{margin:0;padding:0}
+#gList summary{display:grid;grid-template-columns:23px minmax(0,1fr) auto;align-items:center;gap:10px;padding:11px 0 11px 1px;list-style:none;min-height:58px}
+#gList summary::-webkit-details-marker{display:none}
+#gList summary b{font-size:13px;line-height:1.35;display:block;color:#f3f7f9}
+#gList summary time{display:block;color:var(--muted);font-size:11px;margin-bottom:3px}
+#gList summary em{font-style:normal;font-weight:650;font-size:12px}
+#gList summary span{color:#89a4b4;font-size:12px}
+#gList summary em:after{content:' ＋';font-size:10px}
+#gList details[open] em:after{content:' −'}
+#game #gList p{margin:0 8px 12px 34px;font-size:13px}
+#gActions button{padding:6px;font-size:12px;min-width:52px;background:none;border:0;color:var(--sea)}
+#game #gActions{margin-top:6px}
+#game #gMsg{margin:9px 0 0}
+@media(max-width:385px){#gTabs button{padding:7px 4px;font-size:11px;text-align:center}#gList summary{gap:5px;grid-template-columns:17px minmax(0,1fr) auto}#gList summary b{font-size:12px}#gList summary em{font-size:11px}#game #gList p{margin-left:22px}}
 </style></head>
 <body><main>
 <header><div class="brand"><svg width="39" height="34" viewBox="0 0 64 52" fill="currentColor"><path d="M1 4l21 8 4 8-18-8zm7 13 17 6 3 7-14-5zm55-13-21 8-4 8 18-8zm-7 13-17 6-3 7 14-5zM32 0l19 48-8-4-4-10H25l-4 10-8 4zm0 16-5 13h10z" fill-rule="evenodd"/><path d="M27 40h10l-5 9z" fill="#64e3c3"/></svg>ARVIKSO</div><div id="live" role="status">Bağlanıyor</div></header>
 <div id="flag" hidden role="alert"></div>
+<section class="box" id="game" hidden aria-label="Oyun testleri">
+<div class="line"><div class="strap">BETA 3 &nbsp; / &nbsp; OYUN TESTLERİ</div><span id="glast"></span></div>
+<div class="line"><h2 id="gtitle">Oyun testleri</h2><button id="greload" type="button">Yenile</button></div>
+<p id="gameNow" aria-live="polite"></p>
+<div id="gTabs" role="group" aria-label="Test sonucuna göre filtrele"><button data-g="all" aria-pressed="true"><b>0</b>Tümü</button><button data-g="pass" aria-pressed="false"><b>0</b>Geçti</button><button data-g="part" aria-pressed="false"><b>0</b>Kısmi</button><button data-g="issue" aria-pressed="false"><b>0</b>Sorun</button></div>
+<div id="gActions" class="line"><small id="gCount"></small><div><button id="gfirst" type="button">İlk test ↑</button><button id="gend" type="button">Son test ↓</button></div></div>
+<div id="gList" tabindex="0" role="region" aria-label="Testlerin gerçekleşme sırası"></div>
+<p id="gMsg"></p><p id="gHold">Yayın beklemede · Bu paket için temiz kurulum yapılmadı.</p>
+</section>
 <section class="hero"><svg class="ridge" viewBox="0 0 270 128" fill="none" stroke="#b5e7e3"><path d="M0 112L58 65l18 10L142 8l39 49 15-12L264 2l35 17M0 127l59-54 18 12 64-67 40 48 16-12 67-43 35 17M13 135l47-54 18 12 62-65 40 47 18-12 66-43 35 17M40 130l21-41 18 12 60-62 40 45 20-12 65-43 35 17M53 140l10-42 17 12 58-61 40 44 22-11 64-44 35 17M80 120l57-61 40 43 24-10 63-45 35 17"/></svg>
 <div class="tag">BETA 3 &nbsp; / &nbsp; 0.3.0.3 &nbsp; · &nbsp; <span id="seq">DERLEME</span></div><h1 id="headline">Derleme takibi</h1><p id="info">Son ölçüm alınıyor…</p>
 <p id="retry" hidden style="color:var(--sea);font-size:13px;line-height:1.45;margin:6px 0 12px"></p>
@@ -171,7 +212,7 @@ details[open]>summary .chev{transform:rotate(180deg)}
 <button type="button" id="jump" hidden>Etkin adıma git ↓</button>
 <ol id="steps"></ol><p id="empty" hidden>Bu görünümde adım yok.</p><p id="policy">Temiz kurulum ve yayın ayrı işlemlerdir. Kalan süre paket denetiminin sonuna kadardır.</p>
 </section></div>
-<footer>Kaynak havuzu 4.311 arşiv · 325,61 GB<br>Aday kurulum 350,16 GB · Yüksek LOD ayrı<div>Başlangıç <span id="boot">–</span> · Tüm saatler TSİ</div><div>Panel öndeyken 30 saniyede bir yenilenir. Bilgisayar yaklaşık 70 saniyede bir ve adım değiştikçe ölçüm gönderir. Bağlantıyı özel tut.</div></footer></main>
+<footer>Kaynak havuzu 4.311 arşiv · 325,61 GB<br>Aday kurulum 350,16 GB · Yüksek LOD ayrı<div>Başlangıç <span id="boot">–</span> · Tüm saatler TSİ</div><div>Panel öndeyken 30 saniyede bir yenilenir. Testler doğrulandıkça listeye eklenir. Derleme ve disk değerleri son derleme ölçümüne aittir. Bağlantıyı özel tut.</div></footer></main>
 
 <script>
 const $=s=>document.getElementById(s), now=()=>Math.floor(Date.now()/1000), key=location.hash.slice(1),decode=s=>Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/').padEnd(Math.ceil(s.length/4)*4,'=')),x=>x.charCodeAt(0));
@@ -289,7 +330,44 @@ function meter(i,t){
  if(i>=23&&d.output)return 'Paket boyutu '+formatBytes(d.output)+'.';
  return '';
 }
+let gfilter='all',gseen=0;
+const glabel={pass:'Geçti',part:'Kısmi',issue:'Sorun'};
+function gAdmit(t){return t?.version===1&&Number.isSafeInteger(t.at)&&Array.isArray(t.rows)&&Array.isArray(t.active)&&typeof t.ended==='boolean'&&t.rows.every((a,i)=>Array.isArray(a)&&a.length===5&&Number.isSafeInteger(a[0])&&a[0]<=t.at&&(!i||a[0]>=t.rows[i-1][0])&&Object.hasOwn(glabel,a[1])&&a.slice(2).every(s=>typeof s==='string'&&s.length<=200))}
+function gState(){
+ const t=d?.gameQA;if(!gseen||!t)return;
+ const stale=now()-t.at>600&&!t.ended;
+ $('glast').textContent=clock(t.at)+' TSİ · '+day(t.at);
+ $('gtitle').textContent=t.ended?'Test turu tamamlandı':stale?'Son test durumu':'Testler sürüyor';
+ $('gameNow').textContent=(t.ended?'':stale?'Son adım · ':'Şimdi · ')+t.active.join(' · ');
+ $('gMsg').textContent=err?'Bağlantı kesildi. Son alınan testler ekranda.':stale?'10 dakikadır yeni sonuç yok. Son doğrulanan adım gösteriliyor.':'Satıra dokunarak ayrıntıyı gör. Sayılar bu turdaki kontrolleri gösterir. Yayın onayı ayrıdır.';
+}
+function gDraw(force=false){
+ const t=d?.gameQA;if(!gAdmit(t))return;
+ if(!force&&gseen===t.at)return;
+ const list=$('gList'),initial=!gseen,atEnd=list.scrollHeight-list.clientHeight-list.scrollTop<30,prior=list.scrollTop;
+ const kept=new Set([...list.querySelectorAll('details[open]')].map(x=>x.dataset.idx));
+ gseen=t.at;$('game').hidden=false;
+ const records=t.rows.map(([at,s,profile,label,desc],i)=>({at,s,profile,label,desc,i}));
+ document.querySelectorAll('[data-g]').forEach(b=>{const k=b.dataset.g;b.setAttribute('aria-pressed',String(k===gfilter));b.querySelector('b').textContent=records.filter(o=>k==='all'||o.s===k).length});
+ const chosen=records.filter(o=>gfilter==='all'||o.s===gfilter);
+ $('gCount').textContent=chosen.length+' kontrol · TSİ';
+ const elem=(p,k,txt)=>{const e=document.createElement(k);if(txt)e.textContent=txt;p.append(e);return e};
+ list.replaceChildren();
+ for(const o of chosen){
+  const row=elem(list,'details');row.dataset.idx=String(o.i);row.open=kept.has(row.dataset.idx);
+  const head=elem(row,'summary');elem(head,'span',pad(o.i+1));const inner=elem(head,'div');elem(inner,'time',clock(o.at)+' · '+o.profile);elem(inner,'b',o.label);
+  elem(head,'em',glabel[o.s]).className=o.s;elem(row,'p',o.desc);
+ }
+ if(!chosen.length)elem(list,'p','Bu grupta kayıt yok.');
+ list.scrollTop=force?0:initial||atEnd&&!kept.size?list.scrollHeight:prior;gState();
+}
+document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{gfilter=b.dataset.g;gDraw(true)});
+$('gfirst').onclick=()=>{$('gList').scrollTop=0};
+$('gend').onclick=()=>{$('gList').scrollTop=$('gList').scrollHeight};
+$('greload').onclick=()=>{lastApi=0;load()};
+
 function tick(){
+ gState();
  let s=d?state():null;let flag=s?s.flags:err;
  document.body.classList.toggle('problem',!!flag);$('flag').hidden=!flag;$('flag').textContent=flag||'';
  $('live').textContent=err?'Bağlantı yok':!s?'Bağlanıyor':s.stale?'Gecikme':flag?'Dikkat':s.ended?'Son durum':'Canlı';
@@ -345,6 +423,7 @@ function drawSteps(s,p){
  $('jump').hidden=s.ended;$('jump').textContent='Etkin adıma git · '+pad(p.id+1)+' ↓';
 }
 function draw(){
+ gDraw();
  const s=state();
  $('boot').textContent=clock(d.start);$('clock').textContent=clock(d.at)+' TSİ';
  $('rate').textContent=d.worker?num(d.read)+' MB/sn':'–';$('size').textContent=formatBytes(d.output);
@@ -355,11 +434,11 @@ function draw(){
  $('act').textContent='İşlem '+clock(d.activity)+' · Günlük '+clock(d.log);
  if(!s.valid){$('info').textContent='Yeni aşama bilgisi bekleniyor.';tick();return}
  const p=project(s),cur=p.rows[p.id];
- $('headline').textContent=s.fail?'Derleme durdu':s.paused?'Derleme beklemede':s.review?'İnceleme gerekiyor':s.ok?'Paket denetimi geçti':cur.name;
+ $('headline').textContent=s.fail?'Derleme durdu':s.paused?'Derleme beklemede':s.review?'Paket incelemede':s.ok?'Paket denetimi geçti':cur.name;
  const r=d.timeline.retry;
  $('retry').hidden=!r;
  if(r)$('retry').textContent='Deneme '+r[0]+' · Ön testte '+num(r[1])+' dosya eşleşti. '+num(r[2])+' dosya denetlendi.'+(p.id<10&&!s.ended?' Tam derlemenin eşleşme sonucu 10. adımda kontrol edilecek.':'');
- $('seq').textContent=s.ended?'SON DURUM':'ADIM '+pad(p.id+1)+' / '+plan.length;
+ $('seq').textContent=s.ended?'DERLEME SONUCU':'ADIM '+pad(p.id+1)+' / '+plan.length;
  $('info').textContent=s.ok?'Paket hazır. Kurulum ve yayın için ayrıca onay gerekiyor.':s.fail||s.review||s.paused?'Son adım · '+cur.name:d.timeline.details[5]?'Son tanınan aşama gösteriliyor. Yeni adım ölçüm bekliyor.':cur.desc;
  $('stats').textContent=meter(p.id,d.timeline)||'İşlem hareketi ile günlük satırları farklı zamanlarda güncellenebilir.';
  $('model').textContent=(p.id<12?'Önbellek senaryosunda 13–15. adımlar atlanır. ':'')+'Bitiş saati yaklaşık bir tahmindir. İlk süre aşılırsa o adımın kalan süresi geçen sürenin %20’siyle, en az 15 saniye olarak yeniden hesaplanır. Bu durumda belirsizlik artar.';
@@ -379,7 +458,7 @@ $('goto').onclick=$('jump').onclick=()=>{
 
 
 async function load(){
- if(busy)return;busy=true;$('refresh').disabled=true;
+ if(busy)return;busy=true;$('greload').disabled=true;$('refresh').disabled=true;
  const ctrl=new AbortController(),tim=setTimeout(()=>ctrl.abort(),12000);
  try{
  if(!/^[\w-]{43}$/.test(key))throw Error('key');
@@ -394,9 +473,9 @@ async function load(){
    try{result=await api()}catch(e){if(e.name==='OperationError')throw e}
  }
  if(!result)result=await raw();
- if(!d||d.at<=result.at&&(!d.timeline||result.timeline))d=result;err='';draw()
+ if(!d||result.at>d.at||result.at===d.at&&(!d.timeline||result.timeline)&&(!d.gameQA||gAdmit(result.gameQA)&&result.gameQA.at>=d.gameQA.at))d=result;err='';draw()
  }catch(e){err=e.message==='key'||e.name==='OperationError'?'Özel bağlantı eksik veya geçersiz. Sohbetteki tam bağlantıyı aç.':'Güncel ölçüm alınamadı. Yeniden denenecek.';if(!d)$('info').textContent='Veri bekleniyor.';tick()}
- finally{clearTimeout(tim);busy=false;$('refresh').disabled=false}
+ finally{clearTimeout(tim);busy=false;$('refresh').disabled=false;$('greload').disabled=false}
 }
 load();setInterval(tick,1000);setInterval(()=>{if(!document.hidden)load()},30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});window.addEventListener('pageshow',()=>load());
 </script></body></html>
