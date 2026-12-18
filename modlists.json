@@ -2,7 +2,7 @@
   {
     "$type": "ModListMetadata, Wabbajack.Lib",
     "title": "ARVIKSO",
-    "description": "Beta 2 · TR / EN · Klasik Helgen & UNBOUND. Temiz kurulum ve MO2 seçenekleri doğrulandı. Clean install and MO2 option switching verified.",
+    "description": "Beta 3 · Klasik / UNBOUND · TR / EN · Bu paket için temiz kurulum yapılmadı. This package has not been tested with a clean installation.",
     "author": "ARVIKSO",
     "maintainers": [
       "github/furkanxd"
@@ -16,23 +16,23 @@
     "force_down": false,
     "links": {
       "$type": "Links, Wabbajack.Lib",
-      "image": "https://raw.githubusercontent.com/furkanxd/ARVIKSO/main/assets/arvikso-wabbajack-tr-en-v4.jpg",
-      "readme": "https://github.com/furkanxd/ARVIKSO#readme",
-      "download": "https://authored-files.wabbajack.org/ARVIKSO-0.3.0.2-beta.wabbajack_1a3298d0-747b-42ba-b467-57bbd38cb1f7",
+      "image": "https://raw.githubusercontent.com/furkanxd/ARVIKSO/main/assets/arvikso-beta3-1600x900.jpg",
+      "readme": "https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md",
+      "download": "https://authored-files.wabbajack.org/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b",
       "machineURL": "ARVIKSO",
       "discordURL": "https://discord.gg/FXe6UX48ss",
-      "websiteURL": "https://furkanxd.github.io/ARVIKSO/beta-2/arsivler/"
+      "websiteURL": "https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "n4+3ydHS2b0=",
-      "Size": 27837287001,
-      "NumberOfArchives": 4046,
-      "SizeOfArchives": 304373686875,
-      "NumberOfInstalledFiles": 545801,
-      "SizeOfInstalledFiles": 451421271352,
-      "TotalSize": 755794958227
+      "Hash": "ujoARko9YYA=",
+      "Size": 15001806629,
+      "NumberOfArchives": 4025,
+      "SizeOfArchives": 304202680395,
+      "NumberOfInstalledFiles": 544768,
+      "SizeOfInstalledFiles": 360475300388,
+      "TotalSize": 664677980783
     },
-    "version": "0.3.0.2"
+    "version": "0.3.0.3"
   }
 ]
