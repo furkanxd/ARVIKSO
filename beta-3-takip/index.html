@@ -174,6 +174,7 @@ details[open]>summary .chev{transform:rotate(180deg)}
 #game #gActions{margin-top:6px}
 #game #gMsg{margin:9px 0 0}
 @media(max-width:385px){#gTabs button{padding:7px 4px;font-size:11px;text-align:center}#gList summary{gap:5px;grid-template-columns:17px minmax(0,1fr) auto}#gList summary b{font-size:12px}#gList summary em{font-size:11px}#game #gList p{margin-left:22px}}
+#delivery p{font-size:13px;line-height:1.5;margin-top:7px;overflow-wrap:anywhere}#delivery #pPhase{font-size:16px;font-weight:650;color:var(--gold)}#pubNum{font-variant-numeric:tabular-nums;color:var(--sea);font-weight:700}#delivery details{margin-top:10px}#delivery [hidden]{display:none}
 </style></head>
 <body><main>
 <header><div class="brand"><svg width="39" height="34" viewBox="0 0 64 52" fill="currentColor"><path d="M1 4l21 8 4 8-18-8zm7 13 17 6 3 7-14-5zm55-13-21 8-4 8 18-8zm-7 13-17 6-3 7 14-5zM32 0l19 48-8-4-4-10H25l-4 10-8 4zm0 16-5 13h10z" fill-rule="evenodd"/><path d="M27 40h10l-5 9z" fill="#64e3c3"/></svg>ARVIKSO</div><div id="live" role="status">Bağlanıyor</div></header>
@@ -193,6 +194,13 @@ details[open]>summary .chev{transform:rotate(180deg)}
 <div class="row statusline"><div>Son ölçüm · <span id="clock">–</span><br><span id="age">–</span></div><button id="refresh" type="button" onclick="load()">↻ &nbsp;Yenile</button></div>
 <div class="area">
 <aside class="side">
+<section id="delivery" class="box" hidden aria-label="Wabbajack yayını">
+<div class="row"><h2>Wabbajack yayını</h2><span id="pubNum"></span></div>
+<p id="pPhase" aria-live="polite"></p>
+<div id="pubRail" class="progress" hidden><b id="pubFill"></b></div>
+<p id="pUnits" class="dim"></p><p id="pCheck"></p>
+<details><summary>Test kapsamı</summary><p>Son turda 44 kontrol geçti. Önceki listede 132 kayıt tam onay almadı. Bunlar hata sayısını göstermez. Beta 2’deki Yaratık Ansiklopedisi ipucu çökmesi bu sürümde yeniden sınanmadı.</p></details>
+<p class="dim">Bu paket için temiz kurulum yapılmadı.</p></section>
 <section class="box"><div class="row"><h2>Boş alan</h2><span id="guard">Kontrol ediliyor</span></div><div id="drives"></div><details><summary>Alan koruması nasıl çalışır?</summary><p>Yeşil çubuk boş alanı, altın çizgi duraklatma sınırını gösterir. C’de 75 GiB, F’de 95 GiB altında erken uyarı verilir.</p><p>C’de 54 GiB veya F’de 64 GiB sınırına gelinirse derleme duraklatılır. C’de en az 70 GiB ve F’de en az 85 GiB olduğunda izleyici kendi duraklattığı işlemi sürdürür.</p></details></section>
 <section class="box"><h2>Son hareket</h2><p id="act">–</p><p id="stats">–</p>
 <details><summary>Süreler nasıl hesaplanıyor?</summary>
@@ -202,7 +210,7 @@ details[open]>summary .chev{transform:rotate(180deg)}
 <section class="box flow"><div class="row flowHead"><h2>Derleme adımları</h2><small id="tally">Wabbajack</small></div>
 <div class="viewTabs" role="group" aria-label="Aşama filtresi"><button type="button" data-view="all" aria-pressed="true">Tümü</button><button type="button" data-view="todo" aria-pressed="false">Kalanlar</button><button type="button" data-view="ok" aria-pressed="false">Bitenler</button></div>
 <button type="button" id="jump" hidden>Etkin adıma git ↓</button>
-<ol id="steps"></ol><p id="empty" hidden>Bu görünümde adım yok.</p><p id="policy">Temiz kurulum ve yayın ayrı işlemlerdir. Kalan süre paket denetiminin sonuna kadardır.</p>
+<ol id="steps"></ol><p id="empty" hidden>Bu görünümde adım yok.</p><p id="policy">Kalan süre paket denetiminin sonuna kadardır. Yükleme başlayınca kendi süresi yayın kartında gösterilir.</p>
 </section></div>
 <section class="box" id="game" hidden aria-label="Oyun testleri">
 <div class="line"><div class="strap">BETA 3 &nbsp; / &nbsp; DERLEME ÖNCESİ OYUN TESTLERİ</div><span id="glast"></span></div>
@@ -211,9 +219,9 @@ details[open]>summary .chev{transform:rotate(180deg)}
 <div id="gTabs" role="group" aria-label="Test sonucuna göre filtrele"><button data-g="all" aria-pressed="true"><b>0</b>Tümü</button><button data-g="pass" aria-pressed="false"><b>0</b>Geçti</button><button data-g="part" aria-pressed="false"><b>0</b>Kısmi</button><button data-g="issue" aria-pressed="false"><b>0</b>Sorun</button></div>
 <div id="gActions" class="line"><small id="gCount"></small><div><button id="gfirst" type="button">İlk test ↑</button><button id="gend" type="button">Son test ↓</button></div></div>
 <div id="gList" tabindex="0" role="region" aria-label="Testlerin gerçekleşme sırası"></div>
-<p id="gMsg"></p><p id="gHold">Yayın beklemede · Bu paket için temiz kurulum yapılmadı.</p>
+<p id="gMsg"></p><p id="gHold">Bu paket için temiz kurulum yapılmadı.</p>
 </section>
-<footer>Kaynak havuzu 4.311 arşiv · 325,61 GB<br>Yüksek LOD ayrı<div>Başlangıç <span id="boot">–</span> · Tüm saatler TSİ</div><div>Panel öndeyken 30 saniyede bir yenilenir. Derleme bilgisayarda kalır. Otomatik yayın kapalı. Bağlantıyı özel tut.</div></footer></main>
+<footer>Kaynak havuzu 4.311 arşiv · 325,61 GB<br>Yüksek LOD ayrı<div>Başlangıç <span id="boot">–</span> · Tüm saatler TSİ</div><div>Panel öndeyken 30 saniyede bir yenilenir. Yalnız Beta 3 için Wabbajack yayını planlandı. Bağlantıyı özel tut.</div></footer></main>
 
 <script>
 const $=s=>document.getElementById(s), now=()=>Math.floor(Date.now()/1000), key=location.hash.slice(1),decode=s=>Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/').padEnd(Math.ceil(s.length/4)*4,'=')),x=>x.charCodeAt(0));
@@ -423,8 +431,26 @@ function drawSteps(s,p){
  $('tally').textContent=p.seen+' bitti'+(p.skipped?' · '+p.skipped+' atlandı':'')+' / '+plan.length;
  $('jump').hidden=s.ended;$('jump').textContent='Etkin adıma git · '+pad(p.id+1)+' ↓';
 }
+function deliveryDraw(){
+ const a=d?.delivery;
+ $('delivery').hidden=!d;
+ if(!d)return;
+ const items=['Derleme sürüyor','Paket denetleniyor','Yayın koşulları','Paket denetimi','Kaynak ve profil denetimi','Dosya hash kontrolü','Paket yükleniyor','İndirme doğrulanıyor','Kapak ve galeri güncelleniyor','Herkese açık bağlantı doğrulanıyor','Galeri kaydı doğrulandı','Eski yerel kopyalar temizleniyor','Kapak boyutları kontrol ediliyor','Galeri görsellerinin yenilenmesi bekleniyor','Yayın ve kapaklar doğrulandı','Galeri küçük resimleri incelenmeli','Kontrol gerekiyor'];
+ const ok=Array.isArray(a)&&a.length===11&&a.every(v=>Number.isSafeInteger(v)&&v>=0)&&a[0]<items.length;
+ $('pubRail').hidden=true;$('pubNum').textContent='';$('pUnits').textContent='';$('pCheck').textContent='';
+ if(!ok){$('pPhase').textContent=d.status==='running'?'Derlemenin bitmesi bekleniyor':d.status==='checking'?'Paket ve gizlilik kontrolü sürüyor':d.status==='compiled-awaiting-install'?'Yayın bilgisi bekleniyor':'Derleme durumu kontrol ediliyor';return}
+ const [i,t,total,sent,n,parts,rate,eta,live,removed,images]=a;
+ const aged=now()-t>240&&![14,15,16].includes(i);
+ $('pPhase').textContent=items[i]+(aged?' · Son ölçüm eski':'');
+ if(i===6&&total){
+  const pct=Math.min(100,100*sent/total);$('pubRail').hidden=false;$('pubFill').style.width=pct+'%';
+  $('pubNum').textContent='%'+Math.floor(pct*10)/10;
+  $('pUnits').textContent=(sent?formatBytes(sent):'0 MB')+' / '+formatBytes(total)+' · '+num(n)+' / '+num(parts)+' parça'+(!aged&&rate&&eta?' · '+formatBytes(rate)+'/sn · Yaklaşık '+Math.ceil(eta/60)+' dk kaldı':'');
+ }
+ $('pCheck').textContent=(live?'Galeri bağlantısı doğrulandı · '+images+'/2 kapak boyutu doğrulandı'+(removed?' · Eski paketler kaldırıldı':''):'Galeri yayını henüz doğrulanmadı')+' · '+clock(t);
+}
 function draw(){
- gDraw();
+ deliveryDraw();gDraw();
  const s=state();
  $('boot').textContent=clock(d.start);$('clock').textContent=clock(d.at)+' TSİ';
  $('rate').textContent=d.worker?num(d.read)+' MB/sn':'–';$('size').textContent=formatBytes(d.output);
@@ -440,7 +466,7 @@ function draw(){
  $('retry').hidden=!r;
  if(r)$('retry').textContent='Derleme '+r[0]+' · Ön testte '+num(r[1])+' dosya eşleşti. '+num(r[2])+' dosya denetlendi.'+(p.id<10&&!s.ended?' Tam derlemenin eşleşme sonucu 10. adımda kontrol edilecek.':'');
  $('seq').textContent=s.ended?'DERLEME SONUCU':'ADIM '+pad(p.id+1)+' / '+plan.length;
- $('info').textContent=s.ok?'Paket hazır. Kurulum ve yayın için ayrıca onay gerekiyor.':s.fail||s.review||s.paused?'Son adım · '+cur.name:d.timeline.details[5]?'Son tanınan aşama gösteriliyor. Yeni adım ölçüm bekliyor.':cur.desc;
+ $('info').textContent=s.ok?'Paket denetimi geçti. Wabbajack yayını ayrı kartta izlenebilir.':s.fail||s.review||s.paused?'Son adım · '+cur.name:d.timeline.details[5]?'Son tanınan aşama gösteriliyor. Yeni adım ölçüm bekliyor.':cur.desc;
  $('stats').textContent=meter(p.id,d.timeline)||'İşlem hareketi ile günlük satırları farklı zamanlarda güncellenebilir.';
  $('model').textContent=(p.id<12?'Önbellek senaryosunda 13–15. adımlar atlanır. ':'')+'Bitiş saati yaklaşık bir tahmindir. İlk süre aşılırsa o adımın kalan süresi geçen sürenin %20’siyle, en az 15 saniye olarak yeniden hesaplanır. Bu durumda belirsizlik artar.';
  if(d.status==='starting'&&d.prep){
