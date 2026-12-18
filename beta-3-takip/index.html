@@ -2,7 +2,7 @@
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0a121c">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src https://raw.githubusercontent.com; img-src data:;base-uri 'none';form-action 'none';object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src https://raw.githubusercontent.com https://api.github.com; img-src data:;base-uri 'none';form-action 'none';object-src 'none'">
 <title>ARVIKSO · Beta 3 takibi</title>
 <style>
 :root{color-scheme:dark;--bg:#0a121c;--fg:#f7f6ef;--muted:#abb9ca;--line:#2a3948;--sea:#64e3c3;--gold:#f5d29a;--surface:#111e2b;--warn:#ffbb7b}
@@ -58,7 +58,7 @@ const clock=t=>new Date(t*1000).toLocaleTimeString('tr-TR',{timeZone:'Europe/Ist
 const steps=['Ön kontroller','Kaynak taraması','Kurulum yönergeleri','Yama ve paket üretimi','Paket denetimi','Temiz kurulum'];
 const phases={scan:[1,'Kaynaklar taranıyor','Dosyalar ve arşivler eşleştiriliyor.'],verify:[1,'Kaynaklar doğrulanıyor','Derleyici indirme kayıtlarını kontrol ediyor.'],build:[2,'Kurulum hazırlanıyor','Dosyaların nasıl kurulacağı belirleniyor.'],patch:[3,'Yamalar hazırlanıyor','Değişen dosyaların farkları çıkarılıyor.'],pack:[3,'Paket yazılıyor','Wabbajack dosyası oluşturuluyor.'],audit:[4,'Paket denetleniyor','Bütünlük, profil ve gizlilik kontrolleri sürüyor.'],done:[4,'Derleme bitti','Temiz kurulum ve yayın onayı bekleniyor.']};
 const notes={runner:'Derleyici izleyicisinden güncel yanıt alınamadı.',idle:'10 dakikadır işlemci, dosya veya günlük hareketi görülmedi.',space:'Boş alan azalıyor. Erken uyarı devrede.',paused:'Alan koruması derlemeyi duraklattı.',log:'Derleyici günlüğünde inceleme gereken bir kayıt var.',failed:'Derleme hata ile sonlandı. Paket inceleme bekliyor.',review:'Paket denetiminde incelenmesi gereken bulgular var.',lost:'İzlenen derleyici süreci artık görünmüyor.',network:'Uzak bağlantıda gecikme algılandı.','audit-error':'Paket kontrolü kesildi.'};
-let d=null,busy=false,err='';
+let d=null,busy=false,err='',lastApi=0;
 function tick(){
  let delta=d?Math.max(0,now()-d.at):0,done=d&&['compiled-awaiting-install','review','failed','lost'].includes(d.status), stale=d&&delta>210&&!done;
  let flag=err||(stale?'Ölçüm gecikti. Son doğrulanan durum gösteriliyor.':d&&notes[d.notice]);
@@ -93,9 +93,17 @@ async function load(){
  const ctrl=new AbortController(),tim=setTimeout(()=>ctrl.abort(),12000);
  try{
  if(!/^[\w-]{43}$/.test(key))throw Error('key');
- const response=await fetch(url+'?v='+Math.floor(now()/15),{signal:ctrl.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!response.ok)throw Error();
- const box=await response.json(),k=await crypto.subtle.importKey('raw',decode(key),'AES-GCM',false,['decrypt']);
- const result=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(box.iv)},k,decode(box.data))));
+ const opts={signal:ctrl.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'};
+ const k=await crypto.subtle.importKey('raw',decode(key),'AES-GCM',false,['decrypt']);
+ const openBox=async box=>JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(box.iv)},k,decode(box.data))));
+ const raw=async()=>{const r=await fetch(url+'?v='+Math.floor(now()/15),opts);if(!r.ok)throw Error();return openBox(await r.json())};
+ const api=async()=>{const r=await fetch('https://api.github.com/repos/furkanxd/ARVIKSO/contents/state.json?ref=beta3-live-status&t='+Math.floor(now()/15),opts);if(!r.ok)throw Error();return openBox(JSON.parse(atob((await r.json()).content)))};
+ let result;
+ if(now()-lastApi>=88){
+   lastApi=now();
+   try{result=await api()}catch(e){if(e.name==='OperationError')throw e}
+ }
+ if(!result)result=await raw();
  if(!d||d.at<=result.at)d=result;err='';draw()
  }catch(e){err=e.message==='key'||e.name==='OperationError'?'Özel bağlantı eksik veya geçersiz. Sohbetteki tam bağlantıyı aç.':'Güncel ölçüm alınamadı. Yeniden denenecek.';if(!d)$('info').textContent='Veri bekleniyor.';tick()}
  finally{clearTimeout(tim);busy=false;$('refresh').disabled=false}
