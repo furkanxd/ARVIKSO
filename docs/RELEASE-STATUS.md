@@ -1,17 +1,27 @@
-# ARVIKSO Beta 2
+# ARVIKSO · Final Beta · 0.3.0.3
 
-**[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.2-beta.wabbajack_1a3298d0-747b-42ba-b467-57bbd38cb1f7)**
+[![ARVIKSO · Beta 3](https://raw.githubusercontent.com/furkanxd/ARVIKSO/main/assets/arvikso-beta3-1600x900.jpg)](https://www.wabbajack.org/)
 
-Klasik Helgen ve UNBOUND için Türkçe ve İngilizce seçenekler bulunur. Paket gizlilik denetiminden geçti. Farklı bir klasöre kurun ve kayıtlarınızı yedekleyin. Bir oyuncu Beta 2’yi temiz kurdu ve MO2’deki tüm kullanıcı seçenekleri arasında geçişi doğruladı.
+**[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b)** · [Wabbajack](https://www.wabbajack.org/) · [Discord](https://discord.gg/FXe6UX48ss)
 
-Classic Helgen and UNBOUND support Turkish and English. The package passed its privacy audit. Use a separate installation folder and back up your saves. A player completed a clean installation of Beta 2 and verified switching between all MO2 user options.
+**Bu paket için temiz kurulum yapılmadı.**  
+**This package has not been tested with a clean installation.**
 
-ENB 0.505 son dosyada beklerse **Download by hand → Open page** adımlarını izleyin. [Türkçe kurulum rehberi](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.md). If ENB 0.505 stalls at the last file, choose **Download by hand → Open page**. [English installation guide](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.en.md).
+## Türkçe
+Son beta sürümünde Klasik ve UNBOUND için ortak bir başlatıcı, ekran ve grafik seçenekleri, 11 isteğe bağlı başlangıç paketi bulunuyor. Helgen sahne geçişini, hazır paketlerin taşıma yükünü, Bella’nın eksik diyaloglarını, kıyafet önizlemesini ve oyun açıkken kayıt korumasını ele aldık.
 
-Bilinen sorun / Known issue · Arcadia kadın karakter önayarında kaşlar hatalı görünebilir. Eyebrows may appear incorrect with the Arcadia female character preset.
+## English
+The final beta brings Classic and UNBOUND together in one launcher with display and graphics settings and 11 optional starting kits. This update addresses Helgen progression, carry weight, missing Bella dialogue, outfit preview and save protection while the game is running.
 
-**0.3.0.2** · 27.84 GB Wabbajack · 4,046 kaynak / archive entries.
+| Boyut / Size | GB |
+|---|---:|
+| Wabbajack | 15.00 |
+| Harici arşivler / External archives | 283.44 |
+| Toplam indirme / Total download | 298.44 |
+| Tahmini kurulum / Estimated installation | 360.48 |
 
-SHA-256 `07f1e10e63d472bf12cc524b8356603ece48442fe507271aa75995837e49a330`
+[Kurulum / Install](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md) · [F11 tuşları](https://github.com/furkanxd/ARVIKSO/blob/main/docs/CONTROLS.md) · [Controls](https://github.com/furkanxd/ARVIKSO/blob/main/docs/CONTROLS.en.md)  
+[Modlar ve eklentiler / Mods and plugins](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/catalog/README.md) · [Önceki sürümler / Archive](https://github.com/furkanxd/ARVIKSO/blob/main/docs/ARCHIVE.md)
 
-[Ayrıntılı kurulum / Installation guide](https://github.com/furkanxd/ARVIKSO#readme)
+SHA-256 · Wabbajack  
+`08010ad88ac381b6504afdbe56c7e30c8fae93251832c064c237240cfb77f913`

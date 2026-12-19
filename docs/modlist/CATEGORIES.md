@@ -1,3 +1,5 @@
+ARŞİV / ARCHIVE · Beta 1    |    [Final Beta](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md) · [Arşiv / Archive](https://github.com/furkanxd/ARVIKSO/blob/main/docs/ARCHIVE.md)
+
 # MO2 kategori tanımları / Category definitions
 
 [Mod dizini / Mod index](README.md) · [Ham / Raw categories.dat](raw/categories.dat)

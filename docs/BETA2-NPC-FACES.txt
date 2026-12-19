@@ -1,3 +1,5 @@
+ARŞİV / ARCHIVE · Beta 2    |    Final Beta https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md
+
 ARVIKSO Beta 2 (0.3.0.2) • NPC yüz düzeltmesi / NPC face hotfix 1.1
 
 76 NPC kaydı / 76 NPC records. Genel adlar birden fazla farklı NPC kaydına ait olabilir. / Generic actors can share a display name.

@@ -17,6 +17,6 @@ Koleksiyonda kullanılan modlar kendi yapımcılarına aittir. Bir modu koleksiy
 
 F11 rehber çizimi, ARVIKSO'nun etkin Hotkey Reminder veri dosyasındaki eşlemelerden hazırlanmıştır. Hotkey Reminder'ın oyun içi arayüzünün ekran görüntüsü veya yeniden dağıtılan SWF dosyası değildir.
 
-Bu depo bir mod arşivi dağıtım deposu değildir. Bağlantıların bulunması üçüncü taraf içerikler için yeni bir lisans vermez. [Beta 2 kataloğu](docs/beta-2/catalog/README.md) iki profilin paket içindeki modlarını ve yükleme sırasını gösterir.
+Bu depo bir mod arşivi dağıtım deposu değildir. Bağlantıların bulunması üçüncü taraf içerikler için yeni bir lisans vermez. [Final Beta kataloğu](docs/beta-3/catalog/README.md) iki profilin paket içindeki modlarını ve yükleme sırasını gösterir.
 
-ARVIKSO provides the collection configuration and documentation. Third-party mods remain the work of their respective authors; linking or adapting them is not a claim of authorship or redistribution permission. The F11 diagram is a guide derived from configured labels, not a screenshot of the original UI.
+ARVIKSO provides the collection configuration and documentation. Third-party mods remain the work of their respective authors; linking or adapting them is not a claim of authorship or redistribution permission. The F11 table is a guide derived from configured labels, not a screenshot of the original UI.

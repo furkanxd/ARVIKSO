@@ -1,3 +1,5 @@
+ARŞİV / ARCHIVE · Beta 1    |    [Final Beta](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md) · [Arşiv / Archive](https://github.com/furkanxd/ARVIKSO/blob/main/docs/ARCHIVE.md)
+
 # Eklentiler ve yükleme sırası / Plugins and load order
 
 > **0.3.0.1** · [Beta 2: iki profilin eklenti sırası / Both Beta 2 plugin lists](../beta-2/catalog/README.md)

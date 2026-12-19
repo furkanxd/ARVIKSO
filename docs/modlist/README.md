@@ -1,6 +1,8 @@
+ARŞİV / ARCHIVE · Beta 1    |    [Final Beta](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md) · [Arşiv / Archive](https://github.com/furkanxd/ARVIKSO/blob/main/docs/ARCHIVE.md)
+
 # ARVIKSO — Tüm modlar / Complete mod catalog
 
-> **0.3.0.1 arşivi / historical inventory** · [Beta 2 için güncel katalog / Current Beta 2 catalog](../beta-2/catalog/README.md)
+> **0.3.0.1 arşivi / historical inventory** · [Beta 2 arşivi / Beta 2 archive](../beta-2/catalog/README.md)
 
 **0.3.0.1 beta · 28 Kasım / November 2026 paketi · 29 Kasım / November 2026 tarihinde çıkarıldı.**
 

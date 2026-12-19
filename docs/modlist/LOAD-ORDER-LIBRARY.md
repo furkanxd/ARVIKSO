@@ -1,3 +1,5 @@
+ARŞİV / ARCHIVE · Beta 1    |    [Final Beta](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md) · [Arşiv / Archive](https://github.com/furkanxd/ARVIKSO/blob/main/docs/ARCHIVE.md)
+
 # ARVIKSO on Load Order Library / Load Order Library'de ARVIKSO
 
 > [Beta 2 için Klasik ve UNBOUND listeleri / Beta 2 profile lists on GitHub](../beta-2/catalog/README.md)

@@ -1,3 +1,5 @@
+ARŞİV / ARCHIVE · Beta 2    |    [Final Beta](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md) · [Arşiv / Archive](https://github.com/furkanxd/ARVIKSO/blob/main/docs/ARCHIVE.md)
+
 # Beta 2 · 0.3.0.2
 
 [Durum / Status](../RELEASE-STATUS.md) · [TR kurulum](../../INSTALLATION.md) · [EN installation](../../INSTALLATION.en.md)

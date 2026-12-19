@@ -1,6 +1,8 @@
+ARŞİV / ARCHIVE · Beta 2    |    [Final Beta](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md) · [Arşiv / Archive](https://github.com/furkanxd/ARVIKSO/blob/main/docs/ARCHIVE.md)
+
 # Beta 2 · MO2 kataloğu / MO2 catalog
 
-[Ana sayfa / Home](../../../README.md) · [TR kurulum](../../../INSTALLATION.md) · [EN installation](../../../INSTALLATION.en.md)
+[Ana sayfa / Home](../../../README.md) · [TR kurulum](https://github.com/furkanxd/ARVIKSO/blob/f41e26a53213f7c6bdb3fcdfcaf5be86bdbab66c/INSTALLATION.md) · [EN installation](https://github.com/furkanxd/ARVIKSO/blob/f41e26a53213f7c6bdb3fcdfcaf5be86bdbab66c/INSTALLATION.en.md)
 
 Bu katalog **0.3.0.2** paketindeki varsayılan seçimleri gösterir. Mod önceliği MO2 sol panelindeki sıradır. Eklenti sıra numarası FormID değildir.
 
