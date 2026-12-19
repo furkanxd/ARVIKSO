@@ -2,7 +2,7 @@
   {
     "$type": "ModListMetadata, Wabbajack.Lib",
     "title": "ARVIKSO",
-    "description": "Beta 3 · Klasik / UNBOUND · TR / EN · Bu paket için temiz kurulum yapılmadı. This package has not been tested with a clean installation.",
+    "description": "Final Beta 3 · Klasik / UNBOUND · TR / EN · Temiz kurulum toplulukta başarıyla tamamlandı. A community member confirmed a successful clean install.",
     "author": "ARVIKSO",
     "maintainers": [
       "github/furkanxd"
@@ -17,11 +17,11 @@
     "links": {
       "$type": "Links, Wabbajack.Lib",
       "image": "https://raw.githubusercontent.com/furkanxd/ARVIKSO/main/assets/arvikso-beta3-1600x900.jpg",
-      "readme": "https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md",
+      "readme": "https://raw.githubusercontent.com/furkanxd/ARVIKSO/main/docs/beta-3/GALLERY.md",
       "download": "https://authored-files.wabbajack.org/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b",
       "machineURL": "ARVIKSO",
       "discordURL": "https://discord.gg/FXe6UX48ss",
-      "websiteURL": "https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/INSTALL.md"
+      "websiteURL": "https://furkanxd.github.io/ARVIKSO/wabbajack/"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
