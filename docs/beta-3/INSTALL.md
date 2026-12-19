@@ -23,11 +23,23 @@
 
 1. Kayıtlarınızı yedekleyin. Yeni bir oyun öneriyoruz. Önceki sürüme ait düzeltme paketlerini taşımayın.
 2. Steam’de Skyrim Special Edition ve gerekli Anniversary Upgrade içeriklerini hazırlayın. [Wabbajack](https://www.wabbajack.org/) uygulamasında Skyrim Special Edition altında **ARVIKSO** aratın. Gerekirse **Non-featured** ve **NSFW** filtrelerini etkinleştirin. Kartta **0.3.0.3** yazdığını kontrol edin.
-3. Kurulum için kısa, boş ve önceki sürümden ayrı bir klasör seçin. İndirilen arşivleri bu klasörün dışında tutun. Kurulum tamamlandığında koleksiyonla gelen MO2’de **ARVIKSO**’yu çalıştırın.
+3. Kurulum için kısa, boş ve önceki sürümden ayrı bir klasör seçin. İndirilen arşivleri bu klasörün dışında tutun. [Rare Curios uyarısı](#rare-curios-dosyaları-eşleşmiyor) alırsanız aşağıdaki adımları izleyin. Kurulum tamamlandığında koleksiyonla gelen MO2’de **ARVIKSO**’yu çalıştırın.
 4. Dili, profili ve ekranınızı başlatıcıdan seçin. İlk ayarlar 1920×1080, Orta, Community Shaders, VANTA Core ve Bella. Yüksek LOD ana paketten ayrıdır.
 5. **Skyrim’i Başlat** düğmesine bastığınızda ARVIKSO açılış görseli gelene kadar bekleyin. Alt+Tab yapmayın ve MO2’ye tıklamayın. İlk açılışta önbelleğin yenilenmesi zaman alabilir. Oyunda F11 tuş rehberini, F6 kıyafet önizlemesini açar.
 
 **Yalnız ENB kullanıyorsanız** MO2 ve oyunu kapatın. Koleksiyondaki `mods/ARVIKSO - ENB - ENBSeries Core/ARVIKSO-ENB.txt` dosyasındaki resmî kaynaktan 0.505 arşivini alın ve dosyadaki adımları izleyin. Community Shaders ve Bottled Shaders için bu işlem gerekmez.
+
+### Rare Curios dosyaları eşleşmiyor
+
+Wabbajack’te **Preflight → Game files** adımında **“2 game files don’t match”** uyarısı alırsanız önce dosya adlarını kontrol edin. Bu adımlar yalnızca aşağıdaki iki dosya içindir. Oyun sürümleri aynı görünse bile Creations ve Steam kopyaları farklı olabilir. ARVIKSO 0.3.0.3, Steam kopyalarını bekler.
+
+- `ccBGSSSE037-Curios.bsa`
+- `ccBGSSSE037-Curios.esl`
+
+1. Skyrim, MO2 ve Wabbajack’i kapatın. Steam oyun klasöründe elle değiştirdiğiniz dosyaları yedekleyin.
+2. Steam kütüphanesinde **Skyrim Special Edition**’a sağ tıklayın. **Özellikler → Yüklü Dosyalar → [Oyun dosyalarının bütünlüğünü doğrula](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB)** yolunu izleyin. İndirmeler bitince Wabbajack’te tekrar kontrol edin. Hata kaybolduysa kuruluma devam edin.
+3. **Aynı iki dosya hâlâ eşleşmiyorsa** Wabbajack’i kapatın. Steam’de **Yüklü Dosyalar → Göz At** ile açılan oyunun `Data` klasörüne girin. Yalnızca yukarıdaki iki dosyayı oyun ve koleksiyon klasörlerinin dışındaki boş bir yedek klasörüne taşıyın. **Steam doğrulamasını tekrarlayın.** İki dosyanın da `Data` içine yeniden indirildiğini kontrol edin.
+4. Rare Curios’u oyun içindeki Creations menüsünden tekrar indirmeyin. Wabbajack’i açıp aynı kurulum ve indirme klasörleriyle devam edin. **Stock Game ve Downloads klasörlerine dokunmayın.** Hata sürerse kişisel bilgileri gizleyip **Game files** ekranını [teknik destek kanalında](https://discord.com/channels/1571837767162400768/1575438296643805254) paylaşın.
 
 Sorun bildirirken profilinizi, dili, seçtiğiniz ayarları ve son yaptığınız işlemi yazın. Günlüklerden kişisel bilgileri çıkarın.
 
@@ -41,12 +53,24 @@ Sorun bildirirken profilinizi, dili, seçtiğiniz ayarları ve son yaptığını
 
 1. Back up your saves. We recommend a new game. Do not carry over patches made for previous betas.
 2. Prepare Skyrim Special Edition on Steam with the required Anniversary Upgrade content. Search for **ARVIKSO** under Skyrim Special Edition in [Wabbajack](https://www.wabbajack.org/). Enable **Non-featured** and **NSFW** if needed. Check for version **0.3.0.3** on the card.
-3. Choose a short, empty installation path separate from earlier versions. Keep your downloads outside that folder. When installation finishes, run **ARVIKSO** from the included MO2.
+3. Choose a short, empty installation path separate from earlier versions. Keep your downloads outside that folder. For a [Rare Curios mismatch](#rare-curios-file-mismatch), follow the steps below. When installation finishes, run **ARVIKSO** from the included MO2.
 4. Choose your language, profile and display in the launcher. Defaults are Turkish, 1920×1080, Medium, Community Shaders, VANTA Core and Bella. High LOD is separate from the base package.
 5. After clicking **Start Skyrim**, wait for the ARVIKSO splash screen. Do not Alt+Tab or click MO2 during this step. The first launch may take longer while caches refresh. In game, F11 opens the key guide and F6 opens the outfit preview.
 
 **ENB only**  
  Close MO2 and the game. Download the official 0.505 archive from the source listed in `mods/ARVIKSO - ENB - ENBSeries Core/ARVIKSO-ENB.txt` and follow that file’s instructions. Community Shaders and Bottled Shaders do not need this step.
+
+### Rare Curios file mismatch
+
+If Wabbajack shows **“2 game files don’t match”** under **Preflight → Game files**, check the names first. These steps apply only to the two files below. Creations and Steam can supply different copies even when the game versions match. ARVIKSO 0.3.0.3 expects the Steam copies.
+
+- `ccBGSSSE037-Curios.bsa`
+- `ccBGSSSE037-Curios.esl`
+
+1. Close Skyrim, MO2 and Wabbajack. Back up any manual changes to your Steam game files.
+2. In your Steam library, right-click **Skyrim Special Edition**. Select **Properties → Installed Files → [Verify integrity of game files](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB)**. Wait for downloads to finish and check Wabbajack again. If the error is gone, continue the installation.
+3. **If the same two files still fail**, close Wabbajack. In Steam, select **Installed Files → Browse** and open the game’s `Data` folder. Move only those two files to an empty backup folder outside both the game and the modlist. **Verify the game files again in Steam.** Check that Steam has downloaded both files back into `Data`.
+4. Leave Rare Curios as supplied by Steam. Do not download it again from the in-game Creations menu. Reopen Wabbajack and reuse your installation and download folders. **Leave Stock Game and Downloads untouched.** If the issue persists, post a redacted screenshot of **Game files** in [technical support](https://discord.com/channels/1571837767162400768/1575438296643805254).
 
 Include your profile, language, settings and last action in bug reports. Redact personal information from logs.
 
