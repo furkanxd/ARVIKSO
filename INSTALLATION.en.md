@@ -2,7 +2,7 @@
 
 [Wabbajack · 15 GB](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b) · [TR](INSTALLATION.md) · [EN](INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss)
 
-**This package has not been tested with a clean installation.**
+**A community member reported a successful clean installation and launched the game without issues.**
 
 
 **Starting out**  
