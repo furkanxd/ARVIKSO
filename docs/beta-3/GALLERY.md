@@ -2,6 +2,8 @@
 
 [Wabbajack paketini indir / Download the package · 15 GB](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b)
 
+[Yamalar / Patches](PATCHES.md)
+
 ## Türkçe
 
 Helgen yolculuğu için Klasik’i, kendi başlangıcını seçmek için UNBOUND’u kullan. Kendi karakterini oluşturabilir veya 11 hazır paketten birini seçebilirsin.

@@ -1,6 +1,6 @@
 # ARVIKSO · Final Beta · 0.3.0.3 · Kurulum
 
-[Wabbajack · 15 GB](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b) · [TR](INSTALLATION.md) · [EN](INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss)
+[Wabbajack · 15 GB](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b) · [TR](INSTALLATION.md) · [EN](INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss) · [Yamalar ve kurulum](docs/beta-3/PATCHES.md)
 
 **Bir topluluk üyesi temiz kurulumu tamamladığını ve oyunu sorunsuz başlattığını bildirdi.**  
 
