@@ -2,7 +2,7 @@
 
 [Wabbajack paketini indir / Download the package · 15 GB](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b)
 
-[Yamalar / Patches](PATCHES.md)
+[Yamalar / Patches](https://github.com/furkanxd/ARVIKSO/blob/main/docs/beta-3/PATCHES.md)
 
 ## Türkçe
 

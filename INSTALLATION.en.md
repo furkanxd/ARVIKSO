@@ -9,7 +9,7 @@
  Follow the Helgen story in Classic or choose your own start in UNBOUND. Create a character or try one of 11 optional starter kits. No kit is selected by default.
 
 1. Back up your saves. We recommend a new game. Do not carry over patches made for previous betas.
-2. Prepare Skyrim Special Edition on Steam with the required Anniversary Upgrade content. Search for **ARVIKSO** under Skyrim Special Edition in [Wabbajack](https://www.wabbajack.org/). Enable **Non-featured** and **NSFW** if needed. Check for version **0.3.0.3** on the card.
+2. Prepare Skyrim Special Edition on Steam with the required Anniversary Upgrade content. If you downloaded the package in your browser, use **Install from disk** in [Wabbajack](https://www.wabbajack.org/) and select the `.wabbajack` file. To install from the gallery, search for **ARVIKSO** under **Browse lists → Skyrim Special Edition**. Enable **Non-featured** and **NSFW** if needed. Check that you selected version **0.3.0.3**.
 3. Choose a short, empty installation path separate from earlier versions. Keep your downloads outside that folder. For a [Rare Curios mismatch](#rare-curios-file-mismatch), follow the steps below. When installation finishes, run **ARVIKSO** from the included MO2.
 4. Choose your language, profile and display in the launcher. Defaults are Turkish, 1920×1080, Medium, Community Shaders, VANTA Core and Bella. High LOD is separate from the base package.
 5. After clicking **Start Skyrim**, wait for the ARVIKSO splash screen. Do not Alt+Tab or click MO2 during this step. The first launch may take longer while caches refresh. In game, F11 opens the key guide and F6 opens the outfit preview.
