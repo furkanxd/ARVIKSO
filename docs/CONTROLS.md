@@ -4,7 +4,9 @@
 
 **Orta fare** hedef kilidi · **F6** kıyafet · **F11** tuşlar · **9** müzik · **Num 7** kamera
 
-## F11 · Paketle gelen tuş etiketleri
+## F11 · Varsayılan tuşlar
+
+**Güçlü saldırı için Mouse 5’i deneyin.** Yayımlanmış 0.3.0.3 paketinde F11 ekranı hâlâ Mouse 4 gösterebilir. Geçerli tuşu görmek veya değiştirmek için **F7 → Girdi Yöneticisi → Girdiler → Power Attack → Klavye ve Fare** yolunu açın. İstediğiniz tuşu seçip **Değişiklikleri Kaydet ve Uygula** düğmesine basın. Atamanızı değiştirdiyseniz kendi seçiminiz geçerlidir.
 
 | Tuş | İşlev |
 |---|---|
@@ -58,7 +60,7 @@
 | MOUSE1 | Sağ El |
 | MOUSE2 | Sol El |
 | Orta fare | Hedef kilidi |
-| MOUSE4 | Güçlü Saldırı |
+| Mouse 5 | Güçlü Saldırı |
 | MOUSE6 | Yürü / Koş |
 | Num * | Bottled efektlerini aç / kapat |
 | N | Karakter Menüsü |

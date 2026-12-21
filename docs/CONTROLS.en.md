@@ -4,7 +4,9 @@
 
 **Middle mouse** target lock · **F6** outfits · **F11** keys · **9** music · **Num 7** camera
 
-## F11 · Key labels shipped with the package
+## F11 · Default controls
+
+**Try Mouse 5 for Power Attack.** The released 0.3.0.3 build may still show Mouse 4 in F11. To check or change your binding, open **F7 → Input Manager → Inputs → Power Attack → Keyboard and Mouse**. Select a key and click **Save and Apply Changes**. If you have already remapped the action, use your chosen key.
 
 | Key | Action |
 |---|---|
@@ -58,7 +60,7 @@
 | MOUSE1 | Right Hand |
 | MOUSE2 | Left Hand |
 | Middle mouse | Target lock |
-| MOUSE4 | Power Attack |
+| Mouse 5 | Power Attack |
 | MOUSE6 | Walk / Run |
 | Num * | Toggle Bottled effects |
 | N | Character Menu |
