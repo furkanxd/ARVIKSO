@@ -6,9 +6,9 @@
 
 **ARVIKSO Resume v2** yalnızca Windows’ta Final Beta 3 ana paketini indirir. İndirme örneğin 7 GB’da kesiliyorsa aşağıdaki adımları izleyin. Paket tamamlandıysa bu bölümü atlayın. Araç tek tek Nexus modlarını indirmez.
 
-**[GitHub’dan ZIP’i indir](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip)** · [Nexus Mods → Optional Files → Manual download](https://www.nexusmods.com/skyrimspecialedition/mods/203590?tab=files#file-expander-header-864003) · [Discord’da 09 numaralı rehber](https://discord.com/channels/1571837767162400768/1584209954712199230/1585301733079257290)
+**[GitHub’dan ZIP’i indir](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip)** · [Nexus Mods dosya durumu](https://www.nexusmods.com/skyrimspecialedition/mods/203590?tab=files#file-expander-header-864003) · [Discord’da 09 numaralı rehber](https://discord.com/channels/1571837767162400768/1584209954712199230/1585301733079257290)
 
-1. **Tek bir kaynaktan indirin.** Oyun ve kurulum klasörlerinin dışında, yerel bir NTFS veya exFAT diskte boş bir klasör açın. Örneğin `D:\ARVIKSO-Indir`. Yalnızca ana dosya için en az **16 GB boş alan** gerekir.
+1. **Tek bir kaynaktan indirin.** Nexus’ta **Optional Files → Manual download** seçeneği görünmüyorsa dosya henüz indirmeye açık değildir. Oyun ve kurulum klasörlerinin dışında, yerel bir NTFS veya exFAT diskte boş bir klasör açın. Örneğin `D:\ARVIKSO-Indir`. Yalnızca ana dosya için en az **16 GB boş alan** gerekir.
 2. **ZIP’e sağ tıklayın → Tümünü ayıkla.** Dört dosyayı bu klasöre çıkarın. ZIP’i MO2’ye kurmayın.
 3. **İlk kez indiriyorsanız** `ARVIKSO-Indir.cmd` dosyasına çift tıklayın. **Yarım dosyanız varsa** eski indirmeyi durdurun ve dosyayı kullanan uygulamayı kapatın. Aynı sürümün yarım dosyasını adını değiştirmeden CMD’nin üzerine sürükleyin. Araç yalnızca doğrulayabildiği parçaları alır.
 4. **Devam etmek için** `.arvikso.partial` dosyasını silmeden aynı klasördeki CMD’yi yeniden açın. Sayaç kayıtlı parçaları kontrol ederken sıfırdan başlayabilir.
