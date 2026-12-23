@@ -4,7 +4,7 @@
 
 **[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b)** · [Wabbajack](https://www.wabbajack.org/) · [Discord](https://discord.gg/FXe6UX48ss) · [Yamalar / Patches](PATCHES.md)
 
-**[İndirme yarıda mı kalıyor? / Download interrupted?](indirme/)** · [0.3.0.3 · Windows ZIP](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip)
+**ARVIKSO Resume v2** · [İndirme kesiliyorsa](../../INSTALLATION.md) · [If your download stops](../../INSTALLATION.en.md) · [TR / EN](indirme/)
 
 **Bir topluluk üyesi temiz kurulumu tamamladığını ve oyunu sorunsuz başlattığını bildirdi.**  
 **A community member reported a successful clean installation and launched the game without issues.**
@@ -20,11 +20,27 @@
 
 ## Türkçe
 
+### 15 GB’lık Wabbajack indirmesi yarıda mı kalıyor?
+
+**ARVIKSO Resume v2** yalnızca Windows’ta Final Beta 3 ana paketini indirir. İndirme örneğin 7 GB’da kesiliyorsa aşağıdaki adımları izleyin. Paket tamamlandıysa bu bölümü atlayın. Araç tek tek Nexus modlarını indirmez.
+
+**[GitHub’dan ZIP’i indir](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip)** · [Nexus Mods → Optional Files → Manual download](https://www.nexusmods.com/skyrimspecialedition/mods/203590?tab=files#file-expander-header-864003) · [Discord’da 09 numaralı rehber](https://discord.com/channels/1571837767162400768/1584209954712199230/1585301733079257290)
+
+1. **Tek bir kaynaktan indirin.** Oyun ve kurulum klasörlerinin dışında, yerel bir NTFS veya exFAT diskte boş bir klasör açın. Örneğin `D:\ARVIKSO-Indir`. Yalnızca ana dosya için en az **16 GB boş alan** gerekir.
+2. **ZIP’e sağ tıklayın → Tümünü ayıkla.** Dört dosyayı bu klasöre çıkarın. ZIP’i MO2’ye kurmayın.
+3. **İlk kez indiriyorsanız** `ARVIKSO-Indir.cmd` dosyasına çift tıklayın. **Yarım dosyanız varsa** eski indirmeyi durdurun ve dosyayı kullanan uygulamayı kapatın. Aynı sürümün yarım dosyasını adını değiştirmeden CMD’nin üzerine sürükleyin. Araç yalnızca doğrulayabildiği parçaları alır.
+4. **Devam etmek için** `.arvikso.partial` dosyasını silmeden aynı klasördeki CMD’yi yeniden açın. Sayaç kayıtlı parçaları kontrol ederken sıfırdan başlayabilir.
+5. **DOGRULANDI / VERIFIED** yazısını bekleyin. Wabbajack → **Install from disk** ile `ARVIKSO-0.3.0.3-beta.wabbajack` dosyasını seçin. Kurulum ve mod arşivleri için ayrıca alan ayırın.
+
+[Sayaçların anlamı ve hata bildirimi](indirme/)
+
+### Kurulum adımları
+
 **Başlangıç**  
  Klasik profilde Helgen hikâyesiyle başlayın veya UNBOUND ile kendi başlangıcınızı seçin. Kendi karakterinizi yaratabilir ya da 11 isteğe bağlı başlangıç paketinden birini deneyebilirsiniz. Paketsiz başlangıç varsayılandır.
 
 1. Kayıtlarınızı yedekleyin. Yeni bir oyun öneriyoruz. Önceki sürüme ait düzeltme paketlerini taşımayın.
-2. Steam’de Skyrim Special Edition ve gerekli Anniversary Upgrade içeriklerini hazırlayın. Paketi tarayıcıdan indirdiyseniz [Wabbajack](https://www.wabbajack.org/) içinde **Install from disk** ile `.wabbajack` dosyasını seçin. Galeriden kuracaksanız **Browse lists → Skyrim Special Edition** altında **ARVIKSO** aratın. Gerekirse **Non-featured** ve **NSFW** filtrelerini etkinleştirin. Kuracağınız sürümün **0.3.0.3** olduğunu kontrol edin.
+2. Steam’de Skyrim Special Edition ve gerekli Anniversary Upgrade içeriklerini hazırlayın. Paketi tarayıcıdan veya ARVIKSO Resume ile indirdiyseniz [Wabbajack](https://www.wabbajack.org/) içinde **Install from disk** ile `.wabbajack` dosyasını seçin. Galeriden kuracaksanız **Browse lists → Skyrim Special Edition** altında **ARVIKSO** aratın. Gerekirse **Non-featured** ve **NSFW** filtrelerini etkinleştirin. Kuracağınız sürümün **0.3.0.3** olduğunu kontrol edin.
 3. Kurulum için kısa, boş ve önceki sürümden ayrı bir klasör seçin. İndirilen arşivleri bu klasörün dışında tutun. [Rare Curios uyarısı](#rare-curios-dosyaları-eşleşmiyor) alırsanız aşağıdaki adımları izleyin. Kurulum tamamlandığında koleksiyonla gelen MO2’de **ARVIKSO**’yu çalıştırın.
 4. Dili, profili ve ekranınızı başlatıcıdan seçin. İlk ayarlar 1920×1080, Orta, Community Shaders, VANTA Core ve Bella. Yüksek LOD ana paketten ayrıdır.
 5. **Skyrim’i Başlat** düğmesine bastığınızda ARVIKSO açılış görseli gelene kadar bekleyin. Alt+Tab yapmayın ve MO2’ye tıklamayın. İlk açılışta önbelleğin yenilenmesi zaman alabilir. Oyunda F11 tuş rehberini, F6 kıyafet önizlemesini açar.
@@ -50,11 +66,27 @@ Sorun bildirirken profilinizi, dili, seçtiğiniz ayarları ve son yaptığını
 
 ## English
 
+### Does the 15 GB Wabbajack download keep stopping?
+
+**ARVIKSO Resume v2** is a Windows tool for the Final Beta 3 main package only. Use it if the download stops partway through, for example at 7 GB. Skip this section if you already have the complete package. The tool cannot download individual Nexus mods.
+
+**[Download the ZIP from GitHub](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip)** · [Nexus Mods → Optional Files → Manual download](https://www.nexusmods.com/skyrimspecialedition/mods/203590?tab=files#file-expander-header-864003) · [Discord guide 09](https://discord.com/channels/1571837767162400768/1584209954712199230/1585301733079257290)
+
+1. **Choose one download source.** Create an empty folder such as `D:\ARVIKSO-Indir` outside the game and installation folders on a local NTFS or exFAT drive. Allow **16 GB of free space** for the main file alone.
+2. **Right-click the ZIP → Extract All.** Keep the four files together in that folder. Do not install this ZIP in MO2.
+3. **Starting fresh?** Double-click `ARVIKSO-Indir.cmd`. **Already have a partial file?** Stop the previous download and close the app using it. Drag the partial file from the same version onto the CMD without renaming it. The tool reuses only the parts it can verify.
+4. **To resume**, keep `.arvikso.partial` and run the same CMD in the same folder. The counter may start at zero while it checks saved parts.
+5. Wait for **DOGRULANDI / VERIFIED**. In Wabbajack, choose **Install from disk** and select `ARVIKSO-0.3.0.3-beta.wabbajack`. Allow additional space for installation and mod archives.
+
+[Counter details and troubleshooting](indirme/#english)
+
+### Installation steps
+
 **Starting out**  
  Follow the Helgen story in Classic or choose your own start in UNBOUND. Create a character or try one of 11 optional starter kits. No kit is selected by default.
 
 1. Back up your saves. We recommend a new game. Do not carry over patches made for previous betas.
-2. Prepare Skyrim Special Edition on Steam with the required Anniversary Upgrade content. If you downloaded the package in your browser, use **Install from disk** in [Wabbajack](https://www.wabbajack.org/) and select the `.wabbajack` file. To install from the gallery, search for **ARVIKSO** under **Browse lists → Skyrim Special Edition**. Enable **Non-featured** and **NSFW** if needed. Check that you selected version **0.3.0.3**.
+2. Prepare Skyrim Special Edition on Steam with the required Anniversary Upgrade content. If you downloaded the package in your browser or with ARVIKSO Resume, use **Install from disk** in [Wabbajack](https://www.wabbajack.org/) and select the `.wabbajack` file. To install from the gallery, search for **ARVIKSO** under **Browse lists → Skyrim Special Edition**. Enable **Non-featured** and **NSFW** if needed. Check that you selected version **0.3.0.3**.
 3. Choose a short, empty installation path separate from earlier versions. Keep your downloads outside that folder. For a [Rare Curios mismatch](#rare-curios-file-mismatch), follow the steps below. When installation finishes, run **ARVIKSO** from the included MO2.
 4. Choose your language, profile and display in the launcher. Defaults are Turkish, 1920×1080, Medium, Community Shaders, VANTA Core and Bella. High LOD is separate from the base package.
 5. After clicking **Start Skyrim**, wait for the ARVIKSO splash screen. Do not Alt+Tab or click MO2 during this step. The first launch may take longer while caches refresh. In game, F11 opens the key guide and F6 opens the outfit preview.
