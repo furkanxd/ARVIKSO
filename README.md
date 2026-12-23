@@ -4,6 +4,8 @@
 
 **[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b)** · [Wabbajack](https://www.wabbajack.org/) · [Discord](https://discord.gg/FXe6UX48ss)
 
+**[İndirme yarıda mı kalıyor? / Download interrupted?](docs/beta-3/indirme/)** · [0.3.0.3 · Windows ZIP](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip)
+
 **[Yamalar / Patches](docs/beta-3/PATCHES.md)** · [Discord #yamalar](https://discord.com/channels/1571837767162400768/1584209954712199230/1584210367196831775) · [Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/203590?tab=files)
 
 **Bir topluluk üyesi temiz kurulumu tamamladığını ve oyunu sorunsuz başlattığını bildirdi.**  

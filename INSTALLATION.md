@@ -2,6 +2,8 @@
 
 [Wabbajack · 15 GB](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b) · [TR](INSTALLATION.md) · [EN](INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss) · [Yamalar ve kurulum](docs/beta-3/PATCHES.md)
 
+**İndirme 7 GB civarında kesilirse** [devamlı indiriciyi](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip) boş bir klasöre çıkarın ve `ARVIKSO-Indir.cmd` dosyasını çalıştırın. Kesilirse aynı klasörden yeniden başlatın. **DOGRULANDI** yazınca Wabbajack → **Install from disk** ile tamamlanan paketi seçin. [Eski indirmeden parça kurtarma ve adımlar](docs/beta-3/indirme/)
+
 **Bir topluluk üyesi temiz kurulumu tamamladığını ve oyunu sorunsuz başlattığını bildirdi.**  
 
 

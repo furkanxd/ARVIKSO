@@ -2,6 +2,8 @@
 
 [Wabbajack · 15 GB](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b) · [TR](INSTALLATION.md) · [EN](INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss) · [Patches and setup](docs/beta-3/PATCHES.md)
 
+**If the download stops around 7 GB**, extract the [resumable downloader](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip) to an empty folder and run `ARVIKSO-Indir.cmd`. Restart it in the same folder after any interruption. Once it says **VERIFIED**, select the completed package in Wabbajack → **Install from disk**. [Steps and partial file recovery](docs/beta-3/indirme/#english)
+
 **A community member reported a successful clean installation and launched the game without issues.**
 
 

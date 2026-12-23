@@ -4,6 +4,8 @@
 
 **[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b)** · [Wabbajack](https://www.wabbajack.org/) · [Discord](https://discord.gg/FXe6UX48ss) · [Yamalar / Patches](PATCHES.md)
 
+**[İndirme yarıda mı kalıyor? / Download interrupted?](indirme/)** · [0.3.0.3 · Windows ZIP](https://github.com/furkanxd/ARVIKSO/raw/refs/heads/main/docs/beta-3/indirme/ARVIKSO-Resume-0.3.0.3-v2.zip)
+
 **Bir topluluk üyesi temiz kurulumu tamamladığını ve oyunu sorunsuz başlattığını bildirdi.**  
 **A community member reported a successful clean installation and launched the game without issues.**
 
