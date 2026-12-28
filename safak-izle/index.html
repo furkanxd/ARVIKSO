@@ -10,11 +10,11 @@ section{margin-top:20px;border-top:1px solid var(--edge)}.line{padding:10px 0;bo
 </style>
 <header>△ ARVIKSO<button id="reload">Yenile</button></header>
 <h1>Şafak günlüğü</h1><div id="msg" aria-live="polite">Bağlantı denetleniyor…</div>
-<main hidden id="body"><div class="row"><span class="n" id="score"></span><small>Yeni oyun açılışı</small></div>
+<main hidden id="body"><div class="row"><span class="n" id="score"></span><small>20 görevli açılışlar</small></div>
 <div id="bars" aria-hidden="true"></div><div class="low" id="legend"></div>
 <p class="wait" id="current"></p><div id="note"></div>
 <div class="cols"><section><h2>Çalışmalar</h2><div id="work"></div><p class="low" id="guard"></p></section>
-<section><h2>Oyun içi denemeler</h2><div class="cell low line"><b>Paket</b><span>Klasik</span><span>UNBOUND</span></div><div id="kits"></div><p class="low">Açılış denemeleri ilk hedefi, günlüğü ve karakteri kapsar. Tüm hikâyenin oynandığı anlamına gelmez.</p></section></div>
+<section><h2>Önceki açılışlar</h2><div class="cell low line"><b>Paket</b><span>Klasik</span><span>UNBOUND</span></div><div id="kits"></div><p class="low">Açılış denemeleri ilk hedefi, günlüğü ve karakteri kapsar. Tüm hikâyenin oynandığı anlamına gelmez.</p></section></div>
 <small>Türkiye saati · Salt okunur · Bu özel bağlantıyı paylaşma.</small></main>
 <script>
 const el=k=>document.getElementById(k), key=location.hash.slice(1), dec=t=>Uint8Array.from(atob(t.replace(/-/g,'+').replace(/_/g,'/')),x=>x.charCodeAt(0)),add=(n,t,c,s)=>{let q=document.createElement(t);q.className=c;q.textContent=s;n.append(q);return q};
@@ -24,20 +24,37 @@ function show(d){
  const age=Date.now()/1000-d.at, closed=d.closed;
  el('msg').className=closed||age>250?'wait':'ok';
  el('msg').textContent=(closed?'Son rapor':age>250?'Eski ölçüm':'● Canlı')+' · '+new Date(d.at*1000).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+(closed?'':' · 60 sn’de yenilenir');
- el('score').textContent=d.passed+' / '+(2*d.kits.length);
+ const score=d.work.find(x=>x[0]==='Yeni günlükle açılış')?.[1]||'0 / 16';
+ el('score').textContent=score;
  el('bars').replaceChildren();el('kits').replaceChildren();el('work').replaceChildren();
- for(let i=1;i<=2;i++)for(const a of d.kits)add(el('bars'),'i',a[i]===1?'y':a[i]===2?'a':'','');
+ el('bars').style.gridTemplateColumns='repeat(16,1fr)';
+ for(let n=0;n<16;n++)add(el('bars'),'i',n<parseInt(score,10)?'y':'','');
  for(const a of d.kits){let r=add(el('kits'),'div','cell line','');add(r,'strong','',a[0]);for(let x of a.slice(1,3))add(r,'span',['low','ok','wait','wait'][x],['—','Geçti','Testte','İncele'][x])}
- el('legend').textContent='Klasik '+d.kl+'  ·  UNBOUND '+d.un+'  ·  İkisi de '+d.both;
+ el('legend').textContent='Karakterler '+d.work[3][1]+'  ·  Grafik önayarları '+d.work[5][1];
  el('current').textContent=d.current;el('note').textContent=d.note;
  for(const a of d.work){let r=add(el('work'),'div','line',''),h=add(r,'div','row','');add(h,'strong','',a[0]);add(h,'span',a[3]?'ok':'wait',a[1]);add(r,'p','low',a[2])}el('guard').textContent=d.guard
 }
 async function run(){
  if(busy)return;if(!/^[a-zA-Z0-9_-]{43}$/.test(key)){el('msg').textContent='Özel bağlantıyı sohbetten tam olarak aç.';return}
  busy=true;try{const secret=await crypto.subtle.importKey('raw',dec(key),'AES-GCM',false,['decrypt']);
+ async function unpack(j){return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:dec(j.iv)},secret,dec(j.data))))}
+ let d;
+ try{
  const r=await fetch('https://raw.githubusercontent.com/furkanxd/ARVIKSO/safak-live-28/state.json?t='+Math.floor(Date.now()/30000),{cache:'no-store',referrerPolicy:'no-referrer',credentials:'omit',signal:AbortSignal.timeout(18000)});
  if(!r.ok)throw Error();const j=await r.json();
- const d=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:dec(j.iv)},secret,dec(j.data))));
+ d=await unpack(j)
+ }catch{}
+ if(!d||(!d.closed&&Date.now()/1000-d.at>145)){
+ try{
+ const res=await fetch('https://api.github.com/repos/furkanxd/ARVIKSO/contents/state.json?ref=safak-live-28',{cache:'no-store',referrerPolicy:'no-referrer',credentials:'omit',signal:AbortSignal.timeout(9000)});
+ if(res.ok){
+ const value=await res.json();
+ const fresh=await unpack(JSON.parse(atob(value.content)));
+ if(!d||fresh.at>d.at)d=fresh;
+ }
+ }catch{}
+ }
+ if(!d)throw Error();
  show(d)
  }catch(e){el('msg').textContent='Güncellenemedi. Bağlantıyı kontrol edip Yenile’ye dokun.';el('msg').className='wait'}finally{busy=false}}
 el('reload').onclick=run;document.addEventListener('visibilitychange',()=>{if(!document.hidden)run()});run();setInterval(()=>{if(!document.hidden)run()},60000)
