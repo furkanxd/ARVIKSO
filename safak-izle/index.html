@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://raw.githubusercontent.com; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>ARVIKSO · Canlı takip</title>
+<style>
+:root{color-scheme:dark;--ink:#f5efdf;--hi:#f3c276;--ok:#83debb;--low:#bacacb;--edge:#365052}
+*{box-sizing:border-box}body{margin:auto;max-width:970px;background:radial-gradient(ellipse at 15% 0%,#203f40,transparent 580px),#101a20;color:var(--ink);font:16px/1.48 system-ui, sans-serif;padding:22px max(15px,4vw) 80px}
+header,.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}header{color:var(--hi);letter-spacing:.21em;font-weight:650}button{border:1px solid var(--edge);background:#233a3e;color:var(--ink);font:inherit;font-size:15px;min-height:44px;padding:5px 15px;border-radius:12px}
+h1,h2{font-family:Georgia,serif;font-weight:400;margin:21px 0 6px;line-height:1.2}h1{font-size:32px}h2{font-size:23px}p{margin:6px 0 12px}small,.low{color:var(--low);font-size:14px}.ok{color:var(--ok)}.wait{color:var(--hi)}.n{font-size:36px;letter-spacing:-.025em;font-variant-numeric:tabular-nums}#bars{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;margin:9px 0 12px}#bars i{height:9px;background:#344b4f;border-radius:2px}#bars i.y{background:var(--ok)}#bars i.a{background:var(--hi)}
+section{margin-top:20px;border-top:1px solid var(--edge)}.line{padding:10px 0;border-bottom:1px solid #293f45}strong{font-weight:550}.cell{display:grid;grid-template-columns:minmax(0,1fr) 60px 73px;gap:4px;font-size:14px;align-items:center}.cell>span{text-align:center}
+#msg{font-size:14px}#current{font-size:18px}#work .line>span{font-size:14px}#work p{margin:0 0 4px}.cols{display:grid;column-gap:32px}summary{padding:10px 0;min-height:44px}button:active{background:#365052}@media(min-width:730px){.cols{grid-template-columns:1.2fr 1fr}h1{font-size:40px}}@media(max-width:370px){.cell{grid-template-columns:minmax(0,1fr) 48px 68px;font-size:13px}}
+</style>
+<header>△ ARVIKSO<button id="reload">Yenile</button></header>
+<h1>Şafak günlüğü</h1><div id="msg" aria-live="polite">Bağlantı denetleniyor…</div>
+<main hidden id="body"><div class="row"><span class="n" id="score"></span><small>Yeni oyun açılışı</small></div>
+<div id="bars" aria-hidden="true"></div><div class="low" id="legend"></div>
+<p class="wait" id="current"></p><div id="note"></div>
+<div class="cols"><section><h2>Çalışmalar</h2><div id="work"></div><p class="low" id="guard"></p></section>
+<section><h2>Oyun içi denemeler</h2><div class="cell low line"><b>Paket</b><span>Klasik</span><span>UNBOUND</span></div><div id="kits"></div><p class="low">Açılış denemeleri ilk hedefi, günlüğü ve karakteri kapsar. Tüm hikâyenin oynandığı anlamına gelmez.</p></section></div>
+<small>Türkiye saati · Salt okunur · Bu özel bağlantıyı paylaşma.</small></main>
+<script>
+const el=k=>document.getElementById(k), key=location.hash.slice(1), dec=t=>Uint8Array.from(atob(t.replace(/-/g,'+').replace(/_/g,'/')),x=>x.charCodeAt(0)),add=(n,t,c,s)=>{let q=document.createElement(t);q.className=c;q.textContent=s;n.append(q);return q};
+let busy=false;
+function show(d){
+ el('body').hidden=false;
+ const age=Date.now()/1000-d.at, closed=d.closed;
+ el('msg').className=closed||age>250?'wait':'ok';
+ el('msg').textContent=(closed?'Son rapor':age>250?'Eski ölçüm':'● Canlı')+' · '+new Date(d.at*1000).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+(closed?'':' · 60 sn’de yenilenir');
+ el('score').textContent=d.passed+' / '+(2*d.kits.length);
+ el('bars').replaceChildren();el('kits').replaceChildren();el('work').replaceChildren();
+ for(let i=1;i<=2;i++)for(const a of d.kits)add(el('bars'),'i',a[i]===1?'y':a[i]===2?'a':'','');
+ for(const a of d.kits){let r=add(el('kits'),'div','cell line','');add(r,'strong','',a[0]);for(let x of a.slice(1,3))add(r,'span',['low','ok','wait','wait'][x],['—','Geçti','Testte','İncele'][x])}
+ el('legend').textContent='Klasik '+d.kl+'  ·  UNBOUND '+d.un+'  ·  İkisi de '+d.both;
+ el('current').textContent=d.current;el('note').textContent=d.note;
+ for(const a of d.work){let r=add(el('work'),'div','line',''),h=add(r,'div','row','');add(h,'strong','',a[0]);add(h,'span',a[3]?'ok':'wait',a[1]);add(r,'p','low',a[2])}el('guard').textContent=d.guard
+}
+async function run(){
+ if(busy)return;if(!/^[a-zA-Z0-9_-]{43}$/.test(key)){el('msg').textContent='Özel bağlantıyı sohbetten tam olarak aç.';return}
+ busy=true;try{const secret=await crypto.subtle.importKey('raw',dec(key),'AES-GCM',false,['decrypt']);
+ const r=await fetch('https://raw.githubusercontent.com/furkanxd/ARVIKSO/safak-live-28/state.json?t='+Math.floor(Date.now()/30000),{cache:'no-store',referrerPolicy:'no-referrer',credentials:'omit',signal:AbortSignal.timeout(18000)});
+ if(!r.ok)throw Error();const j=await r.json();
+ const d=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:dec(j.iv)},secret,dec(j.data))));
+ show(d)
+ }catch(e){el('msg').textContent='Güncellenemedi. Bağlantıyı kontrol edip Yenile’ye dokun.';el('msg').className='wait'}finally{busy=false}}
+el('reload').onclick=run;document.addEventListener('visibilitychange',()=>{if(!document.hidden)run()});run();setInterval(()=>{if(!document.hidden)run()},60000)
+</script></html>
