@@ -1,6 +1,6 @@
 # ARVIKSO · Final Beta · 0.3.0.3 · Sistem ve depolama
 
-[TR](../INSTALLATION.md) · [EN](../INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss)
+[TR](../INSTALLATION.md) · [EN](../INSTALLATION.en.md) · [Discord](https://discord.gg/mR7Wn3AX44)
 
 Windows · Steam · Skyrim Special Edition + Anniversary Upgrade
 

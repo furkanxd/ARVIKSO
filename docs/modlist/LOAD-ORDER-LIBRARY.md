@@ -29,4 +29,4 @@ Every uploaded line and its order was read back through the API and checked. Loa
 
 These are account-free, versioned public archive entries with no automatic expiration. They cannot be edited under an account; future versions will use new entries linked from this repository. Refer to this page for current official links.
 
-[Mod catalog / Mod kataloğu](README.md) · [Plugin load order](PLUGINS.md) · [Discord](https://discord.gg/FXe6UX48ss)
+[Mod catalog / Mod kataloğu](README.md) · [Plugin load order](PLUGINS.md) · [Discord](https://discord.gg/mR7Wn3AX44)

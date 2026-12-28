@@ -4,7 +4,7 @@
 
 ## TR
 
-**Yalnızca ihtiyacınız olan satırı seçin.** Bu dosyalar mevcut 0.3.0.3 kurulumu içindir. Wabbajack paketinin sürümü değişmedi. Eski betaların yamalarını taşımayın. Discord bağlantılarını açmak için önce [ARVIKSO sunucusuna katılın](https://discord.gg/FXe6UX48ss).
+**Yalnızca ihtiyacınız olan satırı seçin.** Bu dosyalar mevcut 0.3.0.3 kurulumu içindir. Wabbajack paketinin sürümü değişmedi. Eski betaların yamalarını taşımayın. Discord bağlantılarını açmak için önce [ARVIKSO sunucusuna katılın](https://discord.gg/mR7Wn3AX44).
 
 | Ne yapmak istiyorum? | Gereken | Nereden? |
 |---|---|---|
@@ -84,7 +84,7 @@ Wabbajack → Preflight → Game files ekranında yalnız `ccBGSSSE037-Curios.bs
 
 ## EN
 
-**Install only what you need.** These steps apply to Final Beta 3 (0.3.0.3). You do not need to reinstall Wabbajack for these patches. Leave patches from earlier betas out. [Join ARVIKSO](https://discord.gg/FXe6UX48ss) for Discord attachments. Close Skyrim, the launcher and MO2 first. Right-click the collection’s MO2 shortcut and select **Open file location**. The installation folder below contains `ModOrganizer.exe`. Back up affected files outside that folder. For 01, 03 and 04, copy the folder specified below beside `ModOrganizer.exe`. Avoid nested `mods/mods` or `plugins/plugins` folders. **For 02 and 07, open MO2 and use Install a mod from an archive. Select the ZIP without extracting it.**
+**Install only what you need.** These steps apply to Final Beta 3 (0.3.0.3). You do not need to reinstall Wabbajack for these patches. Leave patches from earlier betas out. [Join ARVIKSO](https://discord.gg/mR7Wn3AX44) for Discord attachments. Close Skyrim, the launcher and MO2 first. Right-click the collection’s MO2 shortcut and select **Open file location**. The installation folder below contains `ModOrganizer.exe`. Back up affected files outside that folder. For 01, 03 and 04, copy the folder specified below beside `ModOrganizer.exe`. Avoid nested `mods/mods` or `plugins/plugins` folders. **For 02 and 07, open MO2 and use Install a mod from an archive. Select the ZIP without extracting it.**
 
 [01 Display](#01-display-and-launcher) · [02 ANR](#02-experimental-anr) · [03 Whiterun road](#03-whiterun-road) · [04 High LOD](#04-high-lod) · [05 ENB](#05-enb-only) · [06 Rare Curios](#06-rare-curios-recovery) · [07 Loading artwork](#07-loading-artwork)
 

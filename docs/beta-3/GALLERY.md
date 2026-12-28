@@ -28,5 +28,5 @@ If both Rare Curios files fail under **Game files**, [follow the Steam verificat
 
 [Installation guide](https://github.com/furkanxd/ARVIKSO/blob/main/INSTALLATION.en.md) · [F11 controls](https://github.com/furkanxd/ARVIKSO/blob/main/docs/CONTROLS.en.md) · [Storage](https://github.com/furkanxd/ARVIKSO/blob/main/docs/REQUIREMENTS.en.md)
 
-[Discord](https://discord.gg/FXe6UX48ss) · [Mod listesi / Archive search](https://furkanxd.github.io/ARVIKSO/beta-3/arsivler/)
+[Discord](https://discord.gg/mR7Wn3AX44) · [Mod listesi / Archive search](https://furkanxd.github.io/ARVIKSO/beta-3/arsivler/)
 

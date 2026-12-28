@@ -1,6 +1,6 @@
 # Final Beta · 0.3.0.3 · SSS / FAQ
 
-[Kurulum / Install](INSTALL.md) · [Discord](https://discord.gg/FXe6UX48ss) · [English](#english) · [Yamalar / Patches](PATCHES.md)
+[Kurulum / Install](INSTALL.md) · [Discord](https://discord.gg/mR7Wn3AX44) · [English](#english) · [Yamalar / Patches](PATCHES.md)
 
 ## Türkçe
 

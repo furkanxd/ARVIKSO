@@ -1,6 +1,6 @@
 # ARVIKSO · Final Beta · 0.3.0.3 · ENBSeries 0.505
 
-[TR](../INSTALLATION.md) · [EN](../INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss)
+[TR](../INSTALLATION.md) · [EN](../INSTALLATION.en.md) · [Discord](https://discord.gg/mR7Wn3AX44)
 
 [ENBSeries 0.505 · enbdev.com](https://enbdev.com/mod_tesskyrimse_v0505.htm)
 

@@ -2,7 +2,7 @@
 
 [![ARVIKSO · Beta 3](https://raw.githubusercontent.com/furkanxd/ARVIKSO/main/assets/arvikso-beta3-1600x900.jpg)](https://www.wabbajack.org/)
 
-**[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b)** · [Wabbajack](https://www.wabbajack.org/) · [Discord](https://discord.gg/FXe6UX48ss) · [Yamalar / Patches](PATCHES.md)
+**[Wabbajack paketini indir / Download the Wabbajack package](https://build.wabbajack.org/authored_files/download/ARVIKSO-0.3.0.3-beta.wabbajack_50dbfcdf-542b-4038-90a4-dd19f1f4db3b)** · [Wabbajack](https://www.wabbajack.org/) · [Discord](https://discord.gg/mR7Wn3AX44) · [Yamalar / Patches](PATCHES.md)
 
 **ARVIKSO Resume v2** · [İndirme kesiliyorsa](../../INSTALLATION.md) · [If your download stops](../../INSTALLATION.en.md) · [TR / EN](indirme/)
 

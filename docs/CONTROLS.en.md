@@ -1,6 +1,6 @@
 # ARVIKSO · Final Beta · 0.3.0.3 · Controls
 
-[TR](../INSTALLATION.md) · [EN](../INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss)
+[TR](../INSTALLATION.md) · [EN](../INSTALLATION.en.md) · [Discord](https://discord.gg/mR7Wn3AX44)
 
 **Middle mouse** target lock · **F6** outfits · **F11** keys · **9** music · **Num 7** camera
 

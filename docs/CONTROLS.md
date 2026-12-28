@@ -1,6 +1,6 @@
 # ARVIKSO · Final Beta · 0.3.0.3 · Tuş rehberi
 
-[TR](../INSTALLATION.md) · [EN](../INSTALLATION.en.md) · [Discord](https://discord.gg/FXe6UX48ss)
+[TR](../INSTALLATION.md) · [EN](../INSTALLATION.en.md) · [Discord](https://discord.gg/mR7Wn3AX44)
 
 **Orta fare** hedef kilidi · **F6** kıyafet · **F11** tuşlar · **9** müzik · **Num 7** kamera
 
